@@ -14,7 +14,7 @@ Every message is triggered by a person at the vendor: an invitation to a Decisio
 
 | Property | Value |
 |---|---|
-| From domain | `trailercast.io` (e.g. `hello@trailercast.io`) |
+| From domain | `trailercast.io` (e.g. `hello@trailercast.io`). The display name is the person who sent it, shown as "Dana Lee via TrailerCast" |
 | Envelope / Return-Path | `send.trailercast.io` (Amazon SES, via Resend) |
 | SPF | `send.trailercast.io` → `v=spf1 include:amazonses.com ~all` |
 | DKIM selector | `resend._domainkey.trailercast.io`, signing as `d=trailercast.io` |
