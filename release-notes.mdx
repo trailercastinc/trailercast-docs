@@ -10,6 +10,27 @@ If you spot something that's not working as described here, or you want a featur
 
 ---
 
+<Update label="Week of 2026-11-30" description="Teammates reply as themselves in a room; no buyer message goes unannounced; one shared conversation with several buyers">
+
+### New
+
+- **One conversation with several buyers.** In a Decision Room's **Conversations**, **+ New message** now lets you tick more than one person. Two or more starts a shared conversation: each person gets their own email, their own room link and their own reply address, and everyone sees every reply. Nobody is CC'd, so there is no reply-all, and one person unsubscribing does not silence the others. In the buyer's room it appears as its own **Shared conversation** card, listing who is in it, separate from their private conversation with you. *Rolling out workspace by workspace; if there are no checkboxes under "To:", it isn't on for your workspace yet.*
+
+### Fixed
+
+- **A teammate's reply in a room is theirs.** When a collaborator, an admin or a new owner replied in a room's Conversations, the reply was saved as if the buyer had written it, and the buyer was never emailed. Anyone on your team who can open the room now replies as the seller, under their own name, and the buyer is emailed.
+- **Buyer messages in a room without a trailer reach you.** A message written in a room that had been shared before any trailer was added produced no alert at all. It now alerts you like any other.
+- **The app says when an email did not go.** After a reply or a new message, you are told if someone was not emailed and why (they unsubscribed, or there is no address on the conversation) instead of always seeing "sent". The message is still saved and they see it when they next open their link.
+- **A colleague who replies to a forwarded email is part of the conversation.** Their message appears under their own name, marked "by email", and they receive your later replies by email. To give them the room itself, add them on the People tab.
+- **Replying by email works for more of your team.** A seller's emailed reply is accepted from any teammate working that conversation, including on company domains without a strict DMARC policy. If a reply cannot be accepted, you get an email saying it was not sent, with what you wrote, instead of it disappearing.
+- **An email that is only an attachment is not lost.** The conversation shows a note naming the files. Attachments themselves are not added to the room.
+- **Removing someone from People ends their access.** Their link to the room stops working. Conversations you had with them are kept.
+- **@mention emails take buyers to their room.** They used to link to the seller app, which a buyer cannot open.
+- **Trailer conversation replies respect unsubscribes** and carry the unsubscribe footer, like every other buyer email.
+- **You can reply as often as you need.** A limit meant for anonymous visitors could tell a seller to "wait a moment" after five replies.
+
+</Update>
+
 <Update label="Week of 2026-11-23" description="Mark up documents together: highlight, draw and comment on the page; limit a document to chosen people; a clearer picker for adding videos to a room">
 
 ### New
