@@ -22,6 +22,19 @@ If you spot something that's not working as described here, or you want a featur
 
 ### Fixed
 
+- **Removing a document from a room never touches your Sales Library.** A document added from the library used to lose its file everywhere when it was removed from one room. Removing it from a room, or deleting the room, now leaves the library asset and every other room using it intact.
+- **A buyer's room link survives changes to the room's videos.** Removing a trailer or recording from a room, moving it to another room, or deleting it used to break every buyer's link to the room and lose their conversation. Links now belong to the room. The buyer simply stops seeing that video, and the link they hold can no longer play it.
+- **A link to a trailer no longer opens the room it sits in.** Only people on the room's People tab, and people they forwarded it to, can open a room.
+- **Removing a teammate no longer cuts off their buyers.** The rooms they owned pass to the admin who removed them. Buyer links keep working, and conversations, engagement history and the rooms' trailers are kept. Only their links to trailers outside any room are switched off. Transferring a room now moves buyer links and history to the new owner too.
+- **Private recordings stay private.** A recording marked private is offered in **+ Add demo** only to its owner or a Global Admin, and a recording can only be moved out of a room by someone with access to that room.
+- **A room without a trailer can be forwarded.** It used to answer "Trailer is not ready to forward".
+- **Rebuilding a trailer no longer takes its share links offline.** Buyers keep seeing the previous version until the new one is ready.
+- **Copy share link always gives the general link,** never one recipient's personal link. Revoking someone's link also revokes any links they forwarded from it.
+- **The notetaker follows your calendar.** If a meeting is cancelled, moved, marked private or becomes internal-only after the notetaker was scheduled, the notetaker is cancelled, and a moved meeting is rebooked at its new time. Turning auto-record off or disconnecting your calendar cancels the notetakers it had scheduled. Ones you scheduled by hand are left alone.
+- **"Don't record" works during a live call.** The notetaker leaves, and nothing it captured is added to Calls. If it cannot be stopped, the app tells you.
+- **You are told when the notetaker could not record** (not admitted, removed, or it failed), instead of the call sitting in Upcoming.
+- **A call interrupted by a system update is recovered** and processed as the kind of recording it is. One call no longer produces two recordings.
+
 - **A teammate's reply in a room is theirs.** When a collaborator, an admin or a new owner replied in a room's Conversations, the reply was saved as if the buyer had written it, and the buyer was never emailed. Anyone on your team who can open the room now replies as the seller, under their own name, and the buyer is emailed.
 - **Buyer messages in a room without a trailer reach you.** A message written in a room that had been shared before any trailer was added produced no alert at all. It now alerts you like any other.
 - **The app says when an email did not go.** After a reply or a new message, you are told if someone was not emailed and why (they unsubscribed, or there is no address on the conversation) instead of always seeing "sent". The message is still saved and they see it when they next open their link.
