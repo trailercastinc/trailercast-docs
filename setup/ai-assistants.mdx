@@ -1,0 +1,91 @@
+---
+title: "AI assistants (MCP)"
+description: "Ask Microsoft Copilot, Claude or ChatGPT about your TrailerCast calls, transcripts and Decision Rooms."
+icon: "robot"
+---
+
+<Note>
+  Find it at: **Settings → Integrations → AI assistants**. Rolling out workspace by workspace. If you don't see the section, it isn't on for your workspace yet.
+</Note>
+
+If your company already uses an AI assistant at work, you can connect it to TrailerCast and ask it things like:
+
+- "What did Acme say about budget on last week's call?"
+- "Who should I follow up with this week?"
+- "Prepare me for tomorrow's meeting with Globex."
+- "Summarise my open deals and which rooms have gone quiet."
+
+You can also pull the material out and build with it: turn a transcript into a proposal, a follow-up plan, or a briefing in your own tools.
+
+[Ask Winter](/ask-winter) remains the assistant inside TrailerCast. This is for people who would rather ask from the assistant they already have open.
+
+## What the assistant can and cannot do
+
+| | |
+|---|---|
+| **Reads** | The calls, AI summaries and full transcripts you can open in TrailerCast, your Decision Rooms and deals, upcoming meetings, and trailer engagement. Team-wide figures only if your role can see the team library. |
+| **Never reads** | Private recordings that belong to someone else, or anything from another company. |
+| **Never changes** | Anything. The connection is read-only: it cannot send, edit or delete. |
+
+The assistant signs in **as you**. It sees what you see, no more. There is no shared company key.
+
+## Connect your assistant
+
+You need the **server address** shown under **Settings → Integrations → AI assistants**. Copy it from there.
+
+<Tabs>
+  <Tab title="Claude">
+    1. In Claude, open **Settings → Connectors** and choose **Add custom connector**.
+    2. Paste the TrailerCast server address and save.
+    3. Click **Connect**. A TrailerCast page opens: sign in if asked, check the name of the assistant, and click **Allow**.
+
+    On Claude Team and Enterprise plans, an Owner adds the connector once for the organisation. After that each person clicks **Connect** and signs in for themselves.
+  </Tab>
+  <Tab title="Microsoft Copilot">
+    Microsoft 365 Copilot needs your IT admin to add the TrailerCast agent to your Microsoft 365 tenant once. After that, each person opens the TrailerCast agent in Copilot and signs in to TrailerCast the first time they use it.
+
+    We are setting this up with customers one at a time. Email [hello@trailercast.io](mailto:hello@trailercast.io) and we will send your IT admin the package and the steps.
+  </Tab>
+  <Tab title="ChatGPT">
+    On ChatGPT Business and Enterprise, a workspace admin adds TrailerCast as a custom connector using the server address. Each person then connects and signs in to TrailerCast themselves.
+  </Tab>
+</Tabs>
+
+## The sign-in page
+
+When your assistant asks you to sign in, you land on a TrailerCast page that shows:
+
+- the name of the assistant asking,
+- the address you will be sent back to afterwards,
+- what it will be able to read.
+
+Only click **Allow** if you started the connection yourself, just now, from your own assistant. If a page like this appears when you weren't expecting it, click **Cancel**.
+
+## Disconnect
+
+**Settings → Integrations → AI assistants → Your connected assistants → Disconnect.** It stops working straight away.
+
+A connection also ends on its own when you use **Sign out everywhere**, or when you are removed from the workspace.
+
+## For admins
+
+- **Switch it off for everyone.** The **Switch off** button at the top of the section pauses every connection in the workspace and stops new ones. Switching it back on resumes them; nobody has to reconnect.
+- **See who has connected what.** **Team connections** lists each person's assistants. Admins can disconnect any of them.
+- **See what was read.** **Show what was read** lists recent requests: who, through which assistant, and what they looked up. Connecting and disconnecting also appear in the [audit log](/roles-and-permissions).
+
+## Questions
+
+<AccordionGroup>
+  <Accordion title="Does this cost extra?">
+    No. It is included on every plan.
+  </Accordion>
+  <Accordion title="Does TrailerCast send my data to the AI company?">
+    Only what your assistant asks for while you are using it, and only data you can already open. What your assistant's provider does with it is governed by your company's agreement with that provider.
+  </Accordion>
+  <Accordion title="Can a teammate's assistant read my private recordings?">
+    No. A private recording is readable only by its owner through an assistant, including for a Global Admin.
+  </Accordion>
+  <Accordion title="Is Gemini supported?">
+    Not yet. Google's Gemini app does not allow custom connections on work accounts today. Tell us if you need it.
+  </Accordion>
+</AccordionGroup>
