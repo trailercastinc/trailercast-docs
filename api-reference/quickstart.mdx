@@ -9,12 +9,12 @@ By the end of this page you will have pulled a call summary from your workspace 
 ## Before you start
 
 - You need to be an **admin** of your TrailerCast workspace (the same permission that connects HubSpot or Salesforce).
-- The API must be **enabled for your workspace**. If Settings → Integrations has no **API access** section, it is not on yet — ask [hello@trailercast.io](mailto:hello@trailercast.io).
+- The API must be **enabled for your workspace**. If the **Integrations** page (in the left sidebar) has no **API access** section, it isn't on for your workspace yet: ask [hello@trailercast.io](mailto:hello@trailercast.io).
 - For the webhook half you need an HTTPS URL that can receive a `POST`. For a quick experiment, a request bin or a tunnel to your laptop is fine.
 
 <Steps>
   <Step title="Create an API key">
-    Open **Settings → Integrations → API access** and click **Create key**. Give it a name that says which system will hold it — "HubSpot sync", "Snowflake loader" — and click **Create**.
+    Open **Integrations** (in the left sidebar) → **API access**. Type a name that says which system will hold the key ("HubSpot sync", "Snowflake loader") and click **Create key**.
 
     <Warning>
       The key is shown **once**. Copy it into your secret store before closing the dialog. Only a hash is kept on our side; if you lose it, revoke it and create another.
@@ -69,7 +69,7 @@ By the end of this page you will have pulled a call summary from your workspace 
   </Step>
 
   <Step title="Register a webhook endpoint">
-    Back on **Settings → Integrations → API access**, under **Webhook endpoints** click **Add endpoint**. Enter your HTTPS URL, leave **All events** selected, and click **Add**.
+    Back on **Integrations** (in the left sidebar) → **API access**, under **Webhook endpoints** click **Add endpoint**. Enter your HTTPS URL, leave **All events** selected, and click **Add**.
 
     <Warning>
       The signing **secret** (`whsec_…`) is shown once. Store it next to your key — you need it to verify every delivery.

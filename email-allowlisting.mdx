@@ -23,6 +23,10 @@ Every message is triggered by a person at the vendor: an invitation to a Decisio
 
 SPF, DKIM, and DMARC all pass and align on every message. You can verify against any received message's `Authentication-Results` header.
 
+<Note>
+  Some vendors send their TrailerCast share emails from their own mailbox (Gmail or Outlook) or from their own company domain. Those messages are authenticated by the vendor's domain, not `trailercast.io`, so the details above do not apply to them and they need no TrailerCast allow rule. The links in them still point to `app.trailercast.io`.
+</Note>
+
 ## Allowing TrailerCast in Microsoft 365
 
 Any of the following, in order of preference:

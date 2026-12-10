@@ -52,7 +52,7 @@ Every brief is one rep, one date range, eight sections. All sections auto-genera
 
 <Steps>
   <Step title="Open QBR Briefs (in **Coaching** where enabled, otherwise the **Dashboards → QBR briefs** tab)">
-    The tab sits below Library in the main nav.
+    There is no QBR item in the sidebar. Open **Coaching** and choose the **QBR briefs** tab. If you don't see a **Coaching** item, it isn't enabled for your workspace yet: open **Dashboards** and choose **QBR briefs** instead.
   </Step>
 
   <Step title="Click + Generate brief">
@@ -63,8 +63,8 @@ Every brief is one rep, one date range, eight sections. All sections auto-genera
     The AI reads every Buyer Space + linked recording + Handoff Brief in the window and synthesizes the eight sections.
   </Step>
 
-  <Step title="Read in detail view, edit if needed">
-    Every section is editable. Hand-edits live in a separate `overrides_json` field, so re-generating the brief after adding new deals doesn't clobber your manual corrections.
+  <Step title="Read it in the detail view">
+    All eight sections in one scroll. A brief is read-only in the app today. To pick up new deals later, generate a brief again for the same dates.
   </Step>
 
   <Step title="Present from it during the QBR">
@@ -76,16 +76,14 @@ Every brief is one rep, one date range, eight sections. All sections auto-genera
   </Step>
 </Steps>
 
-## Cross-rep access for admins
+## Whose briefs you see
 
-Admins and Global Admins can read any teammate's QBR brief in their company. Cross-rep reads and writes are logged in your audit trail (`admin.cross_rep_read` / `admin.cross_rep_write`) so reps can see when a manager has reached into their brief.
-
-Admins can also generate a brief on behalf of a rep — useful for managers prepping coaching context before a 1:1. Admins **cannot** edit a teammate's overrides; that preserves attribution clarity ("this is what Sarah said about her quarter," not what her manager re-wrote).
+You see your own briefs. To share one with your manager, download the PDF and send it.
 
 ## What's NOT in V1
 
 - **Forecasting next quarter.** AI forecasting on a per-rep, single-quarter sample size hallucinates badly. We'd ship a confidence-killing feature. Backwards-looking facts only for V1; forecast is on the roadmap once we have enough deal volume per rep to train well.
-- **Manager team rollup.** Per-rep V1; team rollup is V2 (~3 days more, building when asked).
+- **Manager team rollup.** Briefs are per rep today.
 - **Slide export** (PowerPoint, Google Slides). The Presenter mode + PDF cover the in-meeting and asynchronous share use cases. Slide export is V3 if customers explicitly ask.
 
 ## Availability

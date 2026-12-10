@@ -13,44 +13,38 @@ The Calls phase is your inbox for every recording — three recording kinds (Dem
 **Calls** in the left nav opens straight on your recordings, newest first. Nothing to click through first.
 
 - **List** is the default: each row shows a thumbnail, the title and the AI's one-line headline, the recording kind, date, length, and status. **Grid** switches to cards with a larger poster frame. Your choice is remembered.
-- **One toolbar**: kind (All / Demos / Qualifying / Meetings), a search box that matches company, prospect, file name and headline, an owner picker (admins), and a date range. The kind filter is remembered too.
-- The **⋮** menu on any row or card has **Reclassify** and, for Global Admins, **Mark private / public**.
+- **One toolbar**: kind (All / Demos / Qualifying / Meetings), a search box that matches company, prospect, file name and headline, an owner picker for admins (**Just me**, **Whole team**, or one teammate), and a date range. The kind filter is remembered too.
+- The **⋮** menu on any row or card has **Reclassify…** and, for Global Admins, **Mark private / public**.
 
 ## Upcoming calls
 
-Scheduled notetakers sit in a compact **Up next** strip above the list — one chip per meeting with the time, the recording kind, an amber dot when the kind still needs confirming, and **Join** where enabled. Click a chip to open the call and confirm its kind. **Manage** expands the strip into full rows with **Don't record** and **Retry**. When nothing is scheduled the strip is a single line with a link to Integrations.
+Scheduled notetakers sit in a compact **Up next** strip above the list: one chip per meeting with the time, the recording kind, an amber dot when the kind still needs confirming, and **Join** (if you don't see **Join**, it isn't enabled for your workspace yet). Click a chip to open the call and confirm its kind. **Manage** expands the strip into full rows with the actions below. When nothing is scheduled the strip is a single line with a link to Integrations.
 
 There is no calendar view on this screen any more; the sidebar's Upcoming-calls widget and your own calendar already show what's on today.
 
-### Actions on an upcoming bot
+### Actions on an upcoming call
 
-Open the kebab menu (⋯) on any upcoming row:
+Click a meeting in **Up next** to confirm or change its recording kind before it starts. Click **Manage** for the actions:
 
-<CardGroup cols={2}>
-  <Card title="Reclassify" icon="tag">
-    Change the recording kind (Demo / Qualifying / Meeting) before the meeting starts. Determines which pipeline runs.
-  </Card>
-  <Card title="Don't record" icon="ban">
-    Cancels the bot before the meeting. Available to bot owner + Global Admin.
-  </Card>
-  <Card title="Mark private" icon="lock">
-    Flags the recording so only the owner + Global Admin can see it once it processes. Available to Global Admin only.
-  </Card>
-</CardGroup>
+- **Don't record**: cancels the notetaker so the meeting is not recorded. Available until the notetaker starts joining, to the person whose notetaker it is and the Global Admin.
+- **End recording**: shown while the notetaker is in the call. It leaves straight away and what it recorded is kept.
+- **Retry**: shown on a meeting whose scheduling failed. The notetaker is rescheduled at the next calendar check, within about 10 minutes.
 
 <Tip>
-  Reclassifying BEFORE the meeting saves time, picking the right kind upfront means the right pipeline runs. Reclassifying AFTER works too but re-processes the recording.
+  Picking the right kind BEFORE the meeting saves time: the right pipeline runs first time. Re-tagging AFTER works too but re-processes the recording.
 </Tip>
 
 ### While a call is being recorded
 
-The meeting's entry in **Up next** shows what the notetaker is doing: **Joining**, **Waiting to be let in** (it's in the lobby and someone needs to admit it), **Recording now**, then **Finishing the recording** once it has left. The recording itself appears in the list a few minutes after the notetaker leaves, not during the call.
+The meeting's entry in **Up next** shows what the notetaker is doing: **Joining**, **Waiting to be let in** (it's in the lobby and someone needs to admit it), **In the call, not recording** (it is in the meeting but has not been allowed to record yet, for example because the host has not approved recording), **Recording now**, then **Finishing the recording** once it has left. The recording itself appears in the list a few minutes after the notetaker leaves, not during the call.
 
-The notetaker leaves when the last person leaves the meeting. If someone stays connected, it stays too. To end it yourself, click **Manage**, then **End recording**: the notetaker leaves straight away and what it recorded is kept. That is different from **Don't record**, which discards the recording.
+The notetaker leaves when the last person leaves the meeting. If someone stays connected, it stays too. To end it yourself, click **Manage**, then **End recording**: the notetaker leaves straight away and what it recorded is kept. **End recording** is available to the person whose notetaker it is and the Global Admin.
+
+**Don't record** is different: it means no recording at all, and it is available until the notetaker starts joining. Once the notetaker is in the call, use **End recording**, or remove the notetaker from the meeting yourself. To discard a recording afterwards, delete the call.
 
 ## Call detail page
 
-Click any completed call to drill into a detail page that mirrors the trailer review page but adapted for calls.
+Click any completed call to open it. A completed demo opens its trailer page; qualifying calls and meetings open the call page described here, which mirrors the trailer review page but is adapted for calls.
 
 ### Layout
 
@@ -63,9 +57,9 @@ Click any completed call to drill into a detail page that mirrors the trailer re
 
 <Tabs>
   <Tab title="Summary">
-    For **qualifying calls**: structured breakdown, pain points, decision criteria, qualification verdict, next steps.
+    For **qualifying calls**: a one-line headline, the AI's verdict (qualified, maybe or not qualified) with its reasoning, and lists for pain points, current state, desired outcomes, decision criteria, next steps, stakeholders, timeline and budget signals. The verdict is a suggestion; you decide. This summary is for your team only: buyers never see it, even if the call is added to a Decision Room.
 
-    For **meetings**: generic key takeaways + action items.
+    For **meetings**: key takeaways, decisions made, action items, open questions, participants, and a short note of context for the next call.
   </Tab>
 
   <Tab title="Topics">
@@ -73,7 +67,7 @@ Click any completed call to drill into a detail page that mirrors the trailer re
   </Tab>
 
   <Tab title="Transcript">
-    Full speaker-labeled transcript. Click any segment to seek the video. Searchable with Ctrl+F / Cmd+F.
+    Full speaker-labelled transcript with its own search box and a Copy button. Click any line to jump the video there.
   </Tab>
 
   <Tab title="Comments">
@@ -85,6 +79,16 @@ Click any completed call to drill into a detail page that mirrors the trailer re
   </Tab>
 </Tabs>
 
+### Renaming speakers
+
+To fix a speaker's name, find the talk-time panel under the video and double-click the name, or click the pencil beside it. The new name is used in the transcript and the timeline.
+
+### Qualifying calls: the decision
+
+At the bottom of a qualifying call are two buttons. **Create Decision Room** starts a room filled in from the call (welcome note, discovery summary, people) for you to review before sharing. **Mark not qualified** records that the deal is not going ahead, with an optional reason, and can be undone.
+
+A meeting can also start a Decision Room: open the meeting and click **Create Decision Room**; the plan is started from the meeting's action items. If you don't see the button on a meeting, it isn't enabled for your workspace yet.
+
 ### Keyboard shortcuts
 
 Same as the trailer review page. `[` and `]` to jump between topic chapters.
@@ -94,28 +98,24 @@ Same as the trailer review page. `[` and `]` to jump between topic chapters.
 Sometimes the auto-classification is wrong (a "demo" that turned out to be discovery, a "meeting" that was actually a qualifying call). Fix it:
 
 <Steps>
-  <Step title="Open the call detail page">
-    From the Calls inbox.
+  <Step title="Open the re-tag dialog">
+    From the Calls list, open the **⋮** menu on the call and choose **Reclassify…**. Or open a qualifying call or meeting and click **Re-tag this call** under its title.
   </Step>
 
-  <Step title="Open the kebab menu (⋯)">
-    Top right of the detail.
-  </Step>
-
-  <Step title="Pick Reclassify">
-    Choose the correct kind.
+  <Step title="Pick the correct kind">
+    Demo, Qualifying Call or Meeting. Tick **Keep the ... version too** if you want to keep the original and add a second card of the new kind from the same recording.
   </Step>
 
   <Step title="The call moves into that bucket">
-    And re-processes through the appropriate pipeline (so a meeting reclassified as a qualifying call gets the qualification verdict, etc.).
+    And re-processes through the appropriate pipeline (so a meeting re-tagged as a qualifying call gets the qualification verdict, etc.).
   </Step>
 </Steps>
 
 ## Don't record / Mark private
 
-### Don't record (on Upcoming bots)
+### Don't record (on upcoming calls)
 
-Cancels the bot, the meeting still happens, it just doesn't get recorded. Available to the bot owner and Global Admin.
+Cancels the notetaker: the meeting still happens, it just doesn't get recorded. Available until the notetaker starts joining, to the person whose notetaker it is and the Global Admin.
 
 ### Mark private (on completed recordings)
 
@@ -133,15 +133,23 @@ The owner and Global Admin always see it.
   Mark private is **Global Admin only**. Admins and Members can't flag a recording as private, by design.
 </Warning>
 
+## Deleting a call
+
+Open the call and click **Delete call** (top right, next to **All calls**). It removes the recording, transcript, summary and any share links, and cannot be undone. If you don't see the button, it isn't enabled for your workspace yet.
+
 ## The three recording kinds explained
 
 | Kind | Pipeline | What you get |
 |---|---|---|
 | **Demo** | Full | Trailer + transcript + moments + summary + deal brief |
-| **Qualifying Call** | Lite | Transcript + topic-extracted summary, no trailer ([turn into Buyer Space](/buyer-spaces)) |
+| **Qualifying Call** | Lite | Transcript + AI summary with a qualification verdict, no trailer ([turn into Buyer Space](/buyer-spaces)) |
 | **Meeting** | Generic | Transcript + key takeaways + action items, no trailer |
 
 Pick the right kind at scheduling time when possible, saves a reclassify step later.
+
+Two more kinds exist but never appear in Calls: a recording made in the browser and a finished video uploaded as-is. Both are already trailers, live on the **Trailers** screen, and cannot be re-tagged.
+
+A notetaker scheduled from your calendar starts as a Meeting, or as a Demo when the meeting title contains the word "demo". A notetaker you schedule by hand starts as a Qualifying Call unless you pick another kind.
 
 ## What's NOT in Calls
 

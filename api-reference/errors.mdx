@@ -21,6 +21,8 @@ Every error is JSON with the same two fields:
 | 400 | `INVALID_ID` | A UUID parameter is not a UUID | No |
 | 400 | `INVALID_KIND` | `kind` is not `demo`, `qualifying_call`, or `meeting` | No |
 | 400 | `INVALID_STATUS` | `status` is not a known value | No |
+| 400 | `INVALID_URL` | A webhook endpoint URL is missing, not a public `https` address, or contains credentials (in-app webhook management only) | No |
+| 400 | `INVALID_EVENTS` | A webhook endpoint's `events` list is empty or names an unknown event type (in-app webhook management only) | No |
 | 401 | `API_KEY_REQUIRED` · `API_KEY_INVALID` · `API_KEY_REVOKED` | See [Authentication](/api-reference/authentication#errors) | No |
 | 403 | `FEATURE_NOT_ENABLED` | The API is not enabled for this workspace | No |
 | 404 | `NOT_FOUND` | The id does not exist **or belongs to another workspace** | No |

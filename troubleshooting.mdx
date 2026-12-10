@@ -20,9 +20,9 @@ icon: "wrench"
   </Accordion>
 
   <Accordion title="Calendar bot didn't join my meeting">
-    Check **Calls → Upcoming**, was the bot scheduled at all?
+    Check **Calls**, in the **Up next** strip above the list (on the older layout, the **Upcoming** tab): was the bot scheduled at all?
 
-    - **No bot scheduled**: the meeting title likely didn't match your filter rules. Edit the rules in Settings → Integrations or schedule the bot manually.
+    - **No bot scheduled**: auto-scheduling skips internal-only meetings, meetings shorter than 10 minutes, meetings with no Zoom, Meet or Teams link, and any meeting with "no notes", "no record", "no notetaker", "do not record" or "private" in the title or description. There is no keyword list to edit. Schedule the bot yourself from **Integrations → Schedule a bot on a meeting**.
     - **Bot scheduled but didn't join**: most common cause is the meeting URL changed after the bot was scheduled. Always re-paste the URL if your meeting tool generated a new one.
   </Accordion>
 
@@ -74,7 +74,7 @@ icon: "wrench"
   <Accordion title="Can't invite a teammate (button doesn't work / errors)">
     Two common causes:
     - **Seat limit hit**: you're at the seat count on your subscription. Reach out from **Settings → Billing → Contact us** to add seats, or remove an existing teammate.
-    - **Domain mismatch**: in some compliance modes we restrict invites to your verified email domain. Contact support to relax this.
+    - **Already invited or already on the team**: there can be one live invite per email address. Revoke the old one under **Pending invites** and send it again (or use **Resend** if you have it).
   </Accordion>
 
   <Accordion title="Buyer Space won't publish">
