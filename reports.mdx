@@ -7,8 +7,8 @@ icon: "chart-line"
 Reports lives inside **Dashboards** as the **Reports** tab (since the August 2026 navigation cleanup — there is no separate Reports item in the sidebar anymore). It has three tabs:
 
 <Tabs>
-  <Tab title="Top Demos">
-    Ranked by engagement (views × completion × rewatches). Click any row to open the demo.
+  <Tab title="Top demos">
+    Your trailers ranked by views, with unique viewers, average watch percentage, completions and sends. Click a column heading to sort. Click any row to open the demo.
 
     Useful for:
     - Identifying your team's hits, what cuts work?
@@ -16,14 +16,16 @@ Reports lives inside **Dashboards** as the **Reports** tab (since the August 202
     - Coaching: "watch this trailer, see how it opens?"
   </Tab>
 
-  <Tab title="By User">
-    Per-rep breakdown:
+  <Tab title="By user">
+    One row per teammate:
     - Demos created
-    - Total views generated
-    - Avg engagement per demo
-    - Won / lost / pending deals (from Decision Room outcomes, the trailer's outcome control, or CRM sync)
+    - Views
+    - Completions
+    - Average watch percentage
+    - Sends
+    - Unique viewers
 
-    Sortable by every column. Personal scope (just you) vs Team scope (everyone) toggle at the top.
+    Sortable by every column. This tab appears only for people who can see team reports.
   </Tab>
 
   <Tab title="Activity">
@@ -34,70 +36,62 @@ Reports lives inside **Dashboards** as the **Reports** tab (since the August 202
   </Tab>
 </Tabs>
 
-## Personal vs Team scope
+**Export CSV** downloads the **Top demos** or **By user** table.
 
-The toggle at the top of the Reports phase switches between:
+## Mine vs Team
 
-| Scope | What you see |
+The switch at the top of **Top demos** and **Activity** changes between:
+
+| View | What you see |
 |---|---|
-| **Personal** | Just your demos and your prospects |
+| **Mine** | Just your demos and your prospects |
 | **Team** | Everyone's demos and prospects |
 
-Team scope is gated to **Admin and Global Admin**. Members see Personal-only.
+**Team** is available to people with permission to see the team's trailers. Everyone else sees their own only.
 
-A recording the Global Admin has marked **private** never appears in Team scope — not in Top demos, the Activity feed, the By-user roster, or the Impact report and its PDF — unless you're that recording's owner or the Global Admin. Its title, prospect, and engagement numbers stay with the people who can see the recording itself.
+Filters sit under the tabs: team member (in **Team** view and on **By user**), **From** and **To** dates, and **Clear filters**.
 
-## Dashboard widgets
+A recording the Global Admin has marked **private** never appears in the **Team** view (not in Top demos, the Activity feed, the By user table, or the Impact report and its PDF) unless you're that recording's owner or the Global Admin. Its title, prospect, and engagement numbers stay with the people who can see the recording itself.
 
-The dashboard (your home phase) also has analytics:
+## Upcoming calls widget
 
-<CardGroup cols={2}>
-  <Card title="Demos-per-quarter sparkline" icon="chart-bar">
-    Your output trend at a glance. Watch for plateaus, they indicate process drift.
-  </Card>
-  <Card title="Upcoming calls widget" icon="calendar">
-    What's on your calendar this week with a recording bot scheduled.
-  </Card>
-</CardGroup>
+At the bottom of the left sidebar, **Upcoming calls** shows the meetings on your calendar for today and the next two days, each with a **Join** button. A red dot before the title marks the meetings the notetaker will record. If your widget lists only recorded calls and has no **Join** buttons, the fuller version isn't enabled for your workspace yet.
 
 ## Common reporting workflows
 
 <AccordionGroup>
   <Accordion title="Friday end-of-week review">
     1. Reports → Activity tab
-    2. Filter to "this week"
+    2. Set the **From** date to the start of the week
     3. Skim what happened across the team
     4. Note any stalled threads to follow up Monday
   </Accordion>
 
   <Accordion title="Weekly forecast prep">
-    1. Reports → By User → your row
-    2. Check pending deal count
+    1. Reports → **Top demos**, on **Mine**
+    2. See which of your trailers prospects are watching
     3. Cross-reference with Conversations tab, which threads are warm?
     4. Walk into your forecast call with clean data
   </Accordion>
 
   <Accordion title="Coaching session prep">
-    1. Reports → Top Demos
+    1. Reports → **Top demos**
     2. Filter to a specific rep
     3. Pick their highest-engagement demo
     4. Watch it together; note what they did right
   </Accordion>
 
   <Accordion title="Quarter retrospective">
-    1. Demos-per-quarter sparkline on dashboard
-    2. Reports → By User to compare reps
-    3. Activity tab for qualitative signal
-    4. Inform Q+1 goals
+    1. Reports → **By user** to compare reps
+    2. Activity tab for qualitative signal
+    3. Inform Q+1 goals
   </Accordion>
 </AccordionGroup>
 
 ## What's NOT in Reports
 
-Today (Q2 2026):
-
 - **Deal forecasting**, we surface engagement signal but don't predict deal close
 - **Custom dashboards**, fixed three-tab structure for now
-- **Exporting to BI tools**, coming via API access in Pro+ tier
+- **Exporting to BI tools**: use **Export CSV** on **Top demos** and **By user**. An integration API is rolling out; if you don't see API keys under Integrations, it isn't enabled for your workspace yet.
 
 If you need anything in the "what's NOT" list, [let us know](mailto:hello@trailercast.io), these get prioritized by demand.

@@ -13,7 +13,7 @@ Winter is the floating AI pill at the bottom right of every authenticated page i
     Features, settings, troubleshooting. Winter can answer "how do I rebuild a trailer?" without you reading these docs.
   </Card>
   <Card title="Your data" icon="database">
-    Every demo, call, transcript, summary, deal brief, comment, conversation. Ask "how many demos have I uploaded this month?" or "what was the verdict on my last call with Acme Corp?"
+    Your calls, demos and meetings, their transcripts and AI summaries, trailer views, recent prospect activity and messages, deals by status, Decision Rooms, and upcoming recorded calls. Ask "how many demos have I uploaded this month?" or "what was the verdict on my last call with Acme Corp?"
   </Card>
   <Card title="Your AI Personalization context" icon="sparkles">
     Industry, ICP, value props, pain points. Winter grounds answers in your specific business context.
@@ -31,7 +31,7 @@ Bottom right of every page. Click to open a chat panel.
 
 **Use cases:**
 - Quick how-to questions
-- Cross-cutting data queries ("which prospects have rewatched my pricing slide more than 3 times?")
+- Cross-cutting data queries ("which trailers are getting watched the most this month?")
 - Drafting follow-up email language
 
 **Page-aware context**: when you're on a call detail or demo detail page, Winter automatically attaches that recording's id and uses it as grounding. So "summarize the key takeaways" works without you spelling out which call you mean.
@@ -48,7 +48,7 @@ Every call detail and demo detail page has a dedicated **Ask Winter** tab in the
 **Persistence model:**
 - Within the session: switch tabs, refresh the page, your conversation history stays.
 - Between recordings: switch to a different demo and it starts fresh (no leak).
-- After closing the tab: history clears.
+- Rolling out: Winter keeps your chats. **History**, next to **New chat** in the Winter panel, lists them with search, rename and delete, and a call or trailer reopens your last chat about it. Chats are private to you; teammates and admins cannot see them. If there is no **History** button, it isn't enabled for your workspace yet, and chats clear when you close the browser tab.
 
 ## Things Winter is good at
 
@@ -57,7 +57,7 @@ Every call detail and demo detail page has a dedicated **Ask Winter** tab in the
 | "Summarize the key takeaways" | Pulls AI summary, writes a 3-bullet recap |
 | "What were the main objections raised?" | Quotes the prospect verbatim where possible |
 | "Draft a follow-up email" | Uses engagement data + your AI Personalization to angle the message |
-| "How does my Q2 win rate compare to Q1?" | Queries your data, returns numbers |
+| "Which deals did we win this quarter?" | Queries your data, returns the deals and a count |
 | "Find me demos where we discussed pricing" | Searches transcripts |
 | "What's the qualification verdict on Acme?" | Reads the AI summary verdict |
 
@@ -66,7 +66,7 @@ Every call detail and demo detail page has a dedicated **Ask Winter** tab in the
 - **Long-form creative writing.** Use the Generate Follow-Up Message modal instead, it's optimized for that.
 - **Predicting the future.** Winter answers from your data; it doesn't forecast deals.
 - **Cross-customer benchmarks.** Strict tenant isolation. Winter only sees YOUR company's data.
-- **Real-time data fetches from your CRM.** CRM integrations are read-mostly; Winter sees what's been synced, not live data.
+- **Your CRM.** Winter does not read HubSpot or Salesforce. He answers from what is in TrailerCast.
 
 ## Suggested prompts
 
@@ -83,9 +83,10 @@ The chat panel shows suggested prompts the first time you open it. They're conte
 - *"What action items did we agree to?"*
 
 **Generic:**
-- *"What's the verdict on my last 3 qualifying calls?"*
-- *"Which prospect has rewatched my trailer the most?"*
-- *"Show me demos where pricing came up"*
+- *"Which calls mentioned pricing?"*
+- *"How are my trailers performing this week?"*
+- *"What deals are in flight right now?"*
+- *"How do I schedule a meeting bot?"*
 
 ## Cost
 
@@ -96,6 +97,6 @@ You don't pay anything extra for Winter. It's included in every plan. We use Ant
 Same rules as the rest of TrailerCast:
 - Winter never sees data from other companies (strict tenant isolation)
 - Winter's queries don't train Anthropic's models
-- Conversation history is client-side only (sessionStorage); we don't persist it server-side for V1
+- Your chats are private to you. Where chat history is enabled (rolling out), they are saved so you can reopen them; otherwise they stay in your browser tab and clear when it closes
 
 See [Privacy & Security](/privacy-and-security) for details.

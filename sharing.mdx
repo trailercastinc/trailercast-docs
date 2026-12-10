@@ -21,8 +21,22 @@ icon: "paper-plane"
 </Steps>
 
 <Tip>
-  You can revoke a share link any time from the demo's settings menu. The URL stops working immediately for new visitors.
+  A trailer's share link keeps working until the trailer is deleted. A person's link into a Decision Room can be revoked on the room's People tab.
 </Tip>
+
+## Send it by email
+
+Click **Generate Follow-Up Message** above the "In this trailer" list on the trailer page. TrailerCast drafts the email, you edit it, and **Send to N recipients** emails each person their own tracked link. See [Conversations & follow-ups](/conversations#generate-follow-up-message).
+
+## Who your share emails come from
+
+<Note>
+  Rolling out workspace by workspace. If you don't see the card **Who your share emails come from**, it isn't on for your workspace yet, and emails come from TrailerCast as "Your Name via TrailerCast".
+</Note>
+
+- **Your mailbox.** On the **Integrations** page, connect Gmail / Google Workspace or Outlook / Microsoft 365. Trailer and Decision Room share emails then go out from your own address. TrailerCast asks for permission to send only.
+- **Company sending domain.** An admin adds your domain in **Settings → Email Delivery** and your IT team adds the DNS records shown there. Once it shows **Verified**, share emails can be sent from your own address on that domain.
+- **Which one your workspace uses.** An admin picks **Automatic**, **Seller’s own mailbox**, **Company domain** or **TrailerCast address**. If the chosen route isn't available (no mailbox connected, domain not verified), the email still sends from TrailerCast.
 
 ## What your prospect sees
 
@@ -32,7 +46,10 @@ When a prospect opens the share link, they get:
 - The **trailer** with full controls
 - The **same color-coded chapter strip** you see, they can skim straight to what matters to them
 - A **chapter list** below the video
-- A **comment box** to leave their name + email + a question or comment
+- An **About this video** description and chapters, if you wrote them on the trailer's **For buyers** card (rolling out: if you don't see that card, it isn't on for your workspace yet)
+- **Watch full segment** on a clip, to see that part of the original recording
+- A **message box** to leave their name, email and a message: **Ask a question**, **Leave a comment** or **Request a follow-up**, optionally about a specific clip
+- **Share this with your team**: they enter a teammate's name and email, and the teammate gets their own tracked link
 
 The prospect experience is intentionally simple: no signup, no account, no friction.
 
@@ -47,7 +64,7 @@ Every time a prospect (or anyone with the link) plays the trailer, TrailerCast t
 | Total views per recipient | How many times they opened the link |
 | Watched percentage | How far they got |
 | Heat-map per moment | Which clips they rewatched (red = hot, blue = cool) |
-| Completions | Whether they finished (≥80%) |
+| Completed | Whether they watched the trailer to the end |
 
 This data shows up in two places on your trailer review page:
 
@@ -71,25 +88,26 @@ When a prospect rewatches the **integrations moment 4 times** and **skips your p
 
 ## When NOT to share a raw trailer
 
-For high-stakes deals (>$25k ACV, multi-stakeholder evaluation, formal RFP), the right surface is a **Buyer Space**, not a bare trailer link. A Buyer Space combines the trailer with discovery, comparison tables, ROI calculator, and a live conversation thread. One link replaces the typical "deck + sheet + email thread" mess of a B2B sale.
+For high-stakes deals (>$25k ACV, multi-stakeholder evaluation, formal RFP), the right surface is a **Decision Room**, not a bare trailer link. A Decision Room puts the trailer together with your discovery summary, documents, a mutual action plan, the people involved and a conversation with each buyer. One room replaces the typical "deck + sheet + email thread" mess of a B2B sale.
 
-See [Buyer Spaces](/buyer-spaces).
+See [Decision Rooms](/buyer-spaces).
 
 ## Anatomy of a share URL
 
 ```
 https://app.trailercast.io/share/abc123def456
                           ^      ^
-                          |      └─ Token (16+ chars, base64url)
+                          |      └─ Token (32 random characters)
                           └─ Public route (no auth needed)
 ```
 
-- Tokens are signed and revokable
+- The token is a random 32-character code that cannot be guessed
 - Anyone with the link can view (think: Google Docs "anyone with link can view")
-- No SEO crawl: share pages have a `noindex` meta tag
 
-## Multiple recipients on one link
+## Tracking who watched
 
-The same URL works for everyone you send it to. The Engagement tab shows a per-recipient breakdown based on the email each person enters when they open the share page (or anonymous "Visitor 1, 2, 3..." if they don't enter one).
+**Copy share link** gives one general link. The same URL works for everyone you send it to, and everyone who opens it is counted together as "Shared link (no recipient)".
 
-For deals where you want each stakeholder tracked separately, **use a Buyer Space instead**, each gets a unique signed link.
+To see each person separately, send the trailer with **Generate Follow-Up Message**. Each recipient gets their own link, so the **By recipient** list on the Engagement tab shows who opened it, how far they watched, and whether they finished. If a recipient forwards it with **Share this with your team**, the teammate gets their own link too and appears indented under them.
+
+For a deal with several stakeholders, **use a Decision Room**: each person gets their own link into one shared page.

@@ -20,7 +20,7 @@ A session token in the TrailerCast app belongs to a **person** and dies with the
 
 ## Creating a key
 
-**Settings → Integrations → API access → Create key.** Admins only. Name the key for the system that will hold it; the name shows in the key list and in the audit log.
+**Integrations** (in the left sidebar) → **API access** → **Create key**. Admins only. Name the key for the system that will hold it; the name shows in the key list and in the audit log.
 
 The plaintext is displayed **once**. Only a SHA-256 hash is stored, so a lost key cannot be recovered — revoke it and create a new one.
 
@@ -45,7 +45,7 @@ Every error body is `{ "error": "<human message>", "code": "<STABLE_CODE>" }`. B
 | 503 | `API_KEY_CHECK_UNAVAILABLE` | Transient failure verifying the key | Retry with backoff |
 
 <Note>
-  Key creation and revocation are written to the workspace **audit log** (Settings → Audit log) with who did it and when, alongside webhook endpoint changes.
+  Key creation and revocation are written to the workspace audit log (**Audit Log** in the left sidebar) with who did it and when, alongside webhook endpoint changes.
 </Note>
 
 ## Keeping keys safe

@@ -36,7 +36,7 @@ icon: "circle-question"
   </Accordion>
 
   <Accordion title="What if I want to use TrailerCast with a co-worker who isn't on my team yet?">
-    Invite them via Settings → Security & Permissions. They'll get an email with a one-click join link. Trial-period limits apply; tier limits apply post-trial.
+    Invite them from **Security & Permissions** in the left sidebar. They'll get an email with a one-click join link. Each teammate is a seat on your plan.
   </Accordion>
 
   <Accordion title="Does TrailerCast work on mobile?">
@@ -62,7 +62,7 @@ icon: "circle-question"
   </Accordion>
 
   <Accordion title="Can I integrate TrailerCast with my CRM?">
-    Salesforce and HubSpot integrations are in preview today (read-mostly). Bidirectional sync is the next milestone. Outreach + Salesloft on the roadmap.
+    HubSpot is rolling out: on **Integrations → CRM**, if the HubSpot tile says **Coming soon**, it isn't enabled for your workspace yet. Salesforce cannot be connected yet. See [Integrations](/setup/integrations).
   </Accordion>
 
   <Accordion title="What if Anthropic changes its terms?">
@@ -72,7 +72,7 @@ icon: "circle-question"
   <Accordion title="How do I share a trailer with my whole sales team for them to see it as a coaching example?">
     Two options:
     1. Share the public `/share/<token>` link in your Slack, they don't need TrailerCast accounts to view
-    2. If they have TrailerCast accounts, every teammate with `demos.view_team` permission sees it in the Library
+    2. If they have TrailerCast accounts, every teammate with the **View Team Library** permission sees it on the Team tab in **Trailers**
   </Accordion>
 
   <Accordion title="Can prospects forward the share link to their teammates?">
@@ -86,15 +86,15 @@ icon: "circle-question"
   </Accordion>
 
   <Accordion title="Do you have an API?">
-    Limited Pro+ API in development (Q3 2026). Today the only programmatic surface is webhooks (Slack/Teams notifications).
+    Yes. A read-only API with signed webhooks lets another system pull call summaries, prospect engagement and Decision Room metrics. Admins create keys under **Integrations → API access**. It is rolling out; if you don't see that section, it isn't enabled for your workspace yet. See the [API reference](/api-reference/introduction). You can also connect your own AI assistant: see [AI assistants (MCP)](/setup/ai-assistants).
   </Accordion>
 
   <Accordion title="How do I cancel?">
-    Settings → Billing → Manage subscription → Cancel. Takes effect at the end of the current billing period. Account stays read-only for 30 days, then auto-deletes.
+    Settings → Billing → **Manage billing** opens the Stripe portal, where you can cancel. If you don't see that button, use **Contact us** on the same page. Cancelling takes effect at the end of the current billing period. Account stays read-only for 30 days, then auto-deletes.
   </Accordion>
 
   <Accordion title="What if my demo has multiple speakers and I want only one's voice cloned?">
-    Voice cloning uses a sample you upload directly, it doesn't pull from demo recordings. Record the specific voice you want cloned and upload it via Settings → Voice.
+    Voice cloning uses a sample you upload directly, it doesn't pull from demo recordings. Record the specific voice you want cloned and upload it from **Clone your own voice** in the narration picker on the upload screen.
   </Accordion>
 </AccordionGroup>
 

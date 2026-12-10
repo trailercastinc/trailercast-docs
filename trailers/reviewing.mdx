@@ -47,10 +47,10 @@ The page is two columns; collapses to a single stack on mobile.
 
 <CardGroup cols={2}>
   <Card title="Left column" icon="film">
-    Video + content controls, the player, chapter strip, action buttons, engagement heat-map, "In this trailer" chapter list, and the recording-review pill switcher.
+    Video + content controls, the player, chapter strip, action buttons, engagement heat-map, "In this trailer" chapter list, and the talking timeline.
   </Card>
   <Card title="Right column" icon="rectangle-list">
-    Tabbed reference panel. Engagement (default), Highlights, Comments, Ask Winter. Tabs are sticky; switch freely without losing video position.
+    Tabbed reference panel: Engagement, Highlights, Transcript, Comments, Ask Winter. A new trailer opens on Highlights; once a prospect has watched, it opens on Engagement. Switch freely without losing video position.
   </Card>
 </CardGroup>
 
@@ -89,7 +89,7 @@ Directly under the video, you'll see a horizontal strip of colored blocks. Each 
 
 ## Action buttons
 
-Under the player. Five primary actions:
+Under the player. Six actions:
 
 <CardGroup cols={2}>
   <Card title="Copy share link" icon="link">
@@ -97,6 +97,9 @@ Under the player. Five primary actions:
   </Card>
   <Card title="Download" icon="download">
     Saves the trailer MP4 to disk.
+  </Card>
+  <Card title="Share internally" icon="user-group">
+    A link for a colleague, no TrailerCast seat needed. It shows the AI's reasoning for each clip, expires (14 days by default, up to 90) and never counts as buyer engagement. Don't send it to a prospect.
   </Card>
   <Card title="Rebuild with different clips" icon="rotate" href="/trailers/edit">
     Recompose without re-uploading. See [Editing](/trailers/edit).
@@ -121,34 +124,22 @@ Numbered list of every moment in order: feature title, benefit, timestamp.
 
 Each row has a **"Watch full segment"** pill (when the source recording is available), clicking it opens the full-recording modal at the start of that clip in the original meeting. Useful for seeing the lead-up to a highlighted moment.
 
-## Recording review pills
+## Talking timeline
 
-Three-pill switcher under the chapter list:
+Under the chapter list: who spoke when, with each speaker on their own row. Click any segment to open the full recording at that moment. Useful for "what did the prospect say at minute 22?" without scrolling a transcript.
 
-<Tabs>
-  <Tab title="Talking Timeline">
-    A visualization of who spoke when, with each speaker on their own row. Click any segment to seek the full recording (modal player) to that moment. Useful for "what did the prospect say at minute 22?" without scrolling a transcript.
-  </Tab>
-
-  <Tab title="AI Deal Brief">
-    A structured one-page summary: prospect's questions, objections raised, things they got excited about, competitors mentioned, recommended next actions. Generated automatically. Especially useful for handing off a deal to another rep.
-  </Tab>
-
-  <Tab title="Transcript">
-    Full speaker-labeled transcript with timestamps. Click any segment to seek. Searchable with Ctrl+F / Cmd+F.
-  </Tab>
-</Tabs>
+The full transcript is on the **Transcript** tab in the right-hand panel.
 
 ## What's in the right rail
 
-Four tabs covering everything not directly about the video itself. See [Right rail tabs](/trailers/right-rail) for the full breakdown.
+Five tabs covering everything not directly about the video itself. See [Right rail tabs](/trailers/right-rail) for the full breakdown.
 
 ## Common workflows
 
 <CardGroup cols={2}>
   <Card title="Reviewing before sending" icon="square-check">
     1. Watch the trailer end-to-end
-    2. Open AI Deal Brief, scan for accuracy
+    2. Check the Highlights tab and the transcript for accuracy
     3. If off, click Rebuild with different clips
     4. Once happy, Copy share link
   </Card>

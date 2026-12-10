@@ -8,11 +8,11 @@ icon: "book-open"
   The **Library** holds documents. Reusable *video* — micro demos, product overviews, explainers — lives on the **Reusable** tab of **Trailers**. The Trailers screen used to call itself "Trailer Library", which made the two easy to confuse; it doesn't any more.
 </Note>
 
-The **Library** is your company's single source of truth for sales content. Every reusable asset — pitch decks, pricing sheets, security questionnaires, legal templates, battlecards, customer case studies, ROI one-pagers — lives in one place. Reps browse the Library and attach assets to any Decision Room without re-uploading. Marketing updates the pricing deck once, every active Space gets the new version automatically.
+The **Library** is your company's single source of truth for sales content. Every reusable asset (pitch decks, pricing sheets, security questionnaires, legal templates, battlecards, customer case studies, ROI one-pagers) lives in one place. Reps browse the Library and attach assets to any Decision Room without re-uploading. Marketing updates the pricing deck once, and every room that uses it gets the new version automatically.
 
-## When to use the Library vs uploading directly to a Space
+## When to use the Library vs uploading directly to a room
 
-| Scenario | Use Library | Upload directly to Space |
+| Scenario | Use Library | Upload directly to the room |
 |---|---|---|
 | Pricing deck reused across every deal | Yes | |
 | Security questionnaire response (canonical) | Yes | |
@@ -73,7 +73,7 @@ Keep the proposals and statements of work you were happy with in this section. T
     Top-right of the Library phase. Admin role required.
   </Step>
   <Step title="Pick the file + fill the form">
-    Title, type, optional description, tags, visibility (Everyone vs Admins only), optional relevant industries + use cases (these power the "Suggested for this Space" feature).
+    Title, type, optional description, tags, visibility (Everyone vs Admins only), optional relevant industries + use cases (these power the **AI picks for this deal** and **Other matches** sections of **Browse Library** in a Decision Room).
   </Step>
   <Step title="Upload">
     The asset is now version 1. Reps can attach it to any Decision Room immediately.
@@ -88,17 +88,15 @@ Every asset has a version history. When marketing updates the pricing deck, admi
 
 ### Pinning a version
 
-By default, attached library assets are **always-latest**. The Documents tab in a Decision Room shows a **"From Library"** badge — meaning this row tracks the asset's current version.
+A Library asset attached to a Decision Room always follows the latest version. The Documents tab in the room shows a **"From Library"** badge, meaning this row tracks the asset's current version.
 
-If you want to lock a Space to a specific version (e.g., you negotiated a contract against MSA template v2 and don't want it changing under you), pass the `libraryAssetVersion` parameter when attaching via the API. The badge changes to **"Library · v2"** to indicate the pin. Future asset updates won't propagate.
-
-V1 attaches always-latest by default; explicit pin is V3 of the UX.
+There is no button in the app to pin a room to an older version. If one deal needs a specific version kept as it is (for example, you negotiated a contract against MSA template v2), upload that file straight to the room's Documents section instead of attaching it from the Library.
 
 ## Visibility (V2)
 
 Each asset has a visibility flag set at upload:
 
-- **Everyone** (default): all members can see it in browse + attach to their Spaces.
+- **Everyone** (default): all members can see it in browse + attach to their rooms.
 - **Admins only**: hidden from members in the browse view AND the Browse Library modal inside Decision Rooms. Useful for early drafts, sensitive enterprise pricing, or assets still in legal review.
 
 Admins always see everything (including archived assets via the "Show archived" toggle).
@@ -138,13 +136,13 @@ To improve both the AI's reasoning AND the FTS fallback, fill in these fields at
 
 <Steps>
   <Step title="Open the Decision Room → Documents tab">
-    Either from your dashboard or from the qualifying call → Create Space flow.
+    Open the room from **Decision Rooms** in the left sidebar.
   </Step>
   <Step title="Click Browse Library">
     Top of the Documents section, next to **Upload document**.
   </Step>
   <Step title="Pick assets — multi-select">
-    The Suggested section is pinned to the top. Filter by type or search to find what you need. Click rows to add a checkmark.
+    **Other matches** (and **AI picks for this deal**, once you have asked for them) sit above **Everything else**. Filter by type or search to find what you need. Click rows to add a checkmark.
   </Step>
   <Step title="Click Add N to Space">
     All selected assets attach in one click. They appear in the Documents list with a **"From Library"** badge.

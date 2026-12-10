@@ -16,7 +16,7 @@ TrailerCast has three roles. Each starts with a different default permission set
     **All permissions ON** by default. Global Admin can revoke individual permissions and lock the revocation.
   </Card>
   <Card title="Member" icon="user">
-    **Curated default-ON set**: upload demos, view team library, review own demos, send share links, leave comments.
+    **Curated default-ON set**: upload demos, schedule the notetaker, send share links, create Decision Rooms, forms and proposals. Admins can grant more.
   </Card>
 </CardGroup>
 
@@ -26,26 +26,25 @@ TrailerCast has three roles. Each starts with a different default permission set
 |---|---|---|---|
 | Upload demos | Yes | Yes | Yes |
 | View own demos | Yes | Yes | Yes |
-| View team's demos | Yes | Yes | Configurable |
+| View team's demos | Yes | Yes | Configurable (off by default) |
 | Review + edit own demos | Yes | Yes | Yes |
 | Send share links | Yes | Yes | Yes |
 | Leave comments | Yes | Yes | Yes |
-| Create Buyer Spaces | Yes | Yes | Configurable |
+| Create Buyer Spaces | Yes | Yes | Yes |
 | Edit company settings | Yes | Yes | No |
 | Edit brand / voice | Yes | Yes | No |
 | Manage integrations | Yes | Yes | No |
-| View team-level reports | Yes | Yes | No |
-| Invite + remove teammates | Yes | Yes | No |
+| View team-level reports | Yes | Yes | Configurable (off by default) |
+| Invite + remove teammates | Yes | Yes | Configurable (off by default) |
 | Edit other users' permissions | Yes | Configurable | No |
 | **Mark recordings private** | Yes | No | No |
 | **Transfer Global Admin** | Yes | No | No |
-| **Delete company account** | Yes | No | No |
+
+To close your workspace, email [hello@trailercast.io](mailto:hello@trailercast.io).
 
 ## Granular permission grid
 
-Beyond the role defaults, **Settings → Security & Permissions** shows a checkbox grid of every individual permission for every teammate.
-
-Hover any row for an explanation of what that permission unlocks.
+Beyond the role defaults, each teammate has their own list of permissions. On **Security & Permissions** (left sidebar), click **Permissions** beside a teammate's name to open the list, grouped by area, and tick or untick each one. Examples: Upload demos, View Team Library, View Team Reports, Create Buyer Spaces, Manage company brand, Invite team members, Remove team members, View audit log.
 
 ### Lock-by-Global-Admin mechanic
 
@@ -55,14 +54,14 @@ For each permission on each user, the Global Admin can:
 - **Revoke**, user does NOT have the permission, but they could be re-granted later
 - **Revoke + Lock**, user does NOT have the permission, and only Global Admin can change it
 
-Locked permissions show a lock icon in the user's matrix. Useful for compliance scenarios (e.g., a contractor who must never see the team library).
+The **Lock** tick box appears when the Global Admin edits an Admin, and a locked permission is marked **Locked**. Useful for compliance scenarios where an Admin must not be able to switch a permission back on.
 
 ## Transferring Global Admin
 
 If you want to hand off the role:
 
 <Steps>
-  <Step title="Settings → Security & Permissions → Transfer Global Admin">
+  <Step title="Security & Permissions → Transfer Global Admin">
     Button only visible if you ARE the Global Admin.
   </Step>
   <Step title="Pick the new GA from the dropdown">
@@ -91,11 +90,11 @@ If you want to hand off the role:
 
 ## Auditing permission changes
 
-Every permission edit is logged in the audit trail (visible to Global Admin). The log captures:
+Every permission edit is logged in the audit log. The log captures:
 - Who made the change
 - What permission was changed
 - Old → new value
 - Timestamp
 - Affected user
 
-Available on request via support today; surfaced in-app in a future release.
+Open **Audit Log** in the left sidebar (admins). It lists sign-ins, team and role changes, settings changes, bot dispatches and share-link events, with filters. **Export CSV** downloads the newest 5,000 events.

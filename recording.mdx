@@ -1,6 +1,6 @@
 ---
 title: "Recording demos"
-description: "Three ways to get demos into TrailerCast."
+description: "Five ways to get a recording into TrailerCast: the calendar notetaker, a notetaker on one meeting link, uploading a recording, uploading a finished video, and recording in the browser."
 icon: "video"
 ---
 
@@ -9,12 +9,12 @@ icon: "video"
     The simplest path. If you've already recorded a demo with Zoom, Loom, Riverside, etc., you can upload it directly.
 
     <Steps>
-      <Step title="Click Upload demo">
-        Open the **Library** from the left nav → **Upload demo** button (top right of the Library page).
+      <Step title="Open the upload screen">
+        Open **Trailers**. On the **Deal** tab click **+ New trailer ▾**, then **Upload existing recording**. On the **Reusable** tab click **Upload existing**.
       </Step>
 
       <Step title="Drag-and-drop your file">
-        MP4 is recommended. MOV, M4V, and most browser-recordable formats also work.
+        MP4, MOV, AVI or MP3, up to 2 GB.
       </Step>
 
       <Step title="Optional: enter prospect name">
@@ -41,14 +41,14 @@ icon: "video"
 
     ### File requirements
 
-    - **Length**: 5 minutes minimum, 90 minutes maximum
-    - **Sweet spot**: 15–45 minutes
-    - **Size**: under 2GB (split into two recordings if larger)
+    - **Formats**: MP4, MOV, AVI or MP3
+    - **Length**: works best on recordings of 15 to 45 minutes
+    - **Size**: up to 2 GB (split into two recordings if larger)
     - **Audio**: clear, ideally per-speaker tracks if available
   </Tab>
 
-  <Tab title="Calendar bot (auto-schedule)">
-    If you connect your Google or Microsoft calendar, TrailerCast can automatically schedule a recording bot on every meeting that matches your filter rules.
+  <Tab title="Calendar notetaker (auto-schedule)">
+    If you connect your Google or Microsoft calendar, TrailerCast can automatically send a notetaker to your customer meetings.
 
     <Steps>
       <Step title="Connect your calendar">
@@ -56,17 +56,21 @@ icon: "video"
       </Step>
 
       <Step title="Toggle auto-scheduling on">
-        By default, the auto-scheduler looks for meetings whose title contains **"demo"** or **"trailercast"**. Edit the keyword list to taste.
+        On the Integrations page, turn on **Auto-schedule bots on matching meetings**. With it on, the notetaker joins every upcoming meeting on your calendar that has a Zoom, Meet or Teams link, lasts 10 minutes or more, and includes at least one person outside your company's email domain. No word in the title is needed. Internal-only meetings are skipped; schedule those by hand.
+
+        To keep it out of one meeting, put "no notes", "no record", "no notetaker", "do not record" or "private" in the meeting's title or description, or click **Don't record** in Calls.
+
+        A meeting with "demo" in the title is recorded as a Demo; everything else starts as a Meeting, and you can re-tag it.
       </Step>
 
-      <Step title="System polls every 10 minutes">
-        Bots get scheduled on matching events. View them in **Calls → Upcoming**.
+      <Step title="Your calendar is checked every 10 minutes">
+        Notetakers are scheduled on the meetings that qualify. View them in the **Up next** strip at the top of **Calls** (the **Upcoming** tab on the earlier layout). If a meeting is moved or cancelled, the notetaker follows the calendar at the next check.
 
         When several people from your workspace are invited to the same call, only one notetaker joins. If the meeting's organizer is a teammate with auto-scheduling on, their notetaker takes it and the recording lands on their account; otherwise the first eligible teammate's does. Admins can find any teammate's recording through the team library.
       </Step>
 
       <Step title="On the day">
-        The bot joins automatically as a participant. After the meeting ends, the recording flows through the same pipeline as an uploaded file.
+        The notetaker joins automatically as a participant. After the meeting ends, the recording is processed according to its kind (see the table below).
       </Step>
     </Steps>
 
@@ -154,26 +158,30 @@ icon: "video"
 
     Per-prospect personalization layers (record a short webcam intro stuck on top of any existing trailer, one per stakeholder), branded intro/outro slide auto-composition for recorded clips, and playlist composition (multi-clip stitched sequence with AI narration on transitions). All designed; build incrementally based on usage.
   </Tab>
-  <Tab title="Manual bot (one-off)">
-    For one-off calls that don't match your auto-schedule rules, say a partner sync you want recorded for review.
+  <Tab title="Manual notetaker (one-off)">
+    For one-off calls the calendar notetaker would skip, say an internal sync you want recorded for review.
 
     <Steps>
-      <Step title="Calls → Upcoming → Schedule new bot">
-        From the Calls phase.
+      <Step title="Open Integrations">
+        Find **Schedule a bot on a meeting**.
       </Step>
 
       <Step title="Paste the meeting URL">
         Zoom, Google Meet, Microsoft Teams.
       </Step>
 
-      <Step title="Choose recording kind">
+      <Step title="Set Join at">
+        Set **Join at** to the meeting's start time. Leave it empty only if the meeting is already under way: an empty **Join at** sends the notetaker in straight away.
+      </Step>
+
+      <Step title="Choose the Call type">
+        - **Qualifying Call** (the default), transcribe + AI summary + topics, no trailer
         - **Demo**, full demo pipeline (transcribe + moments + trailer)
-        - **Qualifying Call**, transcribe + AI summary + topics, no trailer
         - **Meeting**, generic transcribe + AI summary, no trailer
       </Step>
 
-      <Step title="The bot joins at the scheduled time">
-        Same flow as auto-scheduled bots from there.
+      <Step title="Click Schedule bot">
+        The notetaker joins at the time you set. Same flow as calendar-scheduled notetakers from there.
       </Step>
     </Steps>
 
@@ -196,7 +204,9 @@ A few non-obvious things that won't process well:
 | Kind | Pipeline | Output |
 |---|---|---|
 | **Demo** | Full | Trailer + transcript + moments + summary + deal brief |
-| **Qualifying Call** | Lite | Transcript + topic-extracted summary, no trailer (turn it into a [Buyer Space](/buyer-spaces)) |
+| **Qualifying Call** | Lite | Transcript + AI summary with a qualification verdict, no trailer (turn it into a [Buyer Space](/buyer-spaces)) |
 | **Meeting** | Generic | Transcript + key takeaways + action items, no trailer |
 
 Pick the right kind at scheduling time when possible, it determines which pipeline runs and what gets generated.
+
+Two more kinds exist but never appear in Calls: a recording made in the browser and a finished video uploaded as-is. Both are already trailers, live on the **Trailers** screen, and cannot be re-tagged.

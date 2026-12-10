@@ -48,7 +48,7 @@ In an expanded thread:
 </Steps>
 
 <Tip>
-  The signed link in the email expires after 30 days. If a prospect tries to resume an old conversation past that, they'll see a polite "this link expired" page with a fresh CTA back to your share link.
+  The link in the email does not expire. It stops working only if the trailer is deleted or that person's link is revoked.
 </Tip>
 
 ## Generate Follow-Up Message
@@ -65,52 +65,53 @@ The **Generate Follow-Up Message** button (above the chapter list on the trailer
   </Step>
 
   <Step title="Pick a tone">
-    Professional · Friendly · Concise · Detailed.
+    **Professional**, **Friendly**, **Enthusiastic** or **Concise**. Tick **Include timestamps** if you want key moments called out.
   </Step>
 
   <Step title="Optional: add context">
-    "Don't mention pricing yet" or "lead with the integrations question they had". Claude reads it as guidance.
+    Under **Additional Context (optional)**, type guidance such as "Don't mention pricing yet" or "lead with the integrations question they had".
   </Step>
 
-  <Step title="Review the draft">
-    Edit inline. The AI is good but not perfect.
+  <Step title="Click Generate with AI and edit the draft">
+    Edit the message in place. The AI is good but not perfect. Leave the `{{first_name}}`, `{{share_link}}` and `{{sender_name}}` placeholders where they are: each person gets their own name and their own link. Type a first name next to **Preview as** to see how it reads for one person.
   </Step>
 
-  <Step title="Copy and paste into your email tool">
-    TrailerCast doesn't send the email for you (intentional, keeps you in control).
+  <Step title="Check the recipients">
+    The people from the call are listed under **Recipients**. Remove anyone, or add a first name and email.
+  </Step>
+
+  <Step title="Click Send to N recipients">
+    TrailerCast emails each person their own copy with their own tracked link, and shows **Sent** or **Failed** next to each name. If you would rather send it yourself, click **Copy** and paste the draft into your own email.
   </Step>
 </Steps>
 
 ## Cross-demo conversations inbox
 
-The **Conversations inbox** — the speech-bubble icon in the top ribbon (it moved out of the left sidebar in August 2026) — shows every active prospect thread across every demo you've sent. An unread badge on the icon tells you when a prospect has replied. Useful when you want to see "what's open with anyone" without clicking into each demo separately.
+The **Conversations inbox** is the speech-bubble icon in the top ribbon (it moved out of the left sidebar in August 2026). It shows every prospect thread across your trailers, documents and Decision Rooms. An unread badge on the icon tells you when a prospect has replied. Useful when you want to see "what's open with anyone" without clicking into each demo separately.
 
 ### Filters
 
-Each filter narrows independently (AND logic):
+Type part of a trailer name or a prospect's name, and set **From** and **To** dates. The filters combine. **Clear filters** resets them.
 
-- **By demo**, pick a specific trailer
-- **By prospect**, pick a specific contact
-- **By date range**, last 7 days, last 30 days, custom
+### What each row shows
 
-### Sort + organize
+Newest first. Each row shows who wrote, which trailer (or which action plan step) it is about, the kind of the last message (Question, Follow-up request or Comment), and an **Awaiting reply** tag if you haven't answered yet.
 
-- Newest first by default
-- Pin a thread to keep it visible
-- Mark resolved when a deal moves forward (or stalls)
+A company tag shows which client the thread belongs to, and threads sent from your own company's email domain are tagged **Internal** (that is you or a teammate testing a link). This is rolling out: if you don't see company tags, it isn't on for your workspace yet.
 
-## Email reply bridging
+To remove a whole thread, use the delete button on its row.
 
-When a prospect replies to TrailerCast's notification email (instead of clicking back into the share page), their reply lands back in the same thread on TrailerCast.
+## Email replies land in TrailerCast
 
-<Tip>
-  This means prospects can engage entirely via email if they prefer, they never have to click into your share page after the first visit. You see their replies in the same thread either way.
-</Tip>
+<Note>
+  Rolling out workspace by workspace. If **Settings → Email Delivery** has no **Where buyer replies go** switch, it isn't on for your workspace yet, and email replies go to your own inbox.
+</Note>
 
-How it works:
-- Outbound emails set a reply-to address scoped to that thread
-- Inbound mail to that address gets parsed and routed to the right thread
-- No mail-server setup needed on your end, handled entirely by us
+When a buyer presses Reply on a trailer follow-up email, a Decision Room share email or one of your replies, their answer is added to that conversation in TrailerCast and you get the usual prospect-message alert. Quoted history and out-of-office replies are left out.
+
+You can answer in TrailerCast, or by replying to the alert email: your reply is saved in the conversation and sent on to the buyer.
+
+An admin can switch this off under **Where buyer replies go** in **Settings → Email Delivery**. Replies to new emails then go to the seller's own inbox. There is no mail-server setup on your side either way.
 
 ## Conversations in a Decision Room
 
@@ -121,6 +122,7 @@ In a room, everything on the link you sent to one person is one conversation, th
 - **A colleague who replies by email joins the conversation.** If your buyer forwards the email and a colleague replies, their message appears under their own name, marked "by email", and they get your later replies by email. To share the room itself with them, add them on the People tab.
 - **You are told when an email did not go.** After you reply, the app names anyone who was not emailed and why. The message is still saved, and they see it when they next open their link.
 - **Attachments on an emailed reply are not added to the room.** The conversation shows a note naming the files.
+- **Link a document or trailer** (rolling out). In a room message, type **#** and pick a document or trailer from the room. The buyer gets a clickable link. If typing # does nothing, it isn't on for your workspace yet.
 
 ### One conversation with several buyers
 

@@ -45,7 +45,7 @@ The API deliberately withholds some things TrailerCast holds:
 
 - Fields documented as nullable will be `null`, never absent, when there is no value — you can rely on the key existing.
 - Arrays are `[]` when empty, never `null`.
-- **Nothing is invented.** A call summary field the AI did not produce is `null` or `[]`. In particular the summarisers do not produce objections or sentiment today; `painPoints`, `openQuestions`, and `qualificationVerdict` are the nearest signals. See [What is not available](/api-reference/introduction#availability).
+- **Nothing is invented.** A call summary field the AI did not produce is `null` or `[]`. In particular the summarisers do not produce objections or sentiment today; `painPoints`, `openQuestions`, and `qualificationVerdict` are the nearest signals. See [Privacy boundaries](#privacy-boundaries) above for what the API deliberately withholds.
 
 ## Unknown fields and event types
 
