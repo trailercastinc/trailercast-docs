@@ -1,0 +1,153 @@
+---
+title: "Passer en revue une bande-annonce"
+description: "Le tour de la page de révision d’une bande-annonce : chaque panneau, chaque action."
+icon: "eye"
+---
+
+Quand le traitement d’une démo est terminé, vous arrivez sur la page de révision de la bande-annonce. C’est là que vous passerez le plus de temps. Voici ce qu’on y trouve.
+
+## Retrouver une bande-annonce plus tard
+
+Tout ce que vous avez créé se trouve sous **Bandes-annonces** dans la barre latérale gauche, réparti en deux onglets :
+
+<CardGroup cols={2}>
+  <Card title="Affaire" icon="handshake">
+    Les bandes-annonces tirées d’un appel précis, rangées avec l’affaire d’où elles viennent. C’est l’archive rétrospective : rouvrez-en une pour copier son lien de partage, vérifier l’engagement ou produire un nouveau suivi.
+  </Card>
+  <Card title="Réutilisable" icon="repeat">
+    Microdémos, aperçus du produit et vidéos explicatives que vous enregistrez une fois et envoyez dans de nombreuses affaires. Ajoutez-les à n’importe quelle salle de décision ou à n’importe quel suivi.
+  </Card>
+</CardGroup>
+
+La recherche, le filtre de statut, le filtre de créateur, la plage de dates et le tri s’appliquent à toute votre liste de bandes-annonces, pas seulement à ce qui est à l’écran : l’en-tête indique le nombre de résultats (« 50 sur 214 affichées ») et **Afficher plus** charge le reste. Passez de la vue **Grille** à vignettes à la vue **Liste**, plus compacte, avec le bouton à droite de la rangée de filtres; votre onglet, votre tri et votre vue sont retenus pour la prochaine fois.
+
+Une bande-annonce dans le mauvais onglet se déplace avec **Déplacer vers Réutilisable** / **Déplacer vers Affaire** dans son menu ⋮. Rien n’est réencodé : c’est le même enregistrement, simplement classé autrement.
+
+L’onglet détermine aussi le comportement d’une bande-annonce dans les [salles de décision](/fr/buyer-spaces) : une bande-annonce **Affaire** appartient à une seule salle à la fois, tandis qu’une bande-annonce **Réutilisable** peut être ajoutée à autant de salles que vous voulez en même temps (en cours de déploiement). Une bande-annonce réutilisable présente dans plusieurs salles doit être retirée de toutes sauf une avant de pouvoir revenir dans Affaire.
+
+**Dans quelles salles se trouve une bande-annonce** (en cours de déploiement). Dans l’écran Bandes-annonces, une petite étiquette sur chaque bande-annonce indique où elle est présentée : **Dans Acme**, **Dans Acme et Globex** ou **Dans 3 salles** (survolez-la pour voir les noms). Une bande-annonce sans étiquette ne se trouve dans aucune salle de décision. Si vous ne voyez jamais l’étiquette, la fonctionnalité n’est pas encore activée pour votre espace de travail.
+
+## Description et chapitres pour les acheteurs
+
+<Note>
+  En cours de déploiement, espace de travail par espace de travail. S’il n’y a pas de carte **Pour les acheteurs** dans l’onglet Moments forts, la fonctionnalité n’est pas encore activée pour votre espace de travail.
+</Note>
+
+Ouvrez une bande-annonce et allez à l’onglet **Moments forts**. La carte **Pour les acheteurs**, en haut, contient ce que votre acheteur lit sous le lecteur, dans les salles de décision et sur les liens de partage.
+
+- **Description.** Deux ou trois phrases, jusqu’à 600 caractères : ce que montre la vidéo et ce que la personne en retiendra.
+- **Chapitres.** Pour une vidéo sans moments forts propres, comme une vidéo terminée que vous avez téléversée ou un enregistrement fait dans le navigateur, ajoutez des chapitres avec une heure de début (comme `1:15`) et un titre. Les acheteurs peuvent cliquer sur un chapitre pour y aller, et le chapitre en cours est mis en évidence pendant la lecture. Une bande-annonce tirée d’un appel énumère déjà ses moments forts : il n’y a donc pas de chapitres à ajouter.
+- **Rédige-le pour moi.** Rédige une description et des chapitres à partir de la vidéo elle-même : l’outil examine des images sur toute la durée de la vidéo et écoute les paroles, s’il y en a. Cela prend une dizaine de secondes et fonctionne pour les vidéos de 20 minutes ou moins. Le brouillon remplit le formulaire et n’est **pas enregistré** : lisez-le, modifiez ce que vous voulez, puis cliquez sur **Enregistrer**.
+
+La description appartient à la bande-annonce : une bande-annonce réutilisable affiche donc la même dans toutes les salles où elle se trouve.
+
+## Mise en page (ordinateur)
+
+La page compte deux colonnes; sur mobile, elles s’empilent en une seule.
+
+<CardGroup cols={2}>
+  <Card title="Colonne de gauche" icon="film">
+    La vidéo et les commandes de contenu : lecteur, bande de chapitres, boutons d’action, carte thermique de l’engagement, liste de chapitres « Dans cette bande-annonce » et chronologie des prises de parole.
+  </Card>
+  <Card title="Colonne de droite" icon="rectangle-list">
+    Panneau de référence à onglets : Engagement, Moments forts, Transcription, Commentaires, Demander à Winter. Une nouvelle bande-annonce s’ouvre sur Moments forts; dès qu’un client potentiel l’a regardée, elle s’ouvre sur Engagement. Passez d’un onglet à l’autre sans perdre votre position dans la vidéo.
+  </Card>
+</CardGroup>
+
+## Le lecteur vidéo
+
+En haut de la colonne de gauche. Les commandes vidéo standard du navigateur : lecture, pause, défilement, plein écran, sous-titres, vitesse de lecture.
+
+Au-dessus du lecteur : le nom du client potentiel (légende).
+
+## Bande de chapitres en couleur
+
+Juste sous la vidéo, vous verrez une bande horizontale de blocs de couleur. Chaque bloc représente un moment choisi par l’IA.
+
+<Steps>
+  <Step title="Survolez">
+    Une infobulle affiche le libellé du moment et son heure de début.
+  </Step>
+  <Step title="Cliquez">
+    Le lecteur va à ce moment et le fait jouer automatiquement.
+  </Step>
+  <Step title="Suivez le bloc actif">
+    Pendant la lecture, le bloc du segment en cours s’illumine et s’entoure d’un petit anneau : vous savez toujours où vous en êtes.
+  </Step>
+</Steps>
+
+### Raccourcis clavier
+
+| Touche | Ce qu’elle fait |
+|---|---|
+| `[` | Aller au chapitre précédent |
+| `]` | Aller au chapitre suivant |
+
+<Tip>
+  Les raccourcis ne fonctionnent que lorsque vous n’êtes pas dans un champ de texte : ils ne nuiront pas à votre saisie dans le champ des commentaires ou dans la conversation avec Winter.
+</Tip>
+
+## Boutons d’action
+
+Sous le lecteur. Six actions :
+
+<CardGroup cols={2}>
+  <Card title="Copier le lien de partage" icon="link">
+    L’action principale. Copie une adresse `/share/<token>` dans votre presse-papiers. Envoyez-la où vous voulez; le destinataire n’a pas besoin de compte.
+  </Card>
+  <Card title="Télécharger" icon="download">
+    Enregistre le fichier MP4 de la bande-annonce sur votre disque.
+  </Card>
+  <Card title="Partager à l’interne" icon="user-group">
+    Un lien pour un collègue, sans licence TrailerCast. Il montre le raisonnement de l’IA pour chaque extrait, expire (après 14 jours par défaut, jusqu’à 90) et ne compte jamais dans l’engagement des acheteurs. Ne l’envoyez pas à un client potentiel.
+  </Card>
+  <Card title="Reconstruire avec d’autres extraits" icon="rotate" href="/fr/trailers/edit">
+    Remonter sans téléverser de nouveau. Consultez [Modifier une bande-annonce](/fr/trailers/edit).
+  </Card>
+  <Card title="Monter votre propre bande-annonce" icon="hammer" href="/fr/trailers/edit">
+    Choisissez des extraits précis pour une bande-annonce sur mesure.
+  </Card>
+  <Card title="Voir l’enregistrement complet" icon="film">
+    Ouvre une fenêtre avec la source complète, non montée.
+  </Card>
+</CardGroup>
+
+## Carte thermique de l’engagement
+
+Sous les boutons d’action. Codée par couleur : les moments chauds (revus à plusieurs reprises) sont en rouge, les moments froids en bleu. Elle apparaît dès que les clients potentiels commencent à regarder la bande-annonce.
+
+C’est votre signal de rétroaction le plus utile. **Ouvrez votre prochaine conversation avec ce qu’ils ont revu.**
+
+## Liste de chapitres « Dans cette bande-annonce »
+
+La liste numérotée de chaque moment, dans l’ordre : titre de la fonctionnalité, avantage, heure.
+
+Chaque ligne a une pastille **« Voir le segment complet »** (quand l’enregistrement source est disponible) : un clic ouvre l’enregistrement complet au début de cet extrait dans la réunion d’origine. Pratique pour voir ce qui a mené à un moment fort.
+
+## Chronologie des prises de parole
+
+Sous la liste de chapitres : qui a parlé et quand, chaque intervenant sur sa propre ligne. Cliquez sur un segment pour ouvrir l’enregistrement complet à ce moment. Pratique pour savoir ce que le client potentiel a dit à la 22e minute sans parcourir une transcription.
+
+La transcription complète se trouve dans l’onglet **Transcription** du panneau de droite.
+
+## Le panneau de droite
+
+Cinq onglets couvrent tout ce qui ne porte pas directement sur la vidéo. Consultez [Onglets du panneau de droite](/fr/trailers/right-rail) pour le détail complet.
+
+## Façons de travailler courantes
+
+<CardGroup cols={2}>
+  <Card title="Réviser avant d’envoyer" icon="square-check">
+    1. Regardez la bande-annonce du début à la fin
+    2. Vérifiez l’exactitude de l’onglet Moments forts et de la transcription
+    3. Si quelque chose cloche, cliquez sur Reconstruire avec d’autres extraits
+    4. Une fois satisfait, cliquez sur Copier le lien de partage
+  </Card>
+  <Card title="Faire un suivi après l’engagement" icon="reply">
+    1. Ouvrez l’onglet Engagement du panneau de droite
+    2. Voyez quels moments le client potentiel a revus
+    3. Ouvrez l’onglet Demander à Winter
+    4. Demandez « Rédige un suivi qui commence par [son moment chaud] »
+    5. Copiez la réponse et collez-la dans votre courriel
+  </Card>
+</CardGroup>

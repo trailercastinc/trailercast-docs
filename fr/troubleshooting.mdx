@@ -1,0 +1,120 @@
+---
+title: "Dépannage"
+description: "Problèmes courants et comment les régler."
+icon: "wrench"
+---
+
+<AccordionGroup>
+  <Accordion title="Le téléversement d’une bande-annonce reste bloqué à 35 % (transcription)">
+    Cause la plus fréquente : le fichier audio est corrompu ou presque silencieux. Exportez-le de nouveau à partir de votre outil source avec une piste audio claire. Si le problème persiste, [communiquez avec le soutien](mailto:hello@trailercast.io) en indiquant l’identifiant de la démo.
+  </Accordion>
+
+  <Accordion title="Le bouton « Voir l’enregistrement complet » ne fonctionne pas">
+    L’enregistrement source n’a pas été conservé (anciennes démos) ou le téléversement vers R2 est toujours en cours (démos très récentes). Attendez 1 à 2 minutes après la fin du traitement de la démo, puis réessayez.
+
+    Les démos plus anciennes (antérieures à la phase 2D) ne conservaient pas la source : pour celles-ci, ce bouton restera toujours indisponible.
+  </Accordion>
+
+  <Accordion title="La bande-annonce joue, mais le son est décalé par rapport à l’image">
+    Dans 95 % des cas, c’est un problème de cache du navigateur. Forcez l’actualisation (Ctrl+Shift+R / Cmd+Shift+R). Si le décalage persiste, [communiquez avec le soutien](mailto:hello@trailercast.io) en joignant une capture d’écran.
+  </Accordion>
+
+  <Accordion title="Le robot du calendrier ne s’est pas joint à ma réunion">
+    Vérifiez dans **Appels**, sur la bande **À suivre** au-dessus de la liste (dans l’ancienne présentation, l’onglet **À venir**) : le robot avait-il seulement été planifié?
+
+    - **Aucun robot planifié** : la planification automatique ignore les réunions purement internes, les réunions de moins de 10 minutes, les réunions sans lien Zoom, Meet ou Teams, et toute réunion dont le titre ou la description contient « no notes », « no record », « no notetaker », « do not record » ou « private ». Il n’y a pas de liste de mots-clés à modifier. Planifiez vous-même le robot à partir de **Intégrations → Planifier un robot pour une réunion**.
+    - **Robot planifié, mais il ne s’est pas joint** : la cause la plus fréquente est un changement de l’URL de la réunion après la planification du robot. Collez toujours de nouveau l’URL si votre outil de réunion en a généré une nouvelle.
+  </Accordion>
+
+  <Accordion title="Un client potentiel dit qu’il ne peut pas ouvrir le lien de partage">
+    Cause la plus fréquente : le lien a été révoqué. Vérifiez le menu des paramètres de la démo : un indicateur « Révoqué » s’y affiche. Si le lien a été révoqué par erreur, vous pouvez en émettre un nouveau.
+
+    Moins fréquent : le jeton de partage a été bloqué par le pare-feu d’une entreprise. Solution de rechange : générez un nouveau lien de partage, ou envoyez la bande-annonce téléchargée en pièce jointe MP4.
+  </Accordion>
+
+  <Accordion title="Les changements au formulaire de personnalisation de l’IA ne semblent pas s’appliquer">
+    Les mises à jour prennent effet au **prochain** appel à l’IA. Si vous avez enregistré vos changements et relancé une fonctionnalité quelques secondes plus tard, le cache était peut-être encore en cours de vidage. Réessayez 30 secondes plus tard.
+
+    Pour vérifier : ouvrez Demander à Winter et demandez « Quelle est la description de mon entreprise? ». S’il vous répond avec votre texte le plus récent, le formulaire est actif.
+  </Accordion>
+
+  <Accordion title="Erreur « Annulation impossible » en cliquant sur Ne pas enregistrer">
+    Cas limite connu lorsque le robot s’est déjà joint à la réunion (Recall.ai bloque l’annulation une fois la réunion commencée).
+
+    **Solutions de rechange :**
+    - Retirez le robot à partir de la réunion elle-même (clic droit → expulser le participant)
+    - Attendez la fin de la réunion et supprimez l’enregistrement qui en résulte
+    - Si vous êtes administrateur principal : marquez l’enregistrement comme privé pour qu’il ne soit pas visible par votre équipe
+  </Accordion>
+
+  <Accordion title="Ma bande-annonce affiche 0 moment">
+    Cela signifie que l’IA n’a trouvé aucun moment fort avec un degré de confiance suffisant. Causes fréquentes :
+    - L’enregistrement était très court (moins de 5 minutes)
+    - Surtout des diapositives sans commentaire verbal
+    - La qualité audio était mauvaise (forte compression, son coupé, beaucoup de bruit de fond)
+    - Surtout des échanges informels, sans réelle démonstration du produit
+
+    **Solution de rechange** : utilisez **Créer votre propre bande-annonce** pour choisir les extraits vous-même.
+  </Accordion>
+
+  <Accordion title="La connexion me déconnecte sans arrêt">
+    Cause la plus fréquente : les témoins (cookies) sont bloqués, ou les témoins tiers sont désactivés dans les paramètres de votre navigateur. Ajoutez `app.trailercast.io` à votre liste de témoins autorisés.
+
+    Si vous utilisez 1Password ou LastPass, ils remplissent parfois automatiquement des identifiants périmés : désactivez le remplissage automatique sur le domaine TrailerCast.
+  </Accordion>
+
+  <Accordion title="Un collègue ou un acheteur dit n’avoir jamais reçu notre courriel">
+    Presque toujours, un filtre de courriel d’entreprise (le plus souvent Microsoft 365) l’a placé dans les courriels indésirables ou en quarantaine.
+
+    - Demandez-lui de vérifier ses **courriels indésirables** et son résumé de **quarantaine**, puis de marquer le message comme légitime.
+    - N’attendez pas le courriel : utilisez **Copier le lien** dans le panneau de partage de la salle de décision, **Copier le lien de partage** sur une bande-annonce, ou **Copier le lien** sur une invitation d’équipe en attente, et envoyez le lien vous-même.
+    - Si un partage échoue avec le message « Le destinataire figure sur la liste de désabonnement » alors que la personne ne s’est pas désabonnée, un analyseur de courriels l’a peut-être fait à sa place (corrigé le 27 novembre 2026). Un administrateur peut retirer l’adresse dans **Paramètres → Livraison des courriels**.
+    - Pour une solution permanente, envoyez à son équipe informatique la page [Liste d’autorisation des courriels](/fr/email-allowlisting).
+  </Accordion>
+  <Accordion title="Impossible d’inviter un collègue (le bouton ne fonctionne pas ou affiche une erreur)">
+    Deux causes fréquentes :
+    - **Limite de sièges atteinte** : vous avez atteint le nombre de sièges de votre abonnement. Écrivez-nous à partir de **Paramètres → Facturation → Nous joindre** pour ajouter des sièges, ou retirez un membre existant de l’équipe.
+    - **Déjà invité ou déjà dans l’équipe** : une seule invitation active est permise par adresse courriel. Révoquez l’ancienne dans **Invitations en attente** et envoyez-la de nouveau (ou utilisez **Renvoyer** si ce bouton vous est offert).
+  </Accordion>
+
+  <Accordion title="La salle de décision ne se publie pas">
+    Cause la plus fréquente : des champs obligatoires sont manquants. Chaque section comporte des champs obligatoires (par exemple, la section Découverte exige au moins un point de friction). Repérez les erreurs surlignées en rouge dans l’éditeur.
+
+    Moins fréquent : l’identifiant d’adresse (slug) que vous avez choisi est déjà utilisé ailleurs dans TrailerCast. Choisissez-en un plus précis.
+  </Accordion>
+
+  <Accordion title="Le paiement Stripe échoue">
+    Causes fréquentes :
+    - Carte refusée (le plus fréquent : essayez une autre carte)
+    - Le navigateur bloque le domaine de Stripe (vérifiez votre bloqueur de publicités)
+    - Le paiement exige une vérification 3D Secure que vous n’avez pas terminée (recommencez le paiement et surveillez la fenêtre de vérification)
+
+    Échecs répétés : écrivez à billing@trailercast.io en indiquant l’heure; nous pouvons vous facturer manuellement.
+  </Accordion>
+
+  <Accordion title="Le clonage de voix produit une narration robotique">
+    Deux causes fréquentes :
+    - **Échantillon trop court** : visez de 20 à 30 secondes, et non de 5 à 10
+    - **Bruit de fond dans l’échantillon** : enregistrez de nouveau dans une pièce silencieuse, sans écho
+
+    Si la voix reste robotique avec un échantillon propre de 30 secondes, utilisez plutôt une voix préenregistrée du catalogue de voix.
+  </Accordion>
+
+  <Accordion title="L’exportation ou le téléchargement ne contient pas mes démos récentes">
+    Cause la plus fréquente : vous filtrez par date ou par propriétaire. Réinitialisez les filtres et réessayez.
+
+    Si elles manquent vraiment : communiquez avec le soutien en indiquant la période et le nom des clients potentiels que vous cherchez; nous pouvons les retrouver directement dans la base de données.
+  </Accordion>
+</AccordionGroup>
+
+## Toujours bloqué?
+
+[hello@trailercast.io](mailto:hello@trailercast.io) : réponse habituelle en moins de 4 heures ouvrables.
+
+Dans votre courriel, indiquez :
+- Une courte description de ce que vous tentiez de faire
+- Une capture d’écran ou un enregistrement d’écran (si le problème est visuel)
+- L’identifiant de la démo ou l’URL, si le problème concerne un enregistrement précis
+- Votre navigateur et votre système d’exploitation
+
+Cela accélère considérablement notre réponse.

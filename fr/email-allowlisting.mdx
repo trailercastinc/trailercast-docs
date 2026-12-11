@@ -1,0 +1,64 @@
+---
+title: "Liste d’autorisation des courriels pour les équipes informatiques"
+description: "Tout ce dont un administrateur de messagerie a besoin pour vérifier les courriels de TrailerCast et s’assurer qu’ils parviennent aux boîtes de réception de votre équipe."
+icon: "envelope-circle-check"
+---
+
+Cette page s’adresse à l’administrateur informatique ou de la sécurité d’une entreprise qui **reçoit** des courriels de TrailerCast, généralement parce qu’un fournisseur que votre équipe évalue utilise TrailerCast pour lui transmettre des vidéos de démonstration, des documents et des salles de décision. N’hésitez pas à la transmettre au vôtre.
+
+## Ce que TrailerCast envoie
+
+Chaque message est déclenché par une personne chez le fournisseur : une invitation à une salle de décision, une vidéo de démonstration partagée, une réponse à un commentaire laissé par votre collègue, ou un rappel concernant une action sur laquelle votre équipe s’est entendue. TrailerCast n’envoie **aucun envoi massif, aucun courriel de marketing et aucune séquence automatisée**. Chaque message commercial comporte les en-têtes de désabonnement en un clic de la RFC 8058, qui sont respectés immédiatement.
+
+## Détails d’authentification
+
+| Propriété | Valeur |
+|---|---|
+| Domaine d’expédition (From) | `trailercast.io` (p. ex. `hello@trailercast.io`). Le nom affiché est celui de la personne qui a envoyé le message, sous la forme « Dana Lee via TrailerCast » |
+| Enveloppe / Return-Path | `send.trailercast.io` (Amazon SES, par l’intermédiaire de Resend) |
+| SPF | `send.trailercast.io` → `v=spf1 include:amazonses.com ~all` |
+| Sélecteur DKIM | `resend._domainkey.trailercast.io`, signature `d=trailercast.io` |
+| DMARC | Publié et appliqué sur `trailercast.io` |
+| Domaines des liens | `app.trailercast.io` (actuel) et `trailercast.cloud` (anciens messages) |
+
+SPF, DKIM et DMARC réussissent et sont alignés sur chaque message. Vous pouvez le vérifier dans l’en-tête `Authentication-Results` de n’importe quel message reçu.
+
+<Note>
+  Certains fournisseurs envoient leurs courriels de partage TrailerCast à partir de leur propre boîte aux lettres (Gmail ou Outlook) ou de leur propre domaine d’entreprise. Ces messages sont authentifiés par le domaine du fournisseur, et non par `trailercast.io` : les détails ci-dessus ne s’y appliquent donc pas, et ils n’ont besoin d’aucune règle d’autorisation propre à TrailerCast. Les liens qu’ils contiennent pointent tout de même vers `app.trailercast.io`.
+</Note>
+
+## Autoriser TrailerCast dans Microsoft 365
+
+L’une ou l’autre des options suivantes, par ordre de préférence :
+
+<Steps>
+  <Step title="Libérer le message et le signaler comme légitime (aucun administrateur requis)">
+    Le destinataire ouvre sa quarantaine (le courriel récapitulatif « Microsoft 365 quarantine » ou `security.microsoft.com/quarantine`), sélectionne le message de TrailerCast, puis clique sur **Release** et **Report as not junk**. Cela entraîne directement le filtre de votre locataire et suffit généralement à lui seul.
+  </Step>
+  <Step title="Ajouter un domaine autorisé (administrateur)">
+    Dans Microsoft 365 Defender : **Email &amp; collaboration → Policies &amp; rules → Threat policies → Anti-spam policies**, modifiez votre stratégie entrante et ajoutez `trailercast.io` aux **Allowed domains**.
+  </Step>
+  <Step title="Règle de flux de messagerie limitée au courriel authentifié (administrateur, la plus précise)">
+    Dans le centre d’administration Exchange, créez une règle de flux de messagerie : *si* le domaine de l’expéditeur est `trailercast.io` **et** que l’en-tête `Authentication-Results` du message contient `dmarc=pass`, *alors* fixez le niveau de confiance du courrier indésirable (SCL) à **-1**. La condition `dmarc=pass` garantit qu’un message usurpé ne pourra jamais profiter de l’exemption.
+  </Step>
+</Steps>
+
+## Autoriser TrailerCast dans Google Workspace
+
+Dans la console d’administration : **Apps → Google Workspace → Gmail → Spam, phishing and malware**, ajoutez `trailercast.io` à la liste des **approved senders** de votre stratégie antispam, ou créez une passerelle entrante ou une entrée de liste d’autorisation pour le courriel qui réussit DMARC pour `trailercast.io`.
+
+## Autoriser nos liens dans Defender Safe Links
+
+Si votre locataire réécrit ou bloque les liens, ajoutez `app.trailercast.io/*` à **Do not rewrite the following URLs** dans votre stratégie Safe Links (Microsoft 365 Defender : **Policies & rules → Threat policies → Safe Links**), ou autorisez l’URL dans la **Tenant Allow/Block List**. Les anciens messages peuvent contenir des liens vers `trailercast.cloud`, qui redirige au même endroit.
+
+## À propos de l’analyse des liens
+
+Les liens de TrailerCast peuvent être analysés sans risque. Defender Safe Links et les produits semblables peuvent récupérer et ouvrir nos URL librement :
+
+- **Les liens de partage ne sont pas à usage unique.** Ouvrir un lien de salle de décision ou de bande-annonce autant de fois qu’on le veut ne change rien, et une visite n’est comptée comme un visionnement qu’après une interaction réelle d’une personne avec la page.
+- **Ouvrir un lien ne déclenche jamais d’action.** Le lien de désabonnement, le lien d’invitation à une équipe et le lien de vérification de l’adresse courriel ouvrent chacun une page avec un bouton; rien ne se passe tant qu’une personne n’a pas appuyé dessus. (Avant le 27 novembre 2026, le lien de désabonnement agissait dès son ouverture, ce qui permettait à un analyseur de désabonner un destinataire. Si une personne de votre entreprise ne reçoit plus les courriels TrailerCast d’un fournisseur, demandez à ce fournisseur de rétablir l’adresse dans Paramètres → Livraison des courriels de son espace de travail TrailerCast.)
+- **Aucun identifiant n’est demandé** pour consulter ce qui a été partagé. On ne demande jamais de mot de passe à un destinataire pour ouvrir une salle de décision ou une bande-annonce.
+
+## Questions
+
+Écrivez à [hello@trailercast.io](mailto:hello@trailercast.io) : une vraie personne vous répondra.

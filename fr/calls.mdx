@@ -1,0 +1,159 @@
+---
+title: "Appels"
+description: "La boîte de réception unique pour tout ce qui est enregistré : démos, appels de qualification et réunions."
+icon: "phone"
+---
+
+L’écran Appels est votre boîte de réception pour chaque enregistrement : trois types d’enregistrement (Démo / Appel de qualification / Réunion), une seule liste.
+
+## La boîte de réception Appels
+
+<Note>La disposition décrite ici est en cours de déploiement, espace de travail par espace de travail, depuis le 4 septembre 2026. Si votre écran Appels affiche encore les onglets **À venir** et **Terminés**, vous avez l’ancienne disposition : À venir contient les preneurs de notes planifiés (vues Liste / Jour / Semaine / Mois) et Terminés contient les enregistrements sous forme de grille de cartes, avec les mêmes filtres.</Note>
+
+**Appels**, dans le menu de gauche, ouvre directement vos enregistrements, du plus récent au plus ancien. Rien à franchir avant.
+
+- **Liste** est la vue par défaut : chaque ligne affiche une vignette, le titre et le titre d’une ligne rédigé par l’IA, le type d’enregistrement, la date, la durée et l’état. **Grille** passe à des cartes avec une image d’aperçu plus grande. Votre choix est mémorisé.
+- **Une seule barre d’outils** : le type (Tous / Démos / Qualification / Réunions), une zone de recherche qui couvre l’entreprise, le client potentiel, le nom du fichier et le titre de l’IA, un sélecteur de responsable pour les administrateurs (**Moi seulement**, **Toute l’équipe** ou un coéquipier) et une plage de dates. Le filtre de type est aussi mémorisé.
+- Le menu **⋮** de chaque ligne ou carte propose **Reclassifier…** et, pour les administrateurs principaux, **Rendre privé / public**.
+
+## Appels à venir
+
+Les preneurs de notes planifiés se trouvent dans une bande compacte **À suivre**, au-dessus de la liste : une puce par réunion avec l’heure, le type d’enregistrement, un point ambré quand le type reste à confirmer, et **Rejoindre** (si vous ne voyez pas **Rejoindre**, cette fonction n’est pas encore activée pour votre espace de travail). Cliquez sur une puce pour ouvrir l’appel et confirmer son type. **Gérer** déploie la bande en lignes complètes avec les actions ci-dessous. Quand rien n’est planifié, la bande se réduit à une seule ligne avec un lien vers Intégrations.
+
+Cet écran n’a plus de vue calendrier : le widget Appels à venir de la barre latérale et votre propre calendrier montrent déjà ce qui est prévu aujourd’hui.
+
+### Actions sur un appel à venir
+
+Cliquez sur une réunion dans **À suivre** pour confirmer ou changer son type d’enregistrement avant qu’elle commence. Cliquez sur **Gérer** pour les actions :
+
+- **Ne pas enregistrer** : annule le preneur de notes, et la réunion n’est pas enregistrée. Offert jusqu’à ce que le preneur de notes commence à se joindre, à la personne à qui appartient le preneur de notes et à l’administrateur principal.
+- **Arrêter l’enregistrement** : affiché pendant que le preneur de notes est dans l’appel. Il quitte immédiatement et ce qu’il a enregistré est conservé.
+- **Réessayer** : affiché sur une réunion dont la planification a échoué. Le preneur de notes est replanifié à la prochaine vérification du calendrier, dans un délai d’environ 10 minutes.
+
+<Tip>
+  Choisir le bon type AVANT la réunion fait gagner du temps : le bon traitement s’exécute du premier coup. Le changer APRÈS fonctionne aussi, mais l’enregistrement est traité de nouveau.
+</Tip>
+
+### Pendant l’enregistrement d’un appel
+
+L’entrée de la réunion dans **À suivre** indique ce que fait le preneur de notes : **Connexion en cours**, **En attente d’admission** (il est dans la salle d’attente et quelqu’un doit l’admettre), **Dans l’appel, sans enregistrer** (il est dans la réunion, mais n’a pas encore été autorisé à enregistrer, par exemple parce que l’hôte n’a pas approuvé l’enregistrement), **Enregistrement en cours**, puis **Finalisation de l’enregistrement** une fois qu’il est parti. L’enregistrement lui-même apparaît dans la liste quelques minutes après le départ du preneur de notes, pas pendant l’appel.
+
+Le preneur de notes quitte quand la dernière personne quitte la réunion. Si quelqu’un reste connecté, il reste aussi. Pour l’arrêter vous-même, cliquez sur **Gérer**, puis sur **Arrêter l’enregistrement** : le preneur de notes quitte immédiatement et ce qu’il a enregistré est conservé. **Arrêter l’enregistrement** est offert à la personne à qui appartient le preneur de notes et à l’administrateur principal.
+
+**Ne pas enregistrer** est différent : cela signifie aucun enregistrement du tout, et c’est offert jusqu’à ce que le preneur de notes commence à se joindre. Une fois le preneur de notes dans l’appel, utilisez **Arrêter l’enregistrement**, ou retirez vous-même le preneur de notes de la réunion. Pour jeter un enregistrement après coup, supprimez l’appel.
+
+## Page de détail d’un appel
+
+Cliquez sur n’importe quel appel terminé pour l’ouvrir. Une démo terminée ouvre la page de sa bande-annonce; les appels de qualification et les réunions ouvrent la page d’appel décrite ici, qui reprend la page de révision des bandes-annonces en l’adaptant aux appels.
+
+### Disposition
+
+- **Grand lecteur vidéo** à gauche
+- **Bande de chapitres par sujet, codée par couleur**, juste en dessous (tirée de l’extraction des sujets par l’IA)
+- **Visualisation du temps de parole** (qui a parlé quand)
+- **Onglets du panneau de droite** : Résumé · Sujets · Transcription · Commentaires · Demander à Winter
+
+### Onglets
+
+<Tabs>
+  <Tab title="Résumé">
+    Pour les **appels de qualification** : un titre d’une ligne, le verdict de l’IA (qualifié, peut-être ou non qualifié) avec son raisonnement, et des listes pour les points de friction, la situation actuelle, les résultats souhaités, les critères de décision, les prochaines étapes, les parties prenantes, l’échéancier et les signaux budgétaires. Le verdict est une suggestion; c’est vous qui décidez. Ce résumé est réservé à votre équipe : les acheteurs ne le voient jamais, même si l’appel est ajouté à une salle de décision.
+
+    Pour les **réunions** : les points clés, les décisions prises, les actions à faire, les questions en suspens, les participants et une courte note de contexte pour le prochain appel.
+  </Tab>
+
+  <Tab title="Sujets">
+    La liste des chapitres : chaque sujet repéré par l’IA, avec un court résumé et un horodatage cliquable pour s’y rendre.
+  </Tab>
+
+  <Tab title="Transcription">
+    La transcription complète, avec le nom de chaque intervenant, sa propre zone de recherche et un bouton Copier. Cliquez sur n’importe quelle ligne pour y amener la vidéo.
+  </Tab>
+
+  <Tab title="Commentaires">
+    Commentaires internes de l’équipe et @mentions. Le même composant que sur la page de révision des bandes-annonces.
+  </Tab>
+
+  <Tab title="Demander à Winter">
+    Questions-réponses par IA fondées précisément sur la transcription et le résumé de cet appel. La conversation est conservée quand vous changez d’onglet ou actualisez la page pendant la session.
+  </Tab>
+</Tabs>
+
+### Renommer les intervenants
+
+Pour corriger le nom d’un intervenant, repérez le panneau du temps de parole sous la vidéo et double-cliquez sur le nom, ou cliquez sur le crayon à côté. Le nouveau nom est utilisé dans la transcription et la ligne du temps.
+
+### Appels de qualification : la décision
+
+Au bas d’un appel de qualification se trouvent deux boutons. **Créer une salle de décision** lance une salle remplie à partir de l’appel (mot de bienvenue, résumé de la découverte, personnes), que vous révisez avant de la partager. **Marquer comme non qualifié** consigne que l’affaire ne va pas de l’avant, avec une raison facultative, et peut être annulé.
+
+Une réunion peut aussi lancer une salle de décision : ouvrez la réunion et cliquez sur **Créer une salle de décision**; le plan est amorcé à partir des actions à faire de la réunion. Si vous ne voyez pas le bouton sur une réunion, cette fonction n’est pas encore activée pour votre espace de travail.
+
+### Raccourcis clavier
+
+Les mêmes que sur la page de révision des bandes-annonces. `[` et `]` pour passer d’un chapitre à l’autre.
+
+## Reclassifier un appel
+
+La classification automatique se trompe parfois (une « démo » qui s’est avérée être une découverte, une « réunion » qui était en fait un appel de qualification). Pour corriger :
+
+<Steps>
+  <Step title="Ouvrir la fenêtre de reclassification">
+    Dans la liste Appels, ouvrez le menu **⋮** de l’appel et choisissez **Reclassifier…**. Ou ouvrez un appel de qualification ou une réunion et cliquez sur **Reclassifier cet appel** sous son titre.
+  </Step>
+
+  <Step title="Choisir le bon type">
+    Démo, Appel de qualification ou Réunion. Cochez **Conserver aussi la version …** si vous voulez garder l’original et ajouter une deuxième carte du nouveau type à partir du même enregistrement.
+  </Step>
+
+  <Step title="L’appel passe dans cette catégorie">
+    Et il est traité de nouveau par le traitement approprié (ainsi, une réunion reclassée en appel de qualification obtient le verdict de qualification, etc.).
+  </Step>
+</Steps>
+
+## Ne pas enregistrer / Rendre privé
+
+### Ne pas enregistrer (appels à venir)
+
+Annule le preneur de notes : la réunion a lieu quand même, elle n’est simplement pas enregistrée. Offert jusqu’à ce que le preneur de notes commence à se joindre, à la personne à qui appartient le preneur de notes et à l’administrateur principal.
+
+### Rendre privé (enregistrements terminés)
+
+Masque l’enregistrement à tout le monde sauf à son propriétaire et à l’administrateur principal. Utile pour les conversations délicates (RH, juridique, stratégie interne).
+
+Un enregistrement privé est invisible dans :
+- La boîte de réception Appels (pour les personnes autres que le propriétaire)
+- La Bibliothèque
+- Les résultats de la recherche globale
+- Tous les rapports à l’échelle de l’équipe
+
+Le propriétaire et l’administrateur principal le voient toujours.
+
+<Warning>
+  Rendre privé est **réservé à l’administrateur principal**. Les administrateurs et les membres ne peuvent pas rendre un enregistrement privé, et c’est voulu.
+</Warning>
+
+## Supprimer un appel
+
+Ouvrez l’appel et cliquez sur **Supprimer l’appel** (en haut à droite, à côté de **Tous les appels**). Cette action supprime l’enregistrement, la transcription, le résumé et tous les liens de partage, et elle est irréversible. Si vous ne voyez pas le bouton, cette fonction n’est pas encore activée pour votre espace de travail.
+
+## Les trois types d’enregistrement
+
+| Type | Traitement | Ce que vous obtenez |
+|---|---|---|
+| **Démo** | Complet | Bande-annonce + transcription + moments forts + résumé + synthèse de l’affaire |
+| **Appel de qualification** | Allégé | Transcription + résumé IA avec un verdict de qualification, sans bande-annonce ([à transformer en salle de décision](/fr/buyer-spaces)) |
+| **Réunion** | Générique | Transcription + points clés + actions à faire, sans bande-annonce |
+
+Choisissez le bon type dès la planification si possible : cela évite une reclassification plus tard.
+
+Deux autres types existent, mais n’apparaissent jamais dans Appels : un enregistrement fait dans le navigateur et une vidéo finale téléversée telle quelle. Les deux sont déjà des bandes-annonces, se trouvent à l’écran **Bandes-annonces** et ne peuvent pas être reclassés.
+
+Un preneur de notes planifié à partir de votre calendrier commence comme Réunion, ou comme Démo quand le titre de la réunion contient le mot « demo ». Un preneur de notes que vous planifiez à la main commence comme Appel de qualification, sauf si vous choisissez un autre type.
+
+## Ce qui n’est PAS dans Appels
+
+Appels sert à **tout ce qui est enregistré par un robot ou téléversé comme enregistrement**. Ce n’est PAS :
+- Le journal d’activités de votre CRM (il se trouve ailleurs si vous avez fait l’intégration)
+- Une liste de réunions à venir sans robot planifié (elles se trouvent dans votre outil de calendrier)
+- Une liste de fils de courriels (ils se trouvent dans Conversations)

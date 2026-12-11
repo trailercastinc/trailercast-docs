@@ -1,0 +1,105 @@
+---
+title: "Inviter votre équipe"
+description: "Ajoutez des collègues, attribuez des rôles et configurez les autorisations."
+icon: "users"
+---
+
+<Note>
+  Où le trouver : **Sécurité et autorisations** dans la barre latérale gauche (administrateurs), ou votre avatar → **Équipe et autorisations**.
+</Note>
+
+## Inviter un collègue
+
+<Steps>
+  <Step title="Trouvez Inviter un collègue">
+    Sur la page Sécurité et autorisations, sous la liste des membres.
+  </Step>
+
+  <Step title="Entrez son courriel et envoyez">
+    Tapez le courriel professionnel de votre collègue et cliquez sur **Envoyer l’invitation**. Chaque invitation donne le rôle de **membre**, sauf si vous en choisissez un autre (voir la note ci-dessous).
+  </Step>
+
+  <Step title="Votre collègue reçoit un courriel">
+    Un lien d’inscription en un clic qui le rattache à l’espace de travail de votre entreprise, valide pendant 7 jours. Il suit la même configuration, sans l’étape de création de l’entreprise. L’invitation reste sous **Invitations en attente** jusqu’à son acceptation, et vous pouvez la révoquer à partir de là.
+  </Step>
+
+  <Step title="Nommez-le administrateur, si vous le souhaitez">
+    Une fois l’invitation acceptée, cliquez sur **Promouvoir** à côté de son nom dans la liste des membres. **Rétrograder** annule l’opération. Le rôle d’administrateur principal est toujours réservé à une seule personne et ne change de main que par transfert.
+  </Step>
+</Steps>
+
+<Note>
+  En cours de déploiement, espace de travail par espace de travail, depuis le 18 novembre 2026 : une liste déroulante **Rôle** à côté du champ de courriel permet à un administrateur d’inviter directement quelqu’un comme **administrateur**, sans passer par la promotion. Si vous ne voyez pas cette liste, elle n’est pas encore activée pour votre espace de travail. Invitez la personne, puis promouvez-la.
+</Note>
+
+Seul un administrateur peut inviter un autre administrateur. Un membre qui a reçu l’autorisation d’inviter peut inviter des membres.
+
+## Si le courriel d’invitation n’arrive pas
+
+Les filtres de courriel des entreprises, Microsoft 365 en particulier, placent parfois l’invitation dans les courriels indésirables ou la mettent en quarantaine. Demandez d’abord à votre collègue de vérifier ces deux endroits. L’invitation provient de `hello@trailercast.io`, affiche votre nom comme expéditeur, et les réponses vous parviennent.
+
+<Note>
+  En cours de déploiement, espace de travail par espace de travail, depuis le 27 novembre 2026 : chaque ligne sous **Invitations en attente** offre **Renvoyer** et **Copier le lien**, et indique ce qu’il est advenu du courriel (envoyé, accepté par leur serveur de courriel, retardé ou rejeté). **Copier le lien** vous donne un lien d’invitation à envoyer vous-même, dans Teams, Slack ou votre propre courriel. Traitez-le comme l’invitation elle-même : quiconque l’ouvre peut se joindre à l’espace sous l’identité de cette personne. Le lien du courriel d’origine continue de fonctionner. Si vous ne voyez pas ces boutons, ils ne sont pas encore activés pour votre espace de travail; révoquez l’invitation et renvoyez-la, ou écrivez à [hello@trailercast.io](mailto:hello@trailercast.io) et nous vous enverrons un lien.
+</Note>
+
+« Accepté par leur serveur de courriel » signifie que le serveur de leur entreprise a reçu le message. Il peut encore être filtré vers les courriels indésirables ou la quarantaine par la suite; c’est là que **Copier le lien** est utile. Leur équipe informatique peut autoriser nos courriels de façon permanente en suivant les étapes de [Liste d’autorisation des courriels](/fr/email-allowlisting).
+
+<Tip>
+  Les collègues invités héritent de votre forfait; vous n’avez pas à mettre leur compte à niveau séparément.
+</Tip>
+
+## Les rôles en un coup d’œil
+
+<CardGroup cols={3}>
+  <Card title="Administrateur principal" icon="crown">
+    Un seul par entreprise, non modifiable. Détient toutes les autorisations et peut transférer le rôle à un collègue.
+  </Card>
+  <Card title="Administrateur" icon="user-shield">
+    Toutes les autorisations ACTIVÉES par défaut. L’administrateur principal peut en retirer certaines et les verrouiller.
+  </Card>
+  <Card title="Membre" icon="user">
+    Commence avec les autorisations courantes : téléverser des démos, planifier le preneur de notes, envoyer des liens de partage, créer des salles de décision. Les administrateurs peuvent en accorder davantage.
+  </Card>
+</CardGroup>
+
+Consultez [Rôles et autorisations](/fr/roles-and-permissions) pour le détail complet.
+
+## Licences
+
+La taille de l’équipe n’a pas de limite, mais vous ne pouvez inviter que jusqu’au nombre de licences de votre abonnement, et les invitations en attente comptent. Les forfaits sont facturés par licence : chaque collègue invité occupe une licence. Pour ajouter ou retirer des licences, utilisez **Paramètres → Facturation → Nous joindre** et l’équipe ajustera votre abonnement; consultez [Facturation](/fr/billing).
+
+## Grille des autorisations
+
+Cliquez sur **Autorisations** à côté du nom d’un collègue sur la page Sécurité et autorisations pour ouvrir la liste de ses autorisations, groupées par domaine, et cochez ou décochez chacune.
+
+Exemples :
+- Téléverser des démos
+- Voir la bibliothèque de l’équipe (les enregistrements des autres représentants dans l’onglet Équipe)
+- Voir les rapports de l’équipe
+- Créer des salles de décision
+- Gérer l’image de marque de l’entreprise
+- Inviter des membres de l’équipe
+- Retirer des membres de l’équipe
+- Voir le journal d’audit
+
+Quand l’administrateur principal modifie un administrateur, une case **Verrouiller** empêche cet administrateur de rétablir l’autorisation.
+
+## Transférer le rôle d’administrateur principal
+
+Si vous voulez confier l’entreprise à un collègue (vente, changement de rôle, vacances) :
+
+<Steps>
+  <Step title="Sécurité et autorisations → Transférer le rôle d’administrateur principal">
+    Le bouton n’est visible que si vous ÊTES l’administrateur principal.
+  </Step>
+  <Step title="Choisissez le nouvel administrateur principal dans la liste">
+    Il doit déjà faire partie de l’équipe.
+  </Step>
+  <Step title="Confirmez">
+    Le transfert est immédiat. Vous devenez administrateur; votre collègue devient administrateur principal.
+  </Step>
+</Steps>
+
+<Warning>
+  Le transfert du rôle d’administrateur principal est irréversible sans la collaboration du nouvel administrateur principal. Choisissez une personne de confiance.
+</Warning>

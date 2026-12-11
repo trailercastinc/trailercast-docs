@@ -1,0 +1,101 @@
+---
+title: "FAQ"
+description: "Réponses aux questions fréquentes."
+icon: "circle-question"
+---
+
+<AccordionGroup>
+  <Accordion title="Mes clients potentiels peuvent-ils voir mes commentaires internes?">
+    Non. Les commentaires sont internes seulement. Les clients potentiels ne voient que ce qui figure sur la page de partage ou dans la salle de décision (la bande-annonce et les sections que vous avez publiées).
+  </Accordion>
+
+  <Accordion title="Puis-je modifier le texte de narration d’une bande-annonce?">
+    Pas directement pour le moment. Vous pouvez :
+    1. Reconstruire la bande-annonce avec d’autres extraits (ce qui régénère la narration), OU
+    2. Construire une bande-annonce sur mesure à partir de zéro avec une consigne de narration personnalisée.
+
+    La modification directe de la narration est prévue à la feuille de route.
+  </Accordion>
+
+  <Accordion title="Que se passe-t-il si le téléversement d’une démo échoue?">
+    Un panneau d’erreur s’affiche avec un bouton **Réessayer**. La cause la plus fréquente est un fichier MP4 corrompu ou un enregistrement exceptionnellement long (plus de 90 minutes). Essayez de le scinder ou de l’exporter de nouveau.
+  </Accordion>
+
+  <Accordion title="Puis-je transférer une démo d’un membre de mon équipe à un autre?">
+    Pas directement pour le moment. Vous pouvez partager le lien de nouveau avec n’importe qui. Le transfert de propriété est prévu à la feuille de route.
+  </Accordion>
+
+  <Accordion title="Quelle est la différence entre une salle de décision et le simple partage d’un lien de bande-annonce?">
+    Un lien de bande-annonce, c’est une vidéo et un fil de commentaires. Une salle de décision ajoute un contexte structuré (votre compréhension des difficultés du client potentiel, des tableaux comparatifs, le RCI, le plan de mise en œuvre).
+
+    Utilisez les liens de bande-annonce en haut de l’entonnoir et les salles de décision pour les affaires actives. Voir [Salles de décision](/fr/buyer-spaces).
+  </Accordion>
+
+  <Accordion title="Puis-je télécharger mes données?">
+    Oui : la transcription et les résultats de l’IA de chaque démo peuvent être exportés à partir du menu des paramètres de la démo. L’exportation groupée de toutes les démos est offerte sur demande au soutien.
+  </Accordion>
+
+  <Accordion title="Et si je veux utiliser TrailerCast avec un collègue qui ne fait pas encore partie de mon équipe?">
+    Invitez-le à partir de **Sécurité et autorisations** dans la barre latérale de gauche. Il recevra un courriel avec un lien pour se joindre en un clic. Chaque membre de l’équipe occupe un siège de votre forfait.
+  </Accordion>
+
+  <Accordion title="TrailerCast fonctionne-t-il sur un appareil mobile?">
+    L’application fonctionne dans les navigateurs mobiles (visionner des bandes-annonces, lire des résumés, publier des commentaires). Le téléversement d’enregistrements à partir d’un téléphone fonctionne, mais ce n’est pas la méthode recommandée : utilisez un ordinateur.
+
+    Le visionnement des pages de partage sur mobile par les clients potentiels est entièrement pris en charge.
+  </Accordion>
+
+  <Accordion title="Quelles langues la transcription prend-elle en charge?">
+    L’anglais en priorité. L’espagnol, le français, l’allemand, le portugais, l’italien, le néerlandais, le japonais, le coréen et le mandarin fonctionnent tous en version bêta. La qualité des résumés de l’IA est meilleure en anglais.
+  </Accordion>
+
+  <Accordion title="Combien de temps un enregistrement est-il conservé?">
+    Indéfiniment tant que votre compte est actif, à moins que vous ne le supprimiez vous-même. Les enregistrements supprimés sont purgés de Postgres en moins de 24 heures, et du stockage d’objets dans le délai de conservation de R2.
+  </Accordion>
+
+  <Accordion title="Mes données servent-elles à entraîner l’IA d’autres entreprises?">
+    Non. Les clients sont strictement isolés les uns des autres. Voir [Confidentialité et sécurité](/fr/privacy-and-security).
+  </Accordion>
+
+  <Accordion title="Utilisez-vous mes données pour entraîner votre propre IA?">
+    Non. TrailerCast n’entraîne aucun modèle d’IA qui lui est propre. Nous utilisons les modèles de fondation d’Anthropic (Claude) pour le raisonnement, Deepgram pour la transcription et ElevenLabs pour la narration. Vos données sont fournies requête par requête, dans le cadre d’ententes de traitement des données (DPA) de niveau entreprise.
+  </Accordion>
+
+  <Accordion title="Puis-je intégrer TrailerCast à mon CRM?">
+    HubSpot est en cours de déploiement : dans **Intégrations → CRM**, si la tuile HubSpot indique **Bientôt disponible**, l’intégration n’est pas encore activée pour votre espace de travail. Salesforce ne peut pas encore être connecté. Voir [Intégrations](/fr/setup/integrations).
+  </Accordion>
+
+  <Accordion title="Et si Anthropic modifie ses conditions?">
+    Notre DPA avec Anthropic est un contrat exécutoire qui survit à toute modification unilatérale des conditions. Si un changement futur permettait un jour l’entraînement sur les données des clients, nous vous en aviserions à l’avance et vous offririons la possibilité de suspendre les fonctionnalités d’IA de votre compte avant l’entrée en vigueur de ce changement.
+  </Accordion>
+
+  <Accordion title="Comment partager une bande-annonce avec toute mon équipe de vente pour qu’elle serve d’exemple de coaching?">
+    Deux options :
+    1. Partagez le lien public `/share/<token>` dans votre Slack : vos collègues n’ont pas besoin d’un compte TrailerCast pour le visionner
+    2. S’ils ont un compte TrailerCast, chaque membre de l’équipe qui a l’autorisation **Voir la bibliothèque de l’équipe** la voit dans l’onglet Équipe des **Bandes-annonces**
+  </Accordion>
+
+  <Accordion title="Les clients potentiels peuvent-ils transférer le lien de partage à leurs collègues?">
+    Oui. Le lien de partage est accessible à toute personne qui l’a. Ils peuvent le transférer librement. L’onglet Engagement attribue les visionnements selon le courriel que chaque personne saisit : le transfert entre plusieurs intervenants est donc suivi.
+
+    Pour un accès à plusieurs intervenants mieux contrôlé, utilisez une salle de décision : chaque intervenant reçoit un lien signé unique.
+  </Accordion>
+
+  <Accordion title="Que se passe-t-il lors d’une panne réseau ou de R2?">
+    Les téléversements échouent proprement (vous pourrez réessayer une fois R2 rétabli). Les bandes-annonces existantes peuvent se figer pendant la lecture si R2 est dégradé : actualisez la page dès que status.trailercast.io est au vert.
+  </Accordion>
+
+  <Accordion title="Avez-vous une API?">
+    Oui. Une API en lecture seule avec des webhooks signés permet à un autre système de récupérer les résumés d’appels, l’engagement des clients potentiels et les indicateurs des salles de décision. Les administrateurs créent les clés dans **Intégrations → Accès à l’API**. Elle est en cours de déploiement : si vous ne voyez pas cette section, elle n’est pas encore activée pour votre espace de travail. Voir la [référence de l’API](/api-reference/introduction) (en anglais). Vous pouvez aussi connecter votre propre assistant d’IA : voir [Assistants d’IA (MCP)](/fr/setup/ai-assistants).
+  </Accordion>
+
+  <Accordion title="Comment annuler mon abonnement?">
+    Paramètres → Facturation → **Gérer la facturation** ouvre le portail Stripe, où vous pouvez annuler. Si vous ne voyez pas ce bouton, utilisez **Nous joindre** sur la même page. L’annulation prend effet à la fin de la période de facturation en cours. Le compte reste en lecture seule pendant 30 jours, puis est supprimé automatiquement.
+  </Accordion>
+
+  <Accordion title="Et si ma démo compte plusieurs intervenants et que je veux cloner la voix d’un seul?">
+    Le clonage de voix utilise un échantillon que vous téléversez directement : il ne puise pas dans les enregistrements de démo. Enregistrez la voix précise que vous voulez cloner et téléversez-la à partir de **Cloner votre propre voix** dans le sélecteur de narration de l’écran de téléversement.
+  </Accordion>
+</AccordionGroup>
+
+Vous n’avez pas trouvé votre question? [hello@trailercast.io](mailto:hello@trailercast.io).

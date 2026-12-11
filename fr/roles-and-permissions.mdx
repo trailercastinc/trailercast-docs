@@ -1,0 +1,100 @@
+---
+title: "Rôles et autorisations"
+description: "Trois rôles, des exceptions détaillées autorisation par autorisation, et comment transférer le rôle d’administrateur principal."
+icon: "user-shield"
+---
+
+TrailerCast compte trois rôles. Chacun part d’un ensemble d’autorisations par défaut différent; l’administrateur principal peut modifier n’importe quelle autorisation pour n’importe quel utilisateur.
+
+## Les trois rôles
+
+<CardGroup cols={3}>
+  <Card title="Administrateur principal" icon="crown">
+    **Un seul par entreprise. Inamovible** (le rôle peut seulement être transféré). Possède toutes les autorisations, quelles que soient les exceptions.
+  </Card>
+  <Card title="Administrateur" icon="user-shield">
+    **Toutes les autorisations ACTIVÉES** par défaut. L’administrateur principal peut révoquer des autorisations précises et verrouiller la révocation.
+  </Card>
+  <Card title="Membre" icon="user">
+    **Un ensemble choisi activé par défaut** : téléverser des démos, planifier le preneur de notes, envoyer des liens de partage, créer des salles de décision, des formulaires et des propositions. Les administrateurs peuvent en accorder davantage.
+  </Card>
+</CardGroup>
+
+## Comparaison détaillée
+
+| Capacité | Administrateur principal | Administrateur (par défaut) | Membre (par défaut) |
+|---|---|---|---|
+| Téléverser des démos | Oui | Oui | Oui |
+| Voir ses propres démos | Oui | Oui | Oui |
+| Voir les démos de l’équipe | Oui | Oui | Configurable (désactivé par défaut) |
+| Revoir et modifier ses propres démos | Oui | Oui | Oui |
+| Envoyer des liens de partage | Oui | Oui | Oui |
+| Laisser des commentaires | Oui | Oui | Oui |
+| Créer des salles de décision | Oui | Oui | Oui |
+| Modifier les paramètres de l’entreprise | Oui | Oui | Non |
+| Modifier l’image de marque et la voix | Oui | Oui | Non |
+| Gérer les intégrations | Oui | Oui | Non |
+| Voir les rapports d’équipe | Oui | Oui | Configurable (désactivé par défaut) |
+| Inviter et retirer des membres de l’équipe | Oui | Oui | Configurable (désactivé par défaut) |
+| Modifier les autorisations des autres utilisateurs | Oui | Configurable | Non |
+| **Marquer des enregistrements comme privés** | Oui | Non | Non |
+| **Transférer le rôle d’administrateur principal** | Oui | Non | Non |
+
+Pour fermer votre espace de travail, écrivez à [hello@trailercast.io](mailto:hello@trailercast.io).
+
+## Grille détaillée des autorisations
+
+Au-delà des valeurs par défaut du rôle, chaque membre de l’équipe a sa propre liste d’autorisations. Dans **Sécurité et autorisations** (barre latérale de gauche), cliquez sur **Autorisations** à côté du nom d’un membre de l’équipe pour ouvrir la liste, regroupée par domaine, puis cochez ou décochez chacune. Exemples : Téléverser des démos, Voir la bibliothèque de l’équipe, Voir les rapports d’équipe, Créer des salles de décision, Gérer l’image de marque de l’entreprise, Inviter des membres de l’équipe, Retirer des membres de l’équipe, Voir le journal d’audit.
+
+### Verrouillage par l’administrateur principal
+
+Pour chaque autorisation de chaque utilisateur, l’administrateur principal peut :
+
+- **Autoriser** : l’utilisateur a l’autorisation (valeur par défaut du rôle OU attribution explicite)
+- **Révoquer** : l’utilisateur n’a PAS l’autorisation, mais elle pourra lui être accordée de nouveau plus tard
+- **Révoquer et verrouiller** : l’utilisateur n’a PAS l’autorisation, et seul l’administrateur principal peut changer cela
+
+La case **Verrouiller** apparaît lorsque l’administrateur principal modifie un administrateur, et une autorisation verrouillée est marquée **Verrouillée**. Utile pour les cas de conformité où un administrateur ne doit pas pouvoir réactiver une autorisation.
+
+## Transférer le rôle d’administrateur principal
+
+Si vous voulez céder le rôle :
+
+<Steps>
+  <Step title="Sécurité et autorisations → Transférer le rôle d’administrateur principal">
+    Le bouton n’est visible que si vous ÊTES l’administrateur principal.
+  </Step>
+  <Step title="Choisissez le nouvel administrateur principal dans la liste déroulante">
+    Il doit s’agir d’un membre existant de l’équipe.
+  </Step>
+  <Step title="Confirmez">
+    Le transfert est immédiat. Vous devenez administrateur; la personne choisie devient administrateur principal.
+  </Step>
+</Steps>
+
+<Warning>
+  Le transfert du rôle d’administrateur principal est irréversible sans la collaboration du nouvel administrateur principal. Choisissez une personne de confiance.
+</Warning>
+
+## Quel rôle pour qui
+
+| Situation | Rôle |
+|---|---|
+| Fondateur, premier utilisateur | Administrateur principal (attribué automatiquement) |
+| Cofondateur ou vice-président des ventes | Administrateur |
+| Directeurs des ventes | Administrateur |
+| Représentants (AE) | Membre |
+| Représentants au développement des affaires (SDR) | Membre |
+| Contractuel ou agence externe | Membre dont les autorisations sont révoquées pour les zones délicates |
+| Vérificateur ayant besoin d’un accès en lecture seule | Membre avec des attributions explicites d’autorisations de consultation seulement |
+
+## Suivre les changements d’autorisations
+
+Chaque modification d’autorisation est consignée dans le journal d’audit. Le journal indique :
+- Qui a fait le changement
+- Quelle autorisation a été modifiée
+- L’ancienne → la nouvelle valeur
+- L’horodatage
+- L’utilisateur touché
+
+Ouvrez **Journal d’audit** dans la barre latérale de gauche (administrateurs). Il liste les connexions, les changements d’équipe et de rôle, les changements de paramètres, l’envoi des robots et les événements liés aux liens de partage, avec des filtres. **Exporter en CSV** télécharge les 5 000 événements les plus récents.

@@ -1,0 +1,110 @@
+---
+title: "Comment l’IA apprend"
+description: "Explication en langage clair pour les clients, les clients potentiels et les responsables de l’évaluation de la sécurité."
+icon: "brain"
+---
+
+> Une explication en langage clair pour les clients, les clients potentiels et quiconque évalue TrailerCast. Mise à jour le 9 décembre 2026.
+
+## En bref
+
+Aujourd’hui, l’IA de TrailerCast est façonnée par une seule chose : **ce que vous lui dites sur ce que vous vendez et sur votre façon de vendre** (le [formulaire de personnalisation de l’IA](/fr/setup/ai-personalization), rempli à l’intégration).
+
+Une deuxième couche est **prévue** : apprendre de ce qui fonctionne dans votre propre compte, par exemple les moments que vos clients potentiels revoient. Elle n’est pas encore en service. Cette page indique clairement ce qui existe aujourd’hui et ce qui est prévu.
+
+Ce que l’IA ne fait **pas** : entraîner les modèles d’IA généraux d’Anthropic, consulter les données d’autres clients de TrailerCast, ou envoyer vos transcriptions ailleurs qu’aux fournisseurs d’IA énumérés dans notre politique de confidentialité.
+
+## Les deux couches
+
+<Tabs>
+  <Tab title="Couche 1. Ce que vous nous dites (en service)">
+    Le formulaire de personnalisation de l’IA (Paramètres → Personnalisation de l’IA). Cinq champs portant sur :
+
+    - Votre **produit**
+    - Votre **acheteur**
+    - Votre **secteur**
+    - Les **propositions de valeur** que vous mettez de l’avant
+    - Les **points de friction** de vos acheteurs
+
+    Ce formulaire **établit le contexte** que l’IA utilise pour ce qu’elle produit pour votre entreprise : les moments retenus dans une bande-annonce, les résumés d’appels, la narration et les réponses de Winter. Il oriente l’accent, pas les faits : l’IA a pour consigne de ne jamais inventer quoi que ce soit qui ne figure pas dans la transcription. Un administrateur peut le modifier en tout temps, et un changement prend effet en une minute environ.
+
+    Le formulaire fonctionne dès le premier jour, avant même que vous ayez téléversé une seule démo.
+  </Tab>
+
+  <Tab title="Couche 2. Ce que vos données nous apprennent (prévue)">
+    **Prévue, pas encore en service.** Aujourd’hui, l’IA travaille à partir de votre formulaire de personnalisation et de l’appel qu’elle a sous les yeux.
+
+    Nous prévoyons d’ajouter une deuxième couche qui examinera les moments passés auxquels vos clients potentiels ont réellement réagi, et s’en servira comme exemples pour choisir les moments de votre prochaine démo. Une fois lancée, elle ne lira jamais que les données de votre propre entreprise.
+  </Tab>
+</Tabs>
+
+## Comment tout s’assemble aujourd’hui
+
+Pour chaque résultat (la sélection des moments d’une bande-annonce, un résumé d’appel, une narration, une réponse de Winter), l’IA reçoit :
+
+```
+1. Base instructions (the same for every customer)
+2. YOUR declared preferences (your form)
+3. The new content to process (the call or trailer in front of it)
+```
+
+Autrement dit : 1) les consignes de base (les mêmes pour tous les clients); 2) VOS préférences déclarées (votre formulaire); 3) le nouveau contenu à traiter (l’appel ou la bande-annonce en question).
+
+## Ce que l’IA ne fait PAS
+
+<Warning>
+  Lisez cette section si vous évaluez TrailerCast dans le cadre d’un examen de sécurité ou d’une vérification diligente.
+</Warning>
+
+- **Elle n’affine pas les modèles d’IA sous-jacents.** TrailerCast utilise Claude, d’Anthropic. Vos données ne modifient jamais les poids du modèle d’IA lui-même.
+- **Elle ne partage pas vos données avec d’autres clients de TrailerCast.** Les données de chaque entreprise sont tenues séparées. Chaque recherche est limitée à votre propre entreprise : les transcriptions du client A ne peuvent donc pas apparaître dans les requêtes du client B.
+- **Elle n’envoie pas vos transcriptions pour entraîner les modèles généraux des fournisseurs d’IA.** Les fournisseurs d’IA que nous utilisons (Anthropic, Deepgram, ElevenLabs) sont liés par des ententes de traitement des données de niveau entreprise. Les données sont traitées pour votre requête et ne sont pas conservées pour l’entraînement.
+- **Elle ne modifie pas votre formulaire d’elle-même.** Seule une personne de votre équipe autorisée à gérer la personnalisation de l’IA peut le modifier.
+- **Elle n’apprend pas des clients potentiels.** Les clients potentiels qui regardent une bande-annonce n’« entraînent » pas l’IA.
+
+## Questions fréquentes
+
+<AccordionGroup>
+  <Accordion title="Mes données servent-elles à entraîner l’IA d’autres entreprises?">
+    Non. Les données de chaque entreprise sont tenues séparées, et l’IA ne reçoit jamais que le formulaire et le contenu de votre propre entreprise.
+  </Accordion>
+
+  <Accordion title="Si je supprime une démo, disparaît-elle aussi de l’IA?">
+    Oui. Supprimer une démo efface l’enregistrement, la transcription et les résultats de l’IA : il ne reste donc rien que l’IA puisse lire.
+  </Accordion>
+
+  <Accordion title="Puis-je voir tout ce qu’on a dit à l’IA au sujet de mon entreprise?">
+    Oui. Vos réponses de personnalisation sont visibles et modifiables dans Paramètres → Personnalisation de l’IA. Au-delà de cela, l’IA ne lit que l’appel ou la bande-annonce sur lequel elle travaille.
+  </Accordion>
+
+  <Accordion title="Et si je ne suis pas satisfait des résultats de l’IA?">
+    Deux leviers, dans l’ordre : modifiez votre formulaire de personnalisation (c’est souvent la solution), ou communiquez avec le soutien et nous poserons le diagnostic avec vous.
+  </Accordion>
+
+  <Accordion title="Utilisez-vous mes données pour entraîner votre propre IA?">
+    Non. TrailerCast n’entraîne aucun modèle d’IA qui lui est propre. Nous utilisons les modèles de fondation d’Anthropic (Claude) pour le raisonnement, Deepgram pour la transcription et ElevenLabs pour la narration. Vos données sont fournies requête par requête, dans le cadre d’ententes de traitement des données (DPA) de niveau entreprise.
+  </Accordion>
+
+  <Accordion title="Que se passe-t-il si Anthropic modifie ses conditions?">
+    Notre DPA avec Anthropic est un contrat exécutoire qui survit à toute modification unilatérale des conditions. Si un changement futur permettait un jour l’entraînement sur les données des clients, nous vous en aviserions à l’avance et vous offririons la possibilité de suspendre les fonctionnalités d’IA de votre compte avant l’entrée en vigueur de ce changement.
+  </Accordion>
+</AccordionGroup>
+
+## Feuille de route
+
+| Fonctionnalité | Statut |
+|---|---|
+| Formulaire de personnalisation (couche 1) | En service |
+| Apprentissage à partir de vos propres démos passées (couche 2) | Prévu |
+| Pondération de ces exemples selon l’engagement des clients potentiels | Prévu |
+| Mises à jour du formulaire suggérées par l’IA, preuves à l’appui, qu’un administrateur accepte ou refuse | Prévu |
+| Historique des changements du formulaire | Prévu |
+| Personnalisation par représentant au sein d’une entreprise | Carnet de produit |
+
+## En résumé
+
+- Aujourd’hui, l’IA suit **le contexte que vous établissez** dans le formulaire de personnalisation, ainsi que l’appel ou la bande-annonce sur lequel elle travaille. Vous pouvez consulter et modifier le formulaire en tout temps.
+- L’apprentissage à partir des tendances de vos propres données est **prévu**, mais pas encore en service.
+- Elle n’affine **pas** le modèle sous-jacent, ne partage pas vos données avec d’autres clients et n’utilise pas vos données pour entraîner Anthropic.
+
+Des questions? hello@trailercast.io
