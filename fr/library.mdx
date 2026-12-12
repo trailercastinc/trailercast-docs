@@ -48,7 +48,7 @@ Les types intégrés ne conviennent pas à toutes les équipes. Un administrateu
 
 1. Ouvrez **Bibliothèque**.
 2. Cliquez sur **+ Nouvelle section** à la fin des filtres de section et donnez-lui un nom.
-3. Téléversez-y des documents : quand la section est sélectionnée, **+ Téléverser un élément** s’ouvre avec cette section déjà choisie.
+3. Téléversez-y des documents : quand la section est sélectionnée, **+ Téléverser une ressource** s’ouvre avec cette section déjà choisie.
 
 Pour en renommer ou en retirer une, cliquez sur la section, puis sur **Renommer** ou **Supprimer la section**, juste sous les filtres. Supprimer une section ne supprime jamais de documents : ils passent dans **Autre**. Vous pouvez avoir jusqu’à 30 sections à vous.
 
@@ -65,7 +65,7 @@ Gardez dans cette section les propositions et les énoncés des travaux dont vou
 ## Téléverser un élément (administrateurs seulement)
 
 <Steps>
-  <Step title="Aller dans Bibliothèque → Téléverser un élément">
+  <Step title="Aller dans Bibliothèque → + Téléverser une ressource">
     En haut à droite de l’écran Bibliothèque. Le rôle d’administrateur est requis.
   </Step>
   <Step title="Choisir le fichier et remplir le formulaire">
@@ -93,9 +93,9 @@ Aucun bouton de l’application ne permet de fixer une salle à une version ant�
 Chaque élément a un réglage de visibilité choisi au téléversement :
 
 - **Tout le monde** (par défaut) : tous les membres peuvent le voir en parcourant la Bibliothèque et l’ajouter à leurs salles.
-- **Administrateurs seulement** : masqué aux membres dans la vue de navigation ET dans la fenêtre Parcourir la Bibliothèque des salles de décision. Utile pour les premières ébauches, les prix confidentiels pour les grandes entreprises ou les éléments encore en révision juridique.
+- **Réservé aux administrateurs** : masqué aux membres dans la vue de navigation ET dans la fenêtre Parcourir la Bibliothèque des salles de décision. Utile pour les premières ébauches, les prix confidentiels pour les grandes entreprises ou les éléments encore en révision juridique.
 
-Les administrateurs voient toujours tout (y compris les éléments archivés, avec le bouton « Afficher les éléments archivés »).
+Les administrateurs voient toujours tout (y compris les éléments archivés, avec le bouton « Afficher les archivés »).
 
 ## « Choix de l’IA pour cette affaire » (sur demande)
 
@@ -104,7 +104,7 @@ Quand un représentant clique sur **Parcourir la Bibliothèque** dans une salle 
 1. **Autres correspondances** : les résultats de la recherche plein texte de Postgres (titre + description + étiquettes + secteurs pertinents de l’élément, comparés à la découverte et au secteur de la salle). Aucun coût d’IA.
 2. **Tout le reste** : toute la bibliothèque, avec les filtres de type et de recherche.
 
-Une troisième section, **Choix de l’IA pour cette affaire**, est **sur demande**. Le représentant clique sur « Demander à l’IA de classer » : Claude Sonnet 4.5 lit tout le contexte de la salle (entreprise du client potentiel, secteur, étape de l’affaire, résumé de la découverte, mot de bienvenue, registre des parties prenantes et résumé structuré par l’IA de la démo liée la plus récente, y compris les points de friction et les objections) et classe le catalogue de la bibliothèque en conséquence, en retournant les meilleurs choix avec une phrase d’explication pour chacun :
+Une troisième section, **Choix de l’IA pour cette affaire**, est **sur demande**. Le représentant clique sur « Demander un classement à l’IA » : Claude Sonnet 4.5 lit tout le contexte de la salle (entreprise du client potentiel, secteur, étape de l’affaire, résumé de la découverte, mot de bienvenue, registre des parties prenantes et résumé structuré par l’IA de la démo liée la plus récente, y compris les points de friction et les objections) et classe le catalogue de la bibliothèque en conséquence, en retournant les meilleurs choix avec une phrase d’explication pour chacun :
 
 > *« Recommandé parce qu’Acme est dans le secteur de la santé et a demandé des preuves de conformité HIPAA lors de l’appel de découverte : voici l’étude de cas ProHealth. »*
 
@@ -151,7 +151,7 @@ Archivez un élément quand il est dépassé, mais encore utilisé par d’ancie
 
 - Disparaît de la navigation et de la fenêtre Parcourir la Bibliothèque
 - Reste fonctionnel là où il est déjà ajouté (les téléchargements sont toujours servis à partir de R2)
-- Peut être restauré en tout temps avec le bouton **Afficher les éléments archivés** de la Bibliothèque
+- Peut être restauré en tout temps avec le bouton **Afficher les archivés** de la Bibliothèque
 
 Nous ne supprimons jamais définitivement. Le marketing peut publier une nouvelle version au lieu de supprimer et de téléverser de nouveau.
 
