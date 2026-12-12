@@ -1,0 +1,145 @@
+---
+title: "Confidentialité et sécurité"
+description: "Comment TrailerCast protège vos données et celles de vos clients potentiels."
+icon: "shield-check"
+---
+
+Un bref résumé; tous les détails se trouvent dans notre [politique de confidentialité](https://trailercast.io/privacy).
+
+## L’essentiel
+
+<CardGroup cols={2}>
+  <Card title="Isolation des clients" icon="lock">
+    Séparation stricte entre les clients. Les transcriptions du client A n’apparaissent jamais dans les requêtes du client B. Appliquée au niveau de la base de données (sécurité au niveau des lignes de Postgres) et vérifiée avant le lancement.
+  </Card>
+  <Card title="Chiffrement" icon="key">
+    Toutes les données sont chiffrées en transit (TLS) et au repos (Postgres et Cloudflare R2).
+  </Card>
+  <Card title="Aucun affinage sur les données des clients" icon="brain">
+    TrailerCast n’affine aucun modèle d’IA avec vos données. Nous utilisons les modèles de fondation d’Anthropic; vos données sont fournies requête par requête, dans le cadre d’ententes de traitement des données (DPA) de niveau entreprise.
+  </Card>
+  <Card title="Journaux d’audit" icon="clipboard-list">
+    Chaque inférence de l’IA est consignée avec ce qui a été récupéré et la personne qui l’a déclenchée. Conservation de 90 jours, puis purge automatique.
+  </Card>
+</CardGroup>
+
+## Sécurité des comptes (ajoutée en août 2026)
+
+<CardGroup cols={2}>
+  <Card title="Authentification à deux facteurs" icon="shield-check">
+    Authentification à deux facteurs par TOTP, avec codes de secours. Configurez-la
+    à partir de votre avatar → **Mot de passe et sécurité**. Fonctionne avec la
+    connexion par mot de passe et avec Google.
+  </Card>
+  <Card title="Authentification à deux facteurs obligatoire pour toute l’entreprise" icon="building-lock">
+    Les administrateurs peuvent l’exiger pour tout l’espace de travail (Sécurité et
+    autorisations). Les membres de l’équipe qui ne l’ont pas activée sont guidés pour
+    l’activer à leur prochaine connexion et ne peuvent pas utiliser l’application avant.
+  </Card>
+  <Card title="Se déconnecter partout" icon="right-from-bracket">
+    Ordinateur portable perdu ou poste partagé? Un clic dans
+    **Mot de passe et sécurité** révoque toutes les sessions sur tous les appareils
+    en moins d’une minute.
+  </Card>
+  <Card title="Liens média à durée limitée" icon="link-slash">
+    La lecture des enregistrements et des bandes-annonces passe par des URL signées
+    de courte durée. Une URL média copiée cesse de fonctionner à son expiration; le
+    partage se fait au moyen de liens de partage que vous contrôlez, et non d’URL de fichiers brutes.
+  </Card>
+</CardGroup>
+
+## Fournisseurs d’IA et traitement des données
+
+| Fournisseur | Utilisation | Conservation des données |
+|---|---|---|
+| **Anthropic (Claude)** | Raisonnement, résumés, détection des moments, Demander à Winter | DPA de niveau entreprise, aucun entraînement sur les données des clients, aucune conservation au-delà de la requête |
+| **Deepgram** | Transcription | DPA de niveau entreprise, limitée à la requête, aucune conservation |
+| **ElevenLabs** | Clonage de voix, synthèse de la narration | DPA de niveau entreprise, échantillons de voix conservés uniquement pour l’usage du client |
+| **Recall.ai** | Enregistrement des réunions par le preneur de notes | Enregistrements temporaires, récupérés immédiatement dans TrailerCast, puis supprimés de Recall |
+
+## Suppression des données
+
+| Action | Ce qui se passe |
+|---|---|
+| Supprimer une démo | Enregistrement source, transcription, résultats de l’IA, plongements vectoriels : tout est purgé en moins de 24 heures |
+| Supprimer un compte | Tout est purgé en moins de 30 jours (délai d’attente réglementaire dans certains territoires) |
+| Annuler l’abonnement | Le compte reste en lecture seule pendant 30 jours, puis est supprimé automatiquement |
+
+## Enregistrements privés
+
+L’administrateur principal peut marquer n’importe quel enregistrement comme **privé**. Les enregistrements privés sont invisibles pour :
+
+- Les autres membres de l’équipe (membres et administrateurs, y compris les administrateurs qui ont normalement des autorisations élevées)
+- La Bibliothèque
+- Les résultats de la recherche universelle
+- Tous les rapports à l’échelle de l’équipe
+
+Le propriétaire (la personne dont le compte contient l’enregistrement) et l’administrateur principal voient toujours les enregistrements privés.
+
+C’est l’outil tout indiqué pour les conversations RH, les appels juridiques, les réunions de stratégie interne et tout ce qui est délicat et ne devrait pas être visible par l’équipe par défaut.
+
+## Ce que nous recueillons et ce que nous ne recueillons pas
+
+**Nous recueillons :**
+- L’enregistrement que vous avez téléversé ou que le preneur de notes a récupéré
+- La transcription que nous avons générée
+- Les résultats générés par l’IA (résumé, moments, synthèse de l’affaire)
+- L’engagement sur les pages de partage (visionnements, pourcentage visionné, carte de chaleur)
+- Les commentaires, les conversations et l’activité de l’équipe
+
+**Nous ne recueillons pas :**
+- Les autres onglets de votre navigateur
+- Le contenu de votre écran en dehors des enregistrements que vous téléversez explicitement ou pour lesquels vous planifiez le preneur de notes
+- Le contenu de vos courriels ni le corps de vos événements de calendrier (pour les intégrations de calendrier, nous lisons uniquement les titres et les participants)
+- Aucune donnée d’autres clients de TrailerCast : isolation stricte des clients
+
+## Conformité
+
+| Statut | Remarques |
+|---|---|
+| **SOC 2 Type 1** | En cours (cible : T3 2026) |
+| **SOC 2 Type 2** | Après le Type 1 (cible : T1 2027) |
+| **RGPD** | Conforme (DPA offerte sur demande, demandes d’accès des personnes concernées traitées) |
+| **LCAP** | Conforme (liste de suppression, désabonnement HMAC, en-tête List-Unsubscribe) |
+| **HIPAA** | Pas pour le moment. TrailerCast n’a pas signé de BAA. Les clients du secteur de la santé ne doivent pas enregistrer de renseignements médicaux protégés (PHI). |
+
+## Liste des sous-traitants
+
+Nous listons tous nos sous-traitants sur notre [page de confidentialité](https://trailercast.io/privacy). Les principaux :
+
+- **Anthropic** (raisonnement de l’IA)
+- **Deepgram** (transcription)
+- **ElevenLabs** (synthèse vocale)
+- **Recall.ai** (preneur de notes des réunions du calendrier)
+- **Cloudflare R2** (stockage d’objets pour les enregistrements et les bandes-annonces)
+- **Railway** (calcul)
+- **Vercel** (hébergement de l’interface)
+- **Stripe** (facturation)
+- **Resend** (courriels transactionnels)
+- **Plausible** (analytique, sans témoins)
+- **Microsoft Clarity** (analytique, soumise au consentement aux témoins)
+
+Nous donnons un préavis de 30 jours avant d’ajouter un nouveau sous-traitant.
+
+## Exportation des données
+
+Vous pouvez exporter :
+- La transcription et les résultats de l’IA de n’importe quelle démo (menu des paramètres de la démo)
+- Les résumés d’appels, l’engagement et les indicateurs des salles de décision au moyen de l’API en lecture seule (en cours de déploiement : si **Intégrations** n’a pas de section **Accès API**, elle n’est pas encore activée pour votre espace de travail)
+- Le journal d’audit : **Journal d’audit** dans la barre latérale de gauche → **Exporter en CSV** (administrateurs)
+
+## Réponse aux incidents de sécurité
+
+Si nous découvrons un incident de sécurité touchant votre compte, nous vous en aviserons dans les 72 heures suivant sa confirmation, avec :
+- Une description de l’incident
+- L’étendue des données touchées
+- Les mesures d’atténuation prises
+- Nos recommandations quant aux mesures à prendre de votre côté (renouveler les clés d’API, vérifier l’activité des utilisateurs, etc.)
+
+Notre procédure de réponse aux incidents est offerte aux clients Entreprise sous entente de confidentialité.
+
+## Signaler une vulnérabilité
+
+Vous avez trouvé quelque chose? Écrivez à **security@trailercast.io**. Nous répondons en moins de 24 heures et n’intentons aucune poursuite contre les chercheurs de bonne foi.
+
+Pour la politique complète de divulgation responsable, voir [trailercast.io/security](https://trailercast.io/security).

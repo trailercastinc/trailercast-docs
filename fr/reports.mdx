@@ -1,0 +1,97 @@
+---
+title: "Rapports et analytique"
+description: "Meilleures démos, ventilation par utilisateur et fil d’activité chronologique."
+icon: "chart-line"
+---
+
+Les rapports se trouvent dans **Tableaux de bord**, sous l’onglet **Rapports** (depuis le remaniement de la navigation d’août 2026, il n’y a plus d’élément Rapports distinct dans la barre latérale). Ils comportent trois onglets :
+
+<Tabs>
+  <Tab title="Meilleures démos">
+    Vos bandes-annonces classées par nombre de visionnements, avec les spectateurs uniques, le pourcentage moyen visionné, les visionnements complets et les envois. Cliquez sur un en-tête de colonne pour trier. Cliquez sur une ligne pour ouvrir la démo.
+
+    Utile pour :
+    - Repérer les succès de votre équipe : quels montages fonctionnent?
+    - Trouver les démos peu partagées, mais très regardées (quelqu’un a produit de l’or, mais ne l’a envoyé qu’à une seule personne)
+    - Le coaching : « Regarde cette bande-annonce, vois comment elle commence. »
+  </Tab>
+
+  <Tab title="Par utilisateur">
+    Une ligne par membre de l’équipe :
+    - Démos créées
+    - Visionnements
+    - Visionnements complets
+    - Pourcentage moyen visionné
+    - Envois
+    - Spectateurs uniques
+
+    Toutes les colonnes peuvent être triées. Cet onglet n’apparaît qu’aux personnes qui peuvent voir les rapports d’équipe.
+  </Tab>
+
+  <Tab title="Activité">
+    Fil chronologique de chaque lecture, partage, commentaire et suivi dans l’équipe. Utile pour :
+    - La rencontre quotidienne : « Que s’est-il passé avec les clients potentiels hier? »
+    - Garder une trace de l’activité récente
+    - Repérer le moment où une affaire au point mort reprend vie
+  </Tab>
+</Tabs>
+
+**Exporter en CSV** télécharge le tableau **Meilleures démos** ou **Par utilisateur**.
+
+## Les miennes ou Équipe
+
+Le sélecteur en haut de **Meilleures démos** et d’**Activité** permet de passer de l’une à l’autre de ces vues :
+
+| Vue | Ce que vous voyez |
+|---|---|
+| **Les miennes** | Uniquement vos démos et vos clients potentiels |
+| **Équipe** | Les démos et les clients potentiels de tout le monde |
+
+La vue **Équipe** est offerte aux personnes autorisées à voir les bandes-annonces de l’équipe. Les autres ne voient que les leurs.
+
+Les filtres se trouvent sous les onglets : membre de l’équipe (dans la vue **Équipe** et dans **Par utilisateur**), dates **Du** et **Au**, et **Effacer les filtres**.
+
+Un enregistrement que l’administrateur principal a marqué comme **privé** n’apparaît jamais dans la vue **Équipe** (ni dans Meilleures démos, ni dans le fil d’activité, ni dans le tableau Par utilisateur, ni dans le rapport Impact et son PDF), sauf si vous êtes le propriétaire de cet enregistrement ou l’administrateur principal. Son titre, le client potentiel et les chiffres d’engagement restent réservés aux personnes qui peuvent voir l’enregistrement lui-même.
+
+## Widget des appels à venir
+
+Au bas de la barre latérale de gauche, **Appels à venir** affiche les réunions de votre calendrier pour aujourd’hui et les deux jours suivants, chacune avec un bouton **Rejoindre**. Un point rouge devant le titre indique les réunions que le preneur de notes enregistrera. Si votre widget ne liste que les appels enregistrés et n’a aucun bouton **Rejoindre**, la version complète n’est pas encore activée pour votre espace de travail.
+
+## Utilisations courantes des rapports
+
+<AccordionGroup>
+  <Accordion title="Bilan de fin de semaine, le vendredi">
+    1. Rapports → onglet Activité
+    2. Réglez la date **Du** au début de la semaine
+    3. Survolez ce qui s’est passé dans l’équipe
+    4. Notez les fils au point mort à relancer lundi
+  </Accordion>
+
+  <Accordion title="Préparation des prévisions hebdomadaires">
+    1. Rapports → **Meilleures démos**, dans **Les miennes**
+    2. Voyez lesquelles de vos bandes-annonces les clients potentiels regardent
+    3. Croisez avec l’onglet Conversations : quels fils sont chauds?
+    4. Arrivez à votre appel de prévisions avec des données propres
+  </Accordion>
+
+  <Accordion title="Préparation d’une séance de coaching">
+    1. Rapports → **Meilleures démos**
+    2. Filtrez sur un représentant précis
+    3. Choisissez sa démo la plus regardée
+    4. Regardez-la ensemble et notez ce qu’il a bien fait
+  </Accordion>
+
+  <Accordion title="Rétrospective trimestrielle">
+    1. Rapports → **Par utilisateur** pour comparer les représentants
+    2. L’onglet Activité pour les signaux qualitatifs
+    3. Établissez les objectifs du trimestre suivant
+  </Accordion>
+</AccordionGroup>
+
+## Ce que les rapports NE contiennent PAS
+
+- **Les prévisions sur les affaires** : nous faisons ressortir les signaux d’engagement, mais ne prédisons pas la conclusion des affaires
+- **Les tableaux de bord personnalisés** : structure fixe à trois onglets pour le moment
+- **L’exportation vers des outils de BI** : utilisez **Exporter en CSV** dans **Meilleures démos** et **Par utilisateur**. Une API d’intégration est en cours de déploiement; si vous ne voyez pas de clés d’API sous Intégrations, elle n’est pas encore activée pour votre espace de travail.
+
+Si vous avez besoin d’un élément de la liste ci-dessus, [faites-le-nous savoir](mailto:hello@trailercast.io) : ces demandes sont priorisées selon la demande.

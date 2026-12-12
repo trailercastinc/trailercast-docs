@@ -1,0 +1,91 @@
+---
+title: "Assistants IA (MCP)"
+description: "Interrogez Microsoft Copilot, Claude ou ChatGPT sur vos appels, transcriptions et salles de décision TrailerCast."
+icon: "robot"
+---
+
+<Note>
+  Où le trouver : **Intégrations** dans la barre latérale gauche, dans la section **Assistants IA** vers le bas de la page. En cours de déploiement, espace de travail par espace de travail. Si vous ne voyez pas la section, elle n’est pas encore activée pour votre espace de travail. Si vous n’êtes pas administrateur, Intégrations n’apparaît pas dans votre barre latérale : ouvrez-la à partir de la liste de configuration du tableau de bord (**Connectez votre agenda**), ou demandez l’adresse du serveur à un administrateur.
+</Note>
+
+Si votre entreprise utilise déjà un assistant IA au travail, vous pouvez le relier à TrailerCast et lui demander par exemple :
+
+- « Qu’a dit Acme au sujet du budget pendant l’appel de la semaine dernière? »
+- « Qui devrais-je relancer cette semaine? »
+- « Prépare-moi pour la réunion de demain avec Globex. »
+- « Résume mes affaires ouvertes et indique quelles salles sont devenues silencieuses. »
+
+Vous pouvez aussi en extraire le contenu pour travailler avec : transformer une transcription en proposition, en plan de suivi ou en note d’information dans vos propres outils.
+
+[Demander à Winter](/fr/ask-winter) reste l’assistant intégré à TrailerCast. Ceci s’adresse aux personnes qui préfèrent poser leurs questions dans l’assistant qu’elles ont déjà sous la main.
+
+## Ce que l’assistant peut faire et ne peut pas faire
+
+| | |
+|---|---|
+| **Lit** | Les appels, résumés par l’IA et transcriptions complètes que vous pouvez ouvrir dans TrailerCast, vos salles de décision et vos affaires, vos réunions à venir et l’engagement envers vos bandes-annonces. Les chiffres de l’équipe seulement si votre rôle donne accès à la bibliothèque de l’équipe. |
+| **Ne lit jamais** | Les enregistrements privés qui appartiennent à quelqu’un d’autre, ni quoi que ce soit d’une autre entreprise. |
+| **Ne modifie jamais** | Rien. La connexion est en lecture seule : elle ne peut ni envoyer, ni modifier, ni supprimer. |
+
+L’assistant se connecte **en votre nom**. Il voit ce que vous voyez, rien de plus. Il n’y a pas de clé partagée pour l’entreprise.
+
+## Connecter votre assistant
+
+Il vous faut l’**adresse du serveur** affichée sous **Intégrations → Assistants IA**. Copiez-la à partir de là.
+
+<Tabs>
+  <Tab title="Claude">
+    1. Dans Claude, ouvrez **Paramètres → Connecteurs** et choisissez **Ajouter un connecteur personnalisé**.
+    2. Collez l’adresse du serveur TrailerCast et enregistrez.
+    3. Cliquez sur **Connecter**. Une page TrailerCast s’ouvre : connectez-vous si on vous le demande, vérifiez le nom de l’assistant et cliquez sur **Autoriser**.
+
+    Avec les forfaits Claude Team et Enterprise, un propriétaire ajoute le connecteur une seule fois pour l’organisation. Ensuite, chaque personne clique sur **Connecter** et se connecte elle-même.
+  </Tab>
+  <Tab title="Microsoft Copilot">
+    Pour Microsoft 365 Copilot, votre administrateur informatique doit ajouter une fois l’agent TrailerCast à votre locataire Microsoft 365. Ensuite, chaque personne ouvre l’agent TrailerCast dans Copilot et se connecte à TrailerCast la première fois qu’elle l’utilise.
+
+    Nous effectuons cette mise en place avec les clients un à la fois. Écrivez à [hello@trailercast.io](mailto:hello@trailercast.io) et nous enverrons le paquet et les étapes à votre administrateur informatique.
+  </Tab>
+  <Tab title="ChatGPT">
+    Avec ChatGPT Business et Enterprise, un administrateur de l’espace de travail ajoute TrailerCast comme connecteur personnalisé à l’aide de l’adresse du serveur. Chaque personne se connecte ensuite elle-même à TrailerCast.
+  </Tab>
+</Tabs>
+
+## La page de connexion
+
+Quand votre assistant vous demande de vous connecter, vous arrivez sur une page TrailerCast qui affiche :
+
+- le nom de l’assistant qui fait la demande,
+- l’adresse où vous serez renvoyé ensuite,
+- ce qu’il pourra lire.
+
+Ne cliquez sur **Autoriser** que si vous avez lancé la connexion vous-même, à l’instant, à partir de votre propre assistant. Si une page de ce genre apparaît alors que vous ne l’attendiez pas, cliquez sur **Annuler**.
+
+## Déconnecter
+
+**Intégrations → Assistants IA → Vos assistants connectés → Déconnecter.** La connexion cesse de fonctionner immédiatement.
+
+Une connexion prend aussi fin d’elle-même quand vous utilisez **Se déconnecter partout**, ou quand vous êtes retiré de l’espace de travail.
+
+## Pour les administrateurs
+
+- **Tout désactiver pour tout le monde.** Le bouton **Désactiver** en haut de la section suspend toutes les connexions de l’espace de travail et bloque les nouvelles. Le réactiver les rétablit; personne n’a à se reconnecter.
+- **Voir qui a connecté quoi.** **Connexions de l’équipe** énumère les assistants de chaque personne. Les administrateurs peuvent déconnecter n’importe lequel.
+- **Voir ce qui a été lu.** **Afficher ce qui a été lu** énumère les requêtes récentes : qui, par quel assistant et ce qui a été consulté. Les connexions et déconnexions apparaissent aussi dans le [journal d’audit](/fr/roles-and-permissions).
+
+## Questions
+
+<AccordionGroup>
+  <Accordion title="Est-ce que ça coûte plus cher?">
+    Non. C’est inclus dans tous les forfaits.
+  </Accordion>
+  <Accordion title="TrailerCast envoie-t-il mes données à l’entreprise d’IA?">
+    Seulement ce que votre assistant demande pendant que vous l’utilisez, et seulement des données que vous pouvez déjà ouvrir. Ce que le fournisseur de votre assistant en fait est régi par l’entente entre votre entreprise et ce fournisseur.
+  </Accordion>
+  <Accordion title="L’assistant d’un collègue peut-il lire mes enregistrements privés?">
+    Non. Un enregistrement privé n’est lisible par un assistant que pour son propriétaire, même pour un administrateur principal.
+  </Accordion>
+  <Accordion title="Gemini est-il pris en charge?">
+    Pas encore. L’application Gemini de Google ne permet pas aujourd’hui les connexions personnalisées sur les comptes professionnels. Dites-nous si vous en avez besoin.
+  </Accordion>
+</AccordionGroup>

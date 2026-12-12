@@ -1,0 +1,212 @@
+---
+title: "Enregistrer des démos"
+description: "Cinq façons de faire entrer un enregistrement dans TrailerCast : le preneur de notes du calendrier, un preneur de notes sur un lien de réunion, le téléversement d’un enregistrement, le téléversement d’une vidéo finale et l’enregistrement dans le navigateur."
+icon: "video"
+---
+
+<Tabs>
+  <Tab title="Téléverser un enregistrement existant">
+    La voie la plus simple. Si vous avez déjà enregistré une démo avec Zoom, Loom, Riverside, etc., vous pouvez la téléverser directement.
+
+    <Steps>
+      <Step title="Ouvrir l’écran de téléversement">
+        Ouvrez **Bandes-annonces**. Dans l’onglet **Affaire**, cliquez sur **+ Nouvelle bande-annonce ▾**, puis sur **Téléverser un enregistrement**. Dans l’onglet **Réutilisable**, cliquez sur **Téléverser un fichier**.
+      </Step>
+
+      <Step title="Glisser-déposer votre fichier">
+        MP4, MOV, AVI ou MP3, jusqu’à 2 Go.
+      </Step>
+
+      <Step title="Facultatif : entrer le nom du client potentiel">
+        Sinon, nous utilisons le nom du fichier.
+      </Step>
+
+      <Step title="Cliquer sur Téléverser">
+        Suivez la barre de progression.
+      </Step>
+    </Steps>
+
+    ### Étapes du traitement
+
+    | Progression | Ce qui se passe |
+    |---|---|
+    | 5–15 % | Téléversement vers nos serveurs |
+    | 15–35 % | Transcription avec Deepgram |
+    | 35–50 % | Nettoyage de la transcription (retrait des « euh » et des faux départs) |
+    | 50–65 % | Détection des moments intéressants |
+    | 65–90 % | Montage de la bande-annonce |
+    | 90–100 % | Téléversement de la bande-annonce finale |
+
+    Une fois à 100 %, vous êtes redirigé automatiquement vers la page de révision de la bande-annonce.
+
+    ### Exigences relatives aux fichiers
+
+    - **Formats** : MP4, MOV, AVI ou MP3
+    - **Durée** : fonctionne le mieux avec des enregistrements de 15 à 45 minutes
+    - **Taille** : jusqu’à 2 Go (divisez en deux enregistrements si c’est plus gros)
+    - **Audio** : clair, idéalement avec une piste par intervenant si possible
+  </Tab>
+
+  <Tab title="Preneur de notes du calendrier (planification automatique)">
+    Si vous connectez votre calendrier Google ou Microsoft, TrailerCast peut envoyer automatiquement un preneur de notes à vos réunions avec des clients.
+
+    <Steps>
+      <Step title="Connecter votre calendrier">
+        Consultez [Intégrations](/fr/setup/integrations).
+      </Step>
+
+      <Step title="Activer la planification automatique">
+        Sur la page Intégrations, activez **Planifier automatiquement le preneur de notes aux réunions admissibles**. Une fois cette option activée, le preneur de notes se joint à chaque réunion à venir de votre calendrier qui a un lien Zoom, Meet ou Teams, dure 10 minutes ou plus et compte au moins une personne hors du domaine de courriel de votre entreprise. Aucun mot n’est requis dans le titre. Les réunions strictement internes sont ignorées; planifiez-les à la main.
+
+        Pour tenir le preneur de notes à l’écart d’une réunion, mettez « no notes », « no record », « no notetaker », « do not record » ou « private » dans le titre ou la description de la réunion, ou cliquez sur **Ne pas enregistrer** dans Appels.
+
+        Une réunion dont le titre contient « demo » est enregistrée comme Démo; toutes les autres commencent comme Réunion, et vous pouvez les reclassifier.
+      </Step>
+
+      <Step title="Votre calendrier est vérifié toutes les 10 minutes">
+        Les preneurs de notes sont planifiés sur les réunions admissibles. Vous les voyez dans la bande **À suivre**, en haut d’**Appels** (l’onglet **À venir** dans l’ancienne disposition). Si une réunion est déplacée ou annulée, le preneur de notes suit le calendrier à la vérification suivante.
+
+        Quand plusieurs personnes de votre espace de travail sont invitées au même appel, un seul preneur de notes se joint. Si l’organisateur de la réunion est un coéquipier qui a activé la planification automatique, c’est son preneur de notes qui y va et l’enregistrement arrive dans son compte; sinon, c’est celui du premier coéquipier admissible. Les administrateurs peuvent retrouver l’enregistrement de n’importe quel coéquipier dans la bibliothèque de l’équipe.
+      </Step>
+
+      <Step title="Le jour même">
+        Le preneur de notes se joint automatiquement comme participant. Après la réunion, l’enregistrement est traité selon son type (voir le tableau ci-dessous).
+      </Step>
+    </Steps>
+
+    <Tip>
+      Les preneurs de notes sont visibles par tous les participants : les réunions sont enregistrées ouvertement, à la connaissance des participants, jamais en silence. Nous utilisons Recall.ai pour l’infrastructure des preneurs de notes.
+    </Tip>
+  </Tab>
+
+  <Tab title="Enregistrer dans le navigateur">
+    Enregistrez une bande-annonce écran + caméra directement dans TrailerCast, sans Zoom, sans Loom, sans étape de téléversement. Elle arrive comme une bande-annonce normale, prête à partager ou à ajouter à des salles de décision.
+
+    <Steps>
+      <Step title="Ouvrir l’enregistreur">
+        Dans **Bandes-annonces** → l’onglet **Réutilisable** → **Enregistrer**. C’est le bouton principal de cet onglet, puisqu’un extrait réutilisable est quelque chose que vous enregistrez plutôt que quelque chose que produit un appel.
+
+        Dans l’onglet **Affaire**, l’enregistrement se trouve toujours sous **+ Nouvelle bande-annonce ▾** → **Enregistrer dans le navigateur**.
+
+        L’enregistreur s’ouvre dans un **onglet distinct du navigateur**, pas dans une fenêtre superposée, pour qu’un partage d’écran ne capture jamais l’interface de TrailerCast et que vous puissiez glisser l’enregistreur sur un deuxième écran. Si votre navigateur bloque le nouvel onglet, TrailerCast vous le signale et propose **Ouvrir l’enregistreur ici** pour le charger dans l’onglet actuel.
+      </Step>
+
+      <Step title="Choisir une disposition">
+        - **Écran + caméra (incrustation)** : enregistrement de l’écran avec votre webcam dans un cercle, dans le coin inférieur droit.
+        - **Écran seulement** : uniquement l’écran, sans webcam.
+        - **Caméra seulement** : uniquement votre webcam, sans écran.
+
+        Le micro est activé par défaut. Désactivez-le si vous voulez une présentation muette.
+      </Step>
+
+      <Step title="Cliquer sur Commencer l’enregistrement">
+        Votre navigateur demande l’autorisation d’utiliser l’écran, la caméra et le micro. Acceptez. L’enregistrement commence; un point rouge et une minuterie s’affichent, et la barre d’adresse de votre navigateur indique que vous partagez votre écran.
+      </Step>
+
+      <Step title="Pause / reprise / arrêt">
+        Jusqu’à 15 minutes par enregistrement. Nous affichons un avertissement à 10 minutes (« ça devient long, voulez-vous enregistrer et commencer un nouvel extrait? ») et arrêtons automatiquement à 15.
+      </Step>
+
+      <Step title="Visionner, puis enregistrer">
+        Relisez-le. S’il est raté, choisissez **Supprimer et recommencer**. S’il est bon, choisissez **Enregistrer comme bande-annonce**. L’enregistrement est téléversé dans vos bandes-annonces et apparaît immédiatement dans la liste, sans attendre de traitement par l’IA.
+      </Step>
+    </Steps>
+
+    ### En quoi c’est différent des enregistrements téléversés
+
+    Les bandes-annonces enregistrées dans le navigateur **passent outre le traitement par l’IA**. L’enregistrement est traité comme la bande-annonce finale : pas de transcription, pas de détection des moments, pas de montage automatique des moments forts. Utilisez ce mode quand :
+
+    - Vous savez déjà exactement ce que vous voulez enregistrer (60 à 90 secondes, c’est l’idéal)
+    - Vous voulez envoyer MAINTENANT, sans attendre 5 à 10 minutes de traitement par l’IA
+    - L’enregistrement est une présentation personnalisée, un extrait de suivi ou une mise à jour asynchrone, pas une longue démo
+    - Vous voulez un court extrait soigné à ajouter à des salles de décision ou à envoyer par des liens de partage propres à chaque destinataire
+
+    Pour les longues démos qui profitent de la détection des moments par l’IA (le montage automatique de 90 secondes des moments forts), téléversez-les plutôt par **Téléverser un enregistrement**.
+
+    ### Vous avez déjà une vidéo finale? Téléversez-la telle quelle
+
+    <Note>En cours de déploiement, espace de travail par espace de travail, depuis le 4 septembre 2026. Si vous ne voyez pas le sélecteur décrit ici, cette fonction n’est pas encore activée pour votre espace de travail.</Note>
+
+    Une vidéo montée hors de TrailerCast (une démo personnalisée pour un client potentiel, une vidéo explicative du produit, une présentation narrée) est déjà ce que vous voulez envoyer. Elle ne devrait pas passer par le traitement des bandes-annonces et en ressortir remontée. L’écran de téléversement a maintenant un sélecteur en haut : **Créer une bande-annonce avec l’IA** (par défaut, inchangé) ou **Téléverser une vidéo finale**.
+
+    <Steps>
+      <Step title="Ouvrir l’écran de téléversement">
+        Bandes-annonces → **+ Nouvelle bande-annonce ▾** → **Téléverser une vidéo finale** vous y amène directement, avec le sélecteur déjà réglé. Dans l’onglet **Réutilisable**, **Téléverser un fichier** ouvre le même écran; basculez le sélecteur sur **Téléverser une vidéo finale** (votre dernier choix est mémorisé).
+      </Step>
+      <Step title="Déposer le fichier">
+        MP4, MOV ou WebM, jusqu’à 2 Go. Vidéo seulement : un balado doit encore passer par l’IA.
+      </Step>
+      <Step title="La nommer et la classer">
+        Un **titre** facultatif devient le nom de la carte. **Pour qui est-ce?** est facultatif; nommer un client potentiel classe la vidéo sous **Affaire**, sinon elle arrive sous **Réutilisable**. Vous pouvez forcer le choix Affaire / Réutilisable, et la déplacer plus tard à partir du menu ⋮ comme n’importe quelle bande-annonce.
+      </Step>
+      <Step title="Téléverser">
+        Le fichier est conservé exactement tel que vous l’avez téléversé : pas de transcription, pas de détection des moments, pas de narration, pas de diapositives, pas de sous-titres. Il apparaît comme terminé dès la fin du téléversement et peut être partagé immédiatement : liens de partage propres à chaque destinataire avec suivi de l’engagement, ajout à une salle de décision, dossiers.
+      </Step>
+    </Steps>
+
+    Comme il n’y a pas d’enregistrement source, une vidéo finale ne peut pas être reclassée dans un type d’appel, et **Recréer** / **Créer votre propre bande-annonce** ne s’appliquent pas : les mêmes limites que pour un enregistrement dans le navigateur. Elle compte pour une démo dans votre quota mensuel.
+
+    Les documents vont dans la **Bibliothèque**; les vidéos finales vont dans **Bandes-annonces**, où elles peuvent être partagées et suivies.
+
+    Les enregistrements faits dans le navigateur sans client potentiel associé arrivent dans l’onglet **Réutilisable** de l’écran Bandes-annonces, puisque c’est ce qu’ils sont habituellement : un extrait que vous enverrez à beaucoup de gens. Si l’un d’eux s’avère finalement appartenir à une seule affaire, déplacez-le avec **Déplacer vers Affaire** dans le menu ⋮ de la bande-annonce; le même menu déplace une bande-annonce d’affaire dans l’autre sens quand elle devient quelque chose que vous voulez réutiliser.
+
+    ### Navigateurs pris en charge
+
+    Fonctionne avec Chrome, Edge, Firefox et Safari sur ordinateur. **Safari sur iOS ne prend PAS en charge la capture d’écran** : Apple la bloque. Un avis « ordinateur seulement » s’affiche sur iPhone et iPad.
+
+    ### Bientôt
+
+    Des couches de personnalisation par client potentiel (enregistrer une courte présentation par webcam superposée à n’importe quelle bande-annonce existante, une par partie prenante), l’ajout automatique de diapositives d’ouverture et de fermeture à l’image de votre marque pour les extraits enregistrés, et la composition de listes de lecture (plusieurs extraits enchaînés avec une narration IA aux transitions). Tout est conçu; la construction se fera progressivement selon l’utilisation.
+  </Tab>
+  <Tab title="Preneur de notes manuel (ponctuel)">
+    Pour les appels ponctuels que le preneur de notes du calendrier ignorerait, par exemple une réunion interne que vous voulez enregistrer pour la revoir.
+
+    <Steps>
+      <Step title="Ouvrir Intégrations">
+        Trouvez **Planifier le preneur de notes pour une réunion**.
+      </Step>
+
+      <Step title="Coller l’URL de la réunion">
+        Zoom, Google Meet, Microsoft Teams.
+      </Step>
+
+      <Step title="Régler Heure d’arrivée">
+        Réglez **Se joindre à** sur l’heure de début de la réunion. Laissez-la vide seulement si la réunion est déjà commencée : un champ **Se joindre à** vide envoie le preneur de notes immédiatement.
+      </Step>
+
+      <Step title="Choisir le type d’appel">
+        - **Appel de qualification** (par défaut) : transcription + résumé IA + sujets, sans bande-annonce
+        - **Démo** : traitement complet d’une démo (transcription + moments forts + bande-annonce)
+        - **Réunion** : transcription générique + résumé IA, sans bande-annonce
+      </Step>
+
+      <Step title="Cliquer sur Planifier le preneur de notes">
+        Le preneur de notes se joint à l’heure fixée. À partir de là, c’est le même déroulement que pour les preneurs de notes planifiés par le calendrier.
+      </Step>
+    </Steps>
+
+    <Tip>
+      Mal classé après coup? Vous pouvez [reclassifier](/fr/calls) un appel en tout temps une fois l’enregistrement terminé; il est traité de nouveau par le traitement approprié.
+    </Tip>
+  </Tab>
+</Tabs>
+
+## Ce qui n’est PAS une démo
+
+Quelques cas moins évidents qui ne donneront pas de bons résultats :
+
+- **Les réunions avec seulement des diapositives, sans narration** : l’IA déduit qu’il s’agit d’une « démo en direct » à partir de ce qui est dit, pas des pixels. Une présentation de 30 minutes sans commentaire verbal produit une bande-annonce presque vide.
+- **Les réunions surtout consacrées aux échanges informels** : l’IA écarte délibérément le bavardage. Si votre appel est à 80 % de la prise de contact, il y aura peu de matière pour une bande-annonce.
+- **Un mauvais son** : un audio saccadé, coupé ou très compressé cause des erreurs de transcription qui se répercutent sur tout le traitement. Utilisez un vrai micro.
+
+## Les trois types d’enregistrement
+
+| Type | Traitement | Résultat |
+|---|---|---|
+| **Démo** | Complet | Bande-annonce + transcription + moments forts + résumé + synthèse de l’affaire |
+| **Appel de qualification** | Allégé | Transcription + résumé IA avec un verdict de qualification, sans bande-annonce (à transformer en [salle de décision](/fr/buyer-spaces)) |
+| **Réunion** | Générique | Transcription + points clés + actions à faire, sans bande-annonce |
+
+Choisissez le bon type dès la planification si possible : il détermine le traitement qui s’exécute et ce qui est produit.
+
+Deux autres types existent, mais n’apparaissent jamais dans Appels : un enregistrement fait dans le navigateur et une vidéo finale téléversée telle quelle. Les deux sont déjà des bandes-annonces, se trouvent à l’écran **Bandes-annonces** et ne peuvent pas être reclassés.

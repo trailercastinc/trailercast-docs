@@ -1,0 +1,91 @@
+---
+title: "Notes de revue trimestrielle"
+description: "La préparation de votre revue trimestrielle générée par l’IA : huit sections, la période de votre choix, en 30 secondes. Fait gagner de 2 à 4 heures par trimestre aux représentants."
+icon: "file-chart-column"
+---
+
+La revue trimestrielle (QBR, pour *Quarterly Business Review*) est la réunion interne où les représentants passent en revue avec leur gestionnaire tout ce qui s’est produit dans leurs affaires au cours du dernier trimestre. La plupart des représentants passent de 2 à 4 heures par trimestre à rassembler à la main des données qu’ils possèdent déjà en morceaux : affaires conclues, état du pipeline, affaires perdues à expliquer, leçons apprises, points de discussion à mémoriser.
+
+La note de revue trimestrielle est la synthèse générée par l’IA de TrailerCast qui fait la collecte, la synthèse et la préparation en 30 secondes.
+
+## Ce que contient une note
+
+Chaque note porte sur un représentant, une période et compte huit sections. Toutes les sections sont générées automatiquement à partir des salles de décision, des enregistrements, des transcriptions et des notes de transition du représentant.
+
+<AccordionGroup>
+  <Accordion title="1. Le trimestre en un coup d’œil" icon="chart-column">
+    Le nombre d’affaires gagnées, perdues et en cours, les revenus récurrents annuels (ARR) signés, le taux de réussite, la valeur moyenne des affaires et une comparaison en une ligne avec la période précédente. Les chiffres proviennent de `buyer_spaces.closed_at` dans la période choisie : jamais d’une estimation de l’IA.
+  </Accordion>
+
+  <Accordion title="2. Gains" icon="trophy">
+    De 3 à 5 affaires gagnées mises en vedette. Pour chacune : la valeur, la date de conclusion, « pourquoi nous l’avons gagnée », tiré mot pour mot ou paraphrasé des transcriptions du client potentiel, et une leçon transposable que le représentant pourra appliquer à sa prochaine affaire.
+
+    L’IA les classe selon leur valeur stratégique, et non selon leur montant : une petite affaire qui vous a appris quelque chose est plus utile dans une revue trimestrielle qu’une grosse victoire ordinaire.
+  </Accordion>
+
+  <Accordion title="3. Pertes" icon="circle-xmark">
+    De 1 à 3 affaires perdues mises en vedette. Les lignes « pourquoi nous l’avons perdue » sont honnêtes et précises. Pas « aucun budget », mais ce qui s’est réellement passé pendant la découverte, qui a bloqué, ce que le représentant ferait autrement. C’est la section qui bâtit la confiance avec les gestionnaires.
+  </Accordion>
+
+  <Accordion title="4. Affaires actives" icon="bars-progress">
+    Les salles de décision ouvertes. Pour chaque affaire : l’étape, la valeur, la date de conclusion prévue, un résumé du dernier engagement (dernière fois que le client potentiel a visionné, commenté ou signé) et une prochaine étape concrète avec son responsable.
+  </Accordion>
+
+  <Accordion title="5. À risque" icon="triangle-exclamation">
+    Les salles de décision dont l’engagement décline : aucun visionnement depuis 14 jours ou plus, actions du plan d’action conjoint en retard, champion qui a quitté l’entreprise, etc. Chaque entrée indique une raison de risque précise et propose un plan de sauvetage.
+  </Accordion>
+
+  <Accordion title="6. Tendances et leçons" icon="lightbulb">
+    Les thèmes qui relient plusieurs affaires. « Trois de vos affaires perdues ont stagné à l’examen de sécurité : mobilisez les équipes informatiques dès la découverte plutôt qu’après la démo technique. » De 2 à 4 éléments, classés selon leur utilité pour le représentant à l’avenir. La qualité avant la quantité : si le trimestre a été mince, cette section est courte.
+  </Accordion>
+
+  <Accordion title="7. Points de discussion" icon="comment">
+    De courtes phrases, sur le ton de la conversation, que le représentant lit à voix haute pendant la revue trimestrielle. Moins de 25 mots chacune, écrites simplement. Format sujet et point, pour que le représentant puisse les parcourir d’un coup d’œil pendant la réunion.
+  </Accordion>
+
+  <Accordion title="8. Questions probables du gestionnaire" icon="circle-question">
+    Les 2 ou 3 questions les plus difficiles que le gestionnaire posera probablement, avec une réponse préparée pour chacune. « Pourquoi l’affaire Acme a-t-elle glissé? » et le contexte que le représentant devrait avoir sous la main. Le représentant arrive ainsi préparé à la réunion plutôt que pris au dépourvu.
+  </Accordion>
+</AccordionGroup>
+
+## Générer une note
+
+<Steps>
+  <Step title="Ouvrez les notes de revue trimestrielle (dans **Coaching** si cette section est activée, sinon dans l’onglet **Tableaux de bord → Notes de revue trimestrielle**)">
+    Il n’y a pas d’élément de revue trimestrielle dans la barre latérale. Ouvrez **Coaching** et choisissez l’onglet **Notes de revue trimestrielle**. Si vous ne voyez pas d’élément **Coaching**, il n’est pas encore activé pour votre espace de travail : ouvrez plutôt **Tableaux de bord** et choisissez **Notes de revue trimestrielle**.
+  </Step>
+
+  <Step title="Cliquez sur + Générer une note">
+    Choisissez une période. Des préréglages rapides sont offerts pour les 30, 60 ou 90 derniers jours et les 6 derniers mois. Par défaut : les 90 derniers jours. Les représentants peuvent aussi choisir des dates personnalisées pour une revue semestrielle ou une synthèse ponctuelle « depuis ma dernière revue ».
+  </Step>
+
+  <Step title="Patientez de 20 à 40 secondes">
+    L’IA lit chaque salle de décision, chaque enregistrement lié et chaque note de transition de la période, puis en fait la synthèse en huit sections.
+  </Step>
+
+  <Step title="Lisez-la dans la vue détaillée">
+    Les huit sections défilent sur une seule page. Pour le moment, une note est en lecture seule dans l’application. Pour y intégrer de nouvelles affaires plus tard, générez de nouveau une note pour les mêmes dates.
+  </Step>
+
+  <Step title="Présentez-la pendant la revue trimestrielle">
+    Cliquez sur **Présenter** pour passer en mode présentateur plein écran. Les touches fléchées ou la barre d’espacement font avancer. Échap permet de quitter. Une section par « diapositive » : aucune exportation en présentation n’est nécessaire pour la V1.
+  </Step>
+
+  <Step title="Ou téléchargez le PDF">
+    Format Lettre, mise en page soignée, mêmes huit sections. Envoyez-le par courriel à votre gestionnaire avant la réunion ou joignez-le à une activité dans votre CRM.
+  </Step>
+</Steps>
+
+## Les notes que vous voyez
+
+Vous voyez vos propres notes. Pour en communiquer une à votre gestionnaire, téléchargez le PDF et envoyez-le-lui.
+
+## Ce qui ne fait PAS partie de la V1
+
+- **Les prévisions du prochain trimestre.** Les prévisions de l’IA fondées sur l’échantillon d’un seul représentant sur un seul trimestre produisent beaucoup d’hallucinations. Ce serait une fonctionnalité qui mine la confiance. La V1 s’en tient aux faits passés; les prévisions sont prévues à la feuille de route lorsque nous aurons un volume d’affaires suffisant par représentant.
+- **La synthèse d’équipe pour le gestionnaire.** Pour le moment, les notes sont produites par représentant.
+- **L’exportation en présentation** (PowerPoint, Google Slides). Le mode présentateur et le PDF couvrent la présentation en réunion et le partage en différé. L’exportation en présentation viendra en V3 si les clients la demandent expressément.
+
+## Disponibilité
+
+Les notes de revue trimestrielle sont incluses dans tous les forfaits payants. La génération par l’IA n’est pas limitée : régénérez-les aussi souvent que nécessaire pendant la préparation de fin de trimestre.

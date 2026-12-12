@@ -15,162 +15,264 @@
     "href": "https://trailercast.io"
   },
   "navigation": {
-    "tabs": [
+    "languages": [
       {
-        "tab": "Documentation",
-        "groups": [
+        "language": "en",
+        "default": true,
+        "tabs": [
           {
-            "group": "Get started",
-            "pages": [
-              "introduction",
-              "quickstart"
+            "tab": "Documentation",
+            "groups": [
+              {
+                "group": "Get started",
+                "pages": [
+                  "introduction",
+                  "quickstart"
+                ]
+              },
+              {
+                "group": "Setup",
+                "pages": [
+                  "setup/account",
+                  "setup/ai-personalization",
+                  "setup/brand-and-voice",
+                  "setup/languages",
+                  "setup/integrations",
+                  "setup/ai-assistants",
+                  "setup/team"
+                ]
+              },
+              {
+                "group": "Recording demos",
+                "pages": [
+                  "recording"
+                ]
+              },
+              {
+                "group": "Trailers",
+                "pages": [
+                  "trailers/reviewing",
+                  "trailers/right-rail",
+                  "trailers/edit"
+                ]
+              },
+              {
+                "group": "Engaging prospects",
+                "pages": [
+                  "sharing",
+                  "conversations",
+                  "buyer-spaces",
+                  "forms",
+                  "library"
+                ]
+              },
+              {
+                "group": "Coaching & review",
+                "pages": [
+                  "coaching",
+                  "qbr-briefs"
+                ]
+              },
+              {
+                "group": "Calls",
+                "pages": [
+                  "calls"
+                ]
+              },
+              {
+                "group": "AI features",
+                "pages": [
+                  "ask-winter",
+                  "how-the-ai-learns",
+                  "reports"
+                ]
+              },
+              {
+                "group": "Admin",
+                "pages": [
+                  "roles-and-permissions",
+                  "privacy-and-security",
+                  "billing",
+                  "email-allowlisting"
+                ]
+              },
+              {
+                "group": "Reference",
+                "pages": [
+                  "best-practices",
+                  "keyboard-shortcuts",
+                  "glossary",
+                  "faq",
+                  "troubleshooting",
+                  "support",
+                  "release-notes"
+                ]
+              }
             ]
           },
           {
-            "group": "Setup",
-            "pages": [
-              "setup/account",
-              "setup/ai-personalization",
-              "setup/brand-and-voice",
-              "setup/integrations",
-              "setup/ai-assistants",
-              "setup/team"
-            ]
-          },
-          {
-            "group": "Recording demos",
-            "pages": [
-              "recording"
-            ]
-          },
-          {
-            "group": "Trailers",
-            "pages": [
-              "trailers/reviewing",
-              "trailers/right-rail",
-              "trailers/edit"
-            ]
-          },
-          {
-            "group": "Engaging prospects",
-            "pages": [
-              "sharing",
-              "conversations",
-              "buyer-spaces",
-              "forms",
-              "library"
-            ]
-          },
-          {
-            "group": "Coaching & review",
-            "pages": [
-              "coaching",
-              "qbr-briefs"
-            ]
-          },
-          {
-            "group": "Calls",
-            "pages": [
-              "calls"
-            ]
-          },
-          {
-            "group": "AI features",
-            "pages": [
-              "ask-winter",
-              "how-the-ai-learns",
-              "reports"
-            ]
-          },
-          {
-            "group": "Admin",
-            "pages": [
-              "roles-and-permissions",
-              "privacy-and-security",
-              "billing",
-              "email-allowlisting"
-            ]
-          },
-          {
-            "group": "Reference",
-            "pages": [
-              "best-practices",
-              "keyboard-shortcuts",
-              "glossary",
-              "faq",
-              "troubleshooting",
-              "support",
-              "release-notes"
+            "tab": "API reference",
+            "icon": "code",
+            "groups": [
+              {
+                "group": "Get started",
+                "pages": [
+                  "api-reference/introduction",
+                  "api-reference/quickstart",
+                  "api-reference/authentication",
+                  "api-reference/conventions"
+                ]
+              },
+              {
+                "group": "Working with data",
+                "pages": [
+                  "api-reference/pagination",
+                  "api-reference/rate-limits",
+                  "api-reference/errors",
+                  "api-reference/syncing-a-crm"
+                ]
+              },
+              {
+                "group": "Webhooks",
+                "pages": [
+                  "api-reference/webhooks/overview",
+                  "api-reference/webhooks/events",
+                  "api-reference/webhooks/verify-signatures",
+                  "api-reference/webhooks/delivery"
+                ]
+              },
+              {
+                "group": "Endpoints",
+                "pages": [
+                  "api-reference/endpoint/status",
+                  "api-reference/endpoint/list-calls",
+                  "api-reference/endpoint/get-call",
+                  "api-reference/endpoint/list-engagement-events",
+                  "api-reference/endpoint/list-views",
+                  "api-reference/endpoint/get-heatmap",
+                  "api-reference/endpoint/list-rooms",
+                  "api-reference/endpoint/get-room",
+                  "api-reference/endpoint/get-room-metrics",
+                  "api-reference/endpoint/list-deliveries"
+                ]
+              },
+              {
+                "group": "Management (admin session)",
+                "pages": [
+                  "api-reference/management/list-api-keys",
+                  "api-reference/management/create-api-key",
+                  "api-reference/management/revoke-api-key",
+                  "api-reference/management/list-webhooks",
+                  "api-reference/management/create-webhook",
+                  "api-reference/management/update-webhook",
+                  "api-reference/management/delete-webhook",
+                  "api-reference/management/rotate-webhook-secret",
+                  "api-reference/management/test-webhook",
+                  "api-reference/management/list-webhook-deliveries",
+                  "api-reference/management/retry-webhook-delivery"
+                ]
+              },
+              {
+                "group": "Reference",
+                "pages": [
+                  "api-reference/versioning"
+                ]
+              }
             ]
           }
         ]
       },
       {
-        "tab": "API reference",
-        "icon": "code",
-        "groups": [
+        "language": "fr",
+        "tabs": [
           {
-            "group": "Get started",
-            "pages": [
-              "api-reference/introduction",
-              "api-reference/quickstart",
-              "api-reference/authentication",
-              "api-reference/conventions"
-            ]
-          },
-          {
-            "group": "Working with data",
-            "pages": [
-              "api-reference/pagination",
-              "api-reference/rate-limits",
-              "api-reference/errors",
-              "api-reference/syncing-a-crm"
-            ]
-          },
-          {
-            "group": "Webhooks",
-            "pages": [
-              "api-reference/webhooks/overview",
-              "api-reference/webhooks/events",
-              "api-reference/webhooks/verify-signatures",
-              "api-reference/webhooks/delivery"
-            ]
-          },
-          {
-            "group": "Endpoints",
-            "pages": [
-              "api-reference/endpoint/status",
-              "api-reference/endpoint/list-calls",
-              "api-reference/endpoint/get-call",
-              "api-reference/endpoint/list-engagement-events",
-              "api-reference/endpoint/list-views",
-              "api-reference/endpoint/get-heatmap",
-              "api-reference/endpoint/list-rooms",
-              "api-reference/endpoint/get-room",
-              "api-reference/endpoint/get-room-metrics",
-              "api-reference/endpoint/list-deliveries"
-            ]
-          },
-          {
-            "group": "Management (admin session)",
-            "pages": [
-              "api-reference/management/list-api-keys",
-              "api-reference/management/create-api-key",
-              "api-reference/management/revoke-api-key",
-              "api-reference/management/list-webhooks",
-              "api-reference/management/create-webhook",
-              "api-reference/management/update-webhook",
-              "api-reference/management/delete-webhook",
-              "api-reference/management/rotate-webhook-secret",
-              "api-reference/management/test-webhook",
-              "api-reference/management/list-webhook-deliveries",
-              "api-reference/management/retry-webhook-delivery"
-            ]
-          },
-          {
-            "group": "Reference",
-            "pages": [
-              "api-reference/versioning"
+            "tab": "Documentation",
+            "groups": [
+              {
+                "group": "Premiers pas",
+                "pages": [
+                  "fr/introduction",
+                  "fr/quickstart"
+                ]
+              },
+              {
+                "group": "Configuration",
+                "pages": [
+                  "fr/setup/account",
+                  "fr/setup/ai-personalization",
+                  "fr/setup/brand-and-voice",
+                  "fr/setup/languages",
+                  "fr/setup/integrations",
+                  "fr/setup/ai-assistants",
+                  "fr/setup/team"
+                ]
+              },
+              {
+                "group": "Enregistrer des démos",
+                "pages": [
+                  "fr/recording"
+                ]
+              },
+              {
+                "group": "Bandes-annonces",
+                "pages": [
+                  "fr/trailers/reviewing",
+                  "fr/trailers/right-rail",
+                  "fr/trailers/edit"
+                ]
+              },
+              {
+                "group": "Mobiliser les clients potentiels",
+                "pages": [
+                  "fr/sharing",
+                  "fr/conversations",
+                  "fr/buyer-spaces",
+                  "fr/forms",
+                  "fr/library"
+                ]
+              },
+              {
+                "group": "Coaching et revue",
+                "pages": [
+                  "fr/coaching",
+                  "fr/qbr-briefs"
+                ]
+              },
+              {
+                "group": "Appels",
+                "pages": [
+                  "fr/calls"
+                ]
+              },
+              {
+                "group": "Fonctionnalités IA",
+                "pages": [
+                  "fr/ask-winter",
+                  "fr/how-the-ai-learns",
+                  "fr/reports"
+                ]
+              },
+              {
+                "group": "Administration",
+                "pages": [
+                  "fr/roles-and-permissions",
+                  "fr/privacy-and-security",
+                  "fr/billing",
+                  "fr/email-allowlisting"
+                ]
+              },
+              {
+                "group": "Référence",
+                "pages": [
+                  "fr/best-practices",
+                  "fr/keyboard-shortcuts",
+                  "fr/glossary",
+                  "fr/faq",
+                  "fr/troubleshooting",
+                  "fr/support",
+                  "fr/release-notes"
+                ]
+              }
             ]
           }
         ]

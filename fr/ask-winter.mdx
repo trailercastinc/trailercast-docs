@@ -1,0 +1,102 @@
+---
+title: "Demander à Winter"
+description: "L’assistant IA intégré de TrailerCast, nommé d’après le samoyède de notre logo (il)."
+icon: "dog"
+---
+
+Winter est le bouton IA flottant en bas à droite de chaque page de TrailerCast une fois connecté. Il répond aux questions sur le produit, interroge vos données et se présente maintenant sous deux formes : le bouton global et les onglets propres à chaque page.
+
+## Ce que Winter connaît
+
+<CardGroup cols={2}>
+  <Card title="Le produit lui-même" icon="book">
+    Les fonctionnalités, les paramètres, le dépannage. Winter peut répondre à « Comment reconstruire une bande-annonce? » sans que vous ayez à lire cette documentation.
+  </Card>
+  <Card title="Vos données" icon="database">
+    Vos appels, démos et réunions, leurs transcriptions et résumés de l’IA, les visionnements de bandes-annonces, l’activité et les messages récents des clients potentiels, les affaires par statut, les salles de décision et les appels enregistrés à venir. Demandez « Combien de démos ai-je téléversées ce mois-ci? » ou « Quel était le verdict de mon dernier appel avec Acme Corp? »
+  </Card>
+  <Card title="Votre contexte de personnalisation de l’IA" icon="sparkles">
+    Secteur, profil de client idéal, propositions de valeur, points de friction. Winter fonde ses réponses sur le contexte propre à votre entreprise.
+  </Card>
+  <Card title="L’enregistrement que vous consultez" icon="film">
+    Sur la page d’un appel ou d’une démo, Winter limite automatiquement sa réponse à cet enregistrement : inutile de préciser de quel appel il s’agit.
+  </Card>
+</CardGroup>
+
+## Deux façons d’utiliser Winter
+
+### 1. Le bouton global
+
+En bas à droite de chaque page. Cliquez dessus pour ouvrir un panneau de discussion.
+
+**Cas d’utilisation :**
+- Questions rapides sur la façon de faire quelque chose
+- Requêtes de données transversales (« Quelles bandes-annonces sont les plus regardées ce mois-ci? »)
+- Rédaction du texte d’un courriel de suivi
+
+**Contexte selon la page** : lorsque vous êtes sur la page d’un appel ou d’une démo, Winter joint automatiquement l’identifiant de cet enregistrement et s’en sert comme référence. Ainsi, « Résume les points clés » fonctionne sans que vous ayez à préciser de quel appel il s’agit.
+
+### 2. L’onglet propre à la page
+
+Chaque page d’appel et de démo comporte un onglet **Demander à Winter** dédié dans la colonne de droite.
+
+**Cas d’utilisation :**
+- Longues séries de questions et réponses sur un enregistrement précis
+- Rédaction itérative (plusieurs rondes de « rends-le plus direct »)
+- Conversations qui doivent persister si vous actualisez la page
+
+**Conservation des discussions :**
+- Pendant la session : changez d’onglet, actualisez la page, votre historique de conversation reste là.
+- D’un enregistrement à l’autre : passez à une autre démo et la discussion repart de zéro (aucune fuite).
+- En cours de déploiement : Winter conserve vos discussions. **Historique**, à côté de **Nouvelle discussion** dans le panneau de Winter, les liste avec recherche, renommage et suppression, et un appel ou une bande-annonce rouvre votre dernière discussion à son sujet. Les discussions vous sont privées : vos collègues et les administrateurs ne peuvent pas les voir. S’il n’y a pas de bouton **Historique**, la fonctionnalité n’est pas encore activée pour votre espace de travail, et les discussions s’effacent lorsque vous fermez l’onglet du navigateur.
+
+## Ce que Winter fait bien
+
+| Question | Ce que fait Winter |
+|---|---|
+| « Résume les points clés » | Reprend le résumé de l’IA et rédige un récapitulatif en 3 points |
+| « Quelles ont été les principales objections soulevées? » | Cite le client potentiel mot pour mot lorsque c’est possible |
+| « Rédige un courriel de suivi » | Utilise les données d’engagement et votre personnalisation de l’IA pour orienter le message |
+| « Quelles affaires avons-nous gagnées ce trimestre? » | Interroge vos données et renvoie les affaires et leur nombre |
+| « Trouve-moi les démos où nous avons parlé de prix » | Cherche dans les transcriptions |
+| « Quel est le verdict de qualification pour Acme? » | Lit le verdict du résumé de l’IA |
+
+## Ce que Winter ne fait PAS bien
+
+- **La rédaction créative de longue haleine.** Utilisez plutôt la fenêtre de génération de message de suivi, conçue pour cela.
+- **Prédire l’avenir.** Winter répond à partir de vos données; il ne fait pas de prévisions sur les affaires.
+- **Les comparaisons entre clients.** Isolation stricte des clients : Winter ne voit que les données de VOTRE entreprise.
+- **Votre CRM.** Winter ne lit ni HubSpot ni Salesforce. Il répond à partir de ce qui se trouve dans TrailerCast.
+
+## Suggestions de questions
+
+Le panneau de discussion affiche des suggestions de questions la première fois que vous l’ouvrez. Elles tiennent compte du contexte :
+
+**Sur une bande-annonce de démo :**
+- *« Résume la démo en 3 puces »*
+- *« Quelles fonctionnalités ont suscité le plus d’intérêt? »*
+- *« Rédige un courriel de suivi que je peux envoyer au client potentiel »*
+
+**Sur un appel de qualification :**
+- *« Résume les points clés en 3 puces »*
+- *« Quelles ont été les principales objections soulevées? »*
+- *« Sur quelles actions nous sommes-nous entendus? »*
+
+**Générales :**
+- *« Quels appels ont abordé les prix? »*
+- *« Comment se portent mes bandes-annonces cette semaine? »*
+- *« Quelles affaires sont en cours en ce moment? »*
+- *« Comment planifier le preneur de notes pour une réunion? »*
+
+## Coût
+
+Winter ne vous coûte rien de plus. Il est inclus dans tous les forfaits. Nous utilisons Claude, d’Anthropic, en arrière-plan; l’utilisation est encadrée par des plafonds stricts pour qu’une question qui s’emballe ne puisse pas épuiser votre budget.
+
+## Confidentialité et données
+
+Mêmes règles que pour le reste de TrailerCast :
+- Winter ne voit jamais les données d’autres entreprises (isolation stricte des clients)
+- Les requêtes de Winter n’entraînent pas les modèles d’Anthropic
+- Vos discussions vous sont privées. Là où l’historique des discussions est activé (en cours de déploiement), elles sont enregistrées pour que vous puissiez les rouvrir; sinon, elles restent dans l’onglet de votre navigateur et s’effacent à sa fermeture
+
+Voir [Confidentialité et sécurité](/fr/privacy-and-security) pour plus de détails.

@@ -1,0 +1,146 @@
+---
+title: "Conversations et suivis"
+description: "Répondre aux clients potentiels, rédiger des messages de suivi et gérer votre boîte de réception."
+icon: "comments"
+---
+
+## Fils sur chaque démo
+
+Quand un client potentiel envoie une question ou un commentaire depuis votre page de partage, il arrive sous forme de **fil** dans l’onglet Engagement du panneau de droite de cette démo.
+
+Chaque fil regroupe tous les messages d’un même client potentiel (selon son courriel).
+
+<CardGroup cols={2}>
+  <Card title="Cliquer pour déployer" icon="chevron-down">
+    Affichez tout l’historique de la conversation, avec l’heure de chaque message.
+  </Card>
+  <Card title="Pastille En attente de réponse" icon="bell">
+    Les fils où le dernier message du client potentiel est resté sans réponse.
+  </Card>
+  <Card title="Type de message" icon="tag">
+    Chaque fil indique si le dernier message était une Question, une Demande de suivi ou un Commentaire.
+  </Card>
+  <Card title="Répondre sur place" icon="reply">
+    Pas besoin de quitter la page : tapez et envoyez directement depuis le fil.
+  </Card>
+</CardGroup>
+
+## Répondre à un client potentiel
+
+Dans un fil déployé :
+
+<Steps>
+  <Step title="Taper votre réponse">
+    Une zone de texte brut. Le Markdown n’est pas pris en charge (c’est voulu, pour que le courriel reçu par le client potentiel reste propre).
+  </Step>
+
+  <Step title="Facultatif : Aperçu comme client potentiel">
+    Ouvre la page de partage exactement comme le client potentiel la voit, ce qui permet de vérifier que votre bande-annonce s’affiche toujours correctement avant de répondre. C’est en lecture seule : la zone de message est désactivée dans un aperçu, parce que rien de ce qu’on y tape ne pourrait joindre qui que ce soit. Répondez plutôt depuis ce fil.
+  </Step>
+
+  <Step title="Cliquer sur Envoyer la réponse">
+    Le client potentiel reçoit un courriel avec votre message et un lien signé vers la page de partage.
+  </Step>
+
+  <Step title="Sa réponse revient ici">
+    Tout dans un seul fil, dans l’ordre chronologique. Aucune autre boîte de réception à vérifier.
+  </Step>
+</Steps>
+
+<Tip>
+  Le lien du courriel n’expire pas. Il cesse de fonctionner seulement si la bande-annonce est supprimée ou si le lien de cette personne est révoqué.
+</Tip>
+
+## Générer un message de suivi
+
+Le bouton **Générer un message de suivi** (au-dessus de la liste des chapitres, sur la page de révision de la bande-annonce) ouvre une fenêtre qui rédige pour vous un courriel de suivi à partir de :
+
+- Le contenu de la bande-annonce
+- Les données d’engagement du client potentiel (ce qu’il a revu, ce qu’il a sauté)
+- Le contexte de votre formulaire de personnalisation de l’IA
+
+<Steps>
+  <Step title="Cliquer sur Générer un message de suivi">
+    Au-dessus de la liste des chapitres « Dans cette bande-annonce ».
+  </Step>
+
+  <Step title="Choisir un ton">
+    **Professionnel**, **Amical**, **Enthousiaste** ou **Concis**. Cochez **Inclure les horodatages** si vous voulez faire ressortir les moments clés.
+  </Step>
+
+  <Step title="Facultatif : ajouter du contexte">
+    Sous **Contexte supplémentaire (facultatif)**, tapez des consignes comme « Ne parle pas encore des prix » ou « commence par sa question sur les intégrations ».
+  </Step>
+
+  <Step title="Cliquer sur Générer avec l’IA et modifier l’ébauche">
+    Modifiez le message sur place. L’IA est bonne, mais pas parfaite. Laissez les espaces réservés `{{first_name}}`, `{{share_link}}` et `{{sender_name}}` où ils sont : chaque personne reçoit son propre nom et son propre lien. Tapez un prénom à côté de **Aperçu pour** pour voir ce que le message donne pour une personne.
+  </Step>
+
+  <Step title="Vérifier les destinataires">
+    Les personnes présentes à l’appel sont listées sous **Destinataires**. Retirez qui vous voulez, ou ajoutez un prénom et un courriel.
+  </Step>
+
+  <Step title="Cliquer sur Envoyer à N destinataires">
+    TrailerCast envoie à chaque personne sa propre copie, avec son propre lien suivi, et affiche **Envoyé** ou **Échec** à côté de chaque nom. Si vous préférez l’envoyer vous-même, cliquez sur **Copier** et collez l’ébauche dans votre propre courriel.
+  </Step>
+</Steps>
+
+## Boîte de réception des conversations, toutes démos confondues
+
+La **Boîte de réception des conversations** est l’icône de bulle de dialogue dans le bandeau du haut (elle a quitté la barre latérale de gauche en août 2026). Elle affiche tous les fils de clients potentiels de vos bandes-annonces, documents et salles de décision. Une pastille de messages non lus sur l’icône vous indique qu’un client potentiel a répondu. Pratique pour voir « ce qui est en cours avec qui que ce soit » sans ouvrir chaque démo une à une.
+
+### Filtres
+
+Tapez une partie du nom d’une bande-annonce ou d’un client potentiel, et réglez les dates **Du** et **Au**. Les filtres se combinent. **Effacer les filtres** les réinitialise.
+
+### Ce que montre chaque ligne
+
+Du plus récent au plus ancien. Chaque ligne indique qui a écrit, la bande-annonce (ou l’étape du plan d’action) dont il est question, le type du dernier message (Question, Demande de suivi ou Commentaire), et une étiquette **En attente de réponse** si vous n’avez pas encore répondu.
+
+Une étiquette d’entreprise indique à quel client appartient le fil, et les fils envoyés depuis le domaine de courriel de votre propre entreprise portent l’étiquette **Interne** (c’est vous ou un coéquipier qui teste un lien). C’est en cours de déploiement : si vous ne voyez pas d’étiquettes d’entreprise, la fonction n’est pas encore activée pour votre espace de travail.
+
+Pour supprimer un fil entier, utilisez le bouton de suppression de sa ligne.
+
+## Les réponses par courriel arrivent dans TrailerCast
+
+<Note>
+  En cours de déploiement, espace de travail par espace de travail. Si **Paramètres → Envoi des courriels** n’a pas de sélecteur **Où vont les réponses des acheteurs**, la fonction n’est pas encore activée pour votre espace de travail, et les réponses par courriel arrivent dans votre propre boîte de réception.
+</Note>
+
+Quand un acheteur clique sur Répondre dans un courriel de suivi de bande-annonce, un courriel de partage d’une salle de décision ou l’une de vos réponses, sa réponse est ajoutée à cette conversation dans TrailerCast et vous recevez l’alerte habituelle de message d’un client potentiel. L’historique cité et les réponses d’absence du bureau sont laissés de côté.
+
+Vous pouvez répondre dans TrailerCast, ou en répondant au courriel d’alerte : votre réponse est enregistrée dans la conversation et transmise à l’acheteur.
+
+Un administrateur peut désactiver cette fonction sous **Où vont les réponses des acheteurs**, dans **Paramètres → Envoi des courriels**. Les réponses aux nouveaux courriels arrivent alors dans la boîte de réception du vendeur. Dans les deux cas, aucune configuration de serveur de courriel n’est requise de votre côté.
+
+## Conversations dans une salle de décision
+
+Dans une salle, tout ce qui passe par le lien que vous avez envoyé à une personne forme une seule conversation, la même que cette personne voit dans sa salle.
+
+- **Toute personne de votre équipe qui peut ouvrir la salle peut répondre :** le propriétaire, les collaborateurs et les administrateurs de l’entreprise. Chaque réponse affiche le nom du coéquipier qui l’a écrite.
+- **Qui est avisé quand un acheteur écrit :** la personne qui a envoyé son lien, le propriétaire de la salle et tout coéquipier qui a déjà répondu dans cette conversation.
+- **Un collègue qui répond par courriel se joint à la conversation.** Si votre acheteur transfère le courriel et qu’un collègue répond, son message apparaît sous son propre nom, marqué « par courriel », et il reçoit vos réponses suivantes par courriel. Pour lui donner accès à la salle elle-même, ajoutez-le dans l’onglet Personnes.
+- **Vous êtes avisé quand un courriel n’est pas parti.** Après votre réponse, l’application nomme toute personne qui n’a pas reçu de courriel et en donne la raison. Le message est quand même enregistré, et la personne le verra à sa prochaine ouverture de son lien.
+- **Les pièces jointes d’une réponse par courriel ne sont pas ajoutées à la salle.** La conversation affiche une note qui nomme les fichiers.
+- **Lier un document ou une bande-annonce** (en cours de déploiement). Dans un message de la salle, tapez **#** et choisissez un document ou une bande-annonce de la salle. L’acheteur reçoit un lien cliquable. Si taper # ne fait rien, la fonction n’est pas encore activée pour votre espace de travail.
+
+### Une conversation avec plusieurs acheteurs
+
+<Note>
+  En cours de déploiement, espace de travail par espace de travail. S’il n’y a pas de cases à cocher sous « À : » dans + Nouveau message, la fonction n’est pas encore activée pour votre espace de travail.
+</Note>
+
+Dans la section **Conversations** de la salle, choisissez **+ Nouveau message** et cochez au moins deux personnes. Cela lance une seule conversation partagée :
+
+1. Chaque personne reçoit son propre courriel, avec son propre lien vers la salle.
+2. Tout le monde voit tous les messages, qu’ils aient été tapés dans la salle ou envoyés en répondant au courriel.
+3. Personne n’est en copie conforme. Il n’y a pas de « répondre à tous », et le désabonnement d’une personne n’a aucun effet sur les autres.
+
+Dans la salle de l’acheteur, elle apparaît comme une carte **Conversation partagée** qui indique qui en fait partie, au-dessus de sa **Conversation privée** avec vous. Dans votre liste, elle porte la mention **Partagée**.
+
+## Bonnes pratiques pour l’engagement des clients potentiels
+
+- **Répondez en moins de 4 heures ouvrables** aux fils « En attente de réponse ». La rapidité de réponse est fortement liée à l’avancement des affaires.
+- **Utilisez Générer un message de suivi avant de relancer un fil refroidi.** L’IA s’appuie sur des données d’engagement récentes, ce que le client potentiel a VRAIMENT regardé, pour orienter le message.
+- **Pour les affaires à plusieurs parties prenantes, utilisez plutôt une salle de décision.** La Boîte de réception des conversations sert aux fils avec un seul client potentiel; les salles gèrent les équipes. Consultez [Salles de décision](/fr/buyer-spaces).
+- **Envoyez des notifications Slack dans un canal #wins.** Quand un client potentiel relance un fil au point mort, c’est un signal d’achat. Branchez l’intégration Slack à votre canal des victoires et votre équipe le verra en temps réel.
