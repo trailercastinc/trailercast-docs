@@ -1,100 +1,128 @@
 ---
 title: "Rôles et autorisations"
-description: "Trois rôles, des exceptions détaillées autorisation par autorisation, et comment transférer le rôle d’administrateur principal."
+description: "Les rôles intégrés, vos propres rôles, les autorisations individuelles, la suspension, et comment transférer le rôle d’administrateur principal."
 icon: "user-shield"
 ---
 
-TrailerCast compte trois rôles. Chacun part d’un ensemble d’autorisations par défaut différent; l’administrateur principal peut modifier n’importe quelle autorisation pour n’importe quel utilisateur.
+Chaque personne d’un espace de travail a un rôle. Le rôle détermine ce qu’elle peut voir et faire. En plus du rôle, une autorisation peut être activée ou désactivée pour une seule personne.
 
-## Les trois rôles
+Tout se trouve dans **Sécurité et autorisations**, dans la barre latérale gauche.
+
+## Les rôles intégrés
 
 <CardGroup cols={3}>
   <Card title="Administrateur principal" icon="crown">
-    **Un seul par entreprise. Inamovible** (le rôle peut seulement être transféré). Possède toutes les autorisations, quelles que soient les exceptions.
+    **Un seul par espace de travail.** A toutes les autorisations, en tout temps. Personne d’autre ne peut le rétrograder, le retirer ou le suspendre : le rôle ne se déplace que par **Transférer le rôle d’administrateur principal**.
   </Card>
   <Card title="Administrateur" icon="user-shield">
-    **Toutes les autorisations ACTIVÉES** par défaut. L’administrateur principal peut révoquer des autorisations précises et verrouiller la révocation.
+    **Gère l’espace de travail.** L’équipe, les paramètres, la facturation, les intégrations, ainsi que les salles de décision et les appels de tout le monde. L’administrateur principal peut désactiver des autorisations pour un administrateur et les verrouiller.
   </Card>
   <Card title="Membre" icon="user">
-    **Un ensemble choisi activé par défaut** : téléverser des démos, planifier le preneur de notes, envoyer des liens de partage, créer des salles de décision, des formulaires et des propositions. Les administrateurs peuvent en accorder davantage.
+    **Son propre travail.** Téléverser et enregistrer des appels, envoyer le preneur de notes, partager des liens, créer des salles de décision, des formulaires et des propositions. Un administrateur peut en activer davantage.
   </Card>
 </CardGroup>
 
-## Comparaison détaillée
-
-| Capacité | Administrateur principal | Administrateur (par défaut) | Membre (par défaut) |
+| | Administrateur principal | Administrateur | Membre |
 |---|---|---|---|
-| Téléverser des démos | Oui | Oui | Oui |
-| Voir ses propres démos | Oui | Oui | Oui |
-| Voir les démos de l’équipe | Oui | Oui | Configurable (désactivé par défaut) |
-| Revoir et modifier ses propres démos | Oui | Oui | Oui |
-| Envoyer des liens de partage | Oui | Oui | Oui |
-| Laisser des commentaires | Oui | Oui | Oui |
-| Créer des salles de décision | Oui | Oui | Oui |
-| Modifier les paramètres de l’entreprise | Oui | Oui | Non |
-| Modifier l’image de marque et la voix | Oui | Oui | Non |
-| Gérer les intégrations | Oui | Oui | Non |
-| Voir les rapports d’équipe | Oui | Oui | Configurable (désactivé par défaut) |
-| Inviter et retirer des membres de l’équipe | Oui | Oui | Configurable (désactivé par défaut) |
-| Modifier les autorisations des autres utilisateurs | Oui | Configurable | Non |
+| Téléverser et enregistrer des appels, envoyer le preneur de notes | Oui | Oui | Oui |
+| Créer des salles de décision, des formulaires, des propositions | Oui | Oui | Oui |
+| Créer des liens de partage, envoyer des suivis | Oui | Oui | Oui |
+| Voir les appels et les bandes-annonces des coéquipiers | Oui | Oui | Désactivé par défaut |
+| Voir, modifier, supprimer les salles de décision des coéquipiers | Oui | Oui | Désactivé par défaut |
+| Modifier et supprimer les enregistrements des coéquipiers | Oui | Oui | Désactivé par défaut |
+| Voir les rapports d’équipe et le coaching | Oui | Oui | Désactivé par défaut |
+| Gérer la Bibliothèque et la liste de prix | Oui | Oui | Désactivé par défaut |
+| Image de marque, personnalisation de l’IA, consentement à l’enregistrement, facturation | Oui | Oui | Désactivé par défaut |
+| Connexion au CRM, clés d’API et webhooks | Oui | Oui | Désactivé par défaut |
+| Connecter un assistant IA externe à ses propres données | Oui | Oui | Oui |
+| Inviter, retirer et suspendre des personnes; attribuer des rôles | Oui | Oui | Désactivé par défaut |
+| Voir le Journal d’audit; exiger la connexion à deux facteurs | Oui | Oui | Désactivé par défaut |
 | **Marquer des enregistrements comme privés** | Oui | Non | Non |
 | **Transférer le rôle d’administrateur principal** | Oui | Non | Non |
 
-Pour fermer votre espace de travail, écrivez à [hello@trailercast.io](mailto:hello@trailercast.io).
+## Vos propres rôles
 
-## Grille détaillée des autorisations
+<Note>En cours de déploiement. Si Sécurité et autorisations n’a pas d’onglet **Rôles**, la fonction n’est pas encore activée pour votre espace de travail.</Note>
 
-Au-delà des valeurs par défaut du rôle, chaque membre de l’équipe a sa propre liste d’autorisations. Dans **Sécurité et autorisations** (barre latérale de gauche), cliquez sur **Autorisations** à côté du nom d’un membre de l’équipe pour ouvrir la liste, regroupée par domaine, puis cochez ou décochez chacune. Exemples : Téléverser des démos, Voir la bibliothèque de l’équipe, Voir les rapports d’équipe, Créer des salles de décision, Gérer l’image de marque de l’entreprise, Inviter des membres de l’équipe, Retirer des membres de l’équipe, Voir le journal d’audit.
+Quand Membre ne suffit pas et qu’Administrateur est trop, créez un rôle sur mesure : « Représentant », « Directeur des ventes », « Ingénieur de solutions », « Dirigeant en lecture seule ».
 
-### Verrouillage par l’administrateur principal
+<Steps>
+  <Step title="Sécurité et autorisations → Rôles → Nouveau rôle">
+    Ou **Dupliquer** sur Administrateur ou Membre pour partir des autorisations de ce rôle.
+  </Step>
+  <Step title="Nommez-le et cochez ce qu’il peut faire">
+    Les autorisations sont regroupées : Appels et enregistrements, Salles de décision, Partage avec les acheteurs, Rapports et coaching, Bibliothèque et contenu, Paramètres de l’espace de travail, Intégrations et accès aux données, Équipe, Sécurité.
+  </Step>
+  <Step title="Attribuez-le">
+    Dans l’onglet **Personnes**, choisissez le rôle dans le menu à côté du nom. Ou choisissez-le dans **Inviter un coéquipier** pour faire entrer quelqu’un directement avec ce rôle.
+  </Step>
+</Steps>
 
-Pour chaque autorisation de chaque utilisateur, l’administrateur principal peut :
+**Modifier un rôle** change immédiatement toutes les personnes qui l’ont. Avant l’enregistrement, l’éditeur indique combien de personnes sont touchées et quelles autorisations sont ajoutées et retirées.
 
-- **Autoriser** : l’utilisateur a l’autorisation (valeur par défaut du rôle OU attribution explicite)
-- **Révoquer** : l’utilisateur n’a PAS l’autorisation, mais elle pourra lui être accordée de nouveau plus tard
-- **Révoquer et verrouiller** : l’utilisateur n’a PAS l’autorisation, et seul l’administrateur principal peut changer cela
+**Supprimer un rôle** que des personnes ont encore demande d’abord vers quel rôle les déplacer. Personne ne reste sans rôle.
 
-La case **Verrouiller** apparaît lorsque l’administrateur principal modifie un administrateur, et une autorisation verrouillée est marquée **Verrouillée**. Utile pour les cas de conformité où un administrateur ne doit pas pouvoir réactiver une autorisation.
+Les écrans d’une personne suivent son rôle : une personne dont le rôle comprend **Gérer la facturation** voit **Paramètres → Facturation**, et une personne dont le rôle comprend **Voir le Journal d’audit** voit **Journal d’audit** dans la barre latérale, sans être administrateur.
+
+### Les règles
+
+- Vous ne pouvez pas mettre dans un rôle, ni attribuer un rôle qui comprend, une autorisation que vous n’avez pas vous-même.
+- Vous ne pouvez pas changer votre propre rôle, vos propres autorisations, ni le rôle que vous détenez.
+- Seul un administrateur peut nommer un administrateur, ou modifier, retirer ou suspendre un administrateur.
+- **Marquer des enregistrements comme privés** ne peut pas faire partie d’un rôle. Seul l’administrateur principal peut l’accorder.
+- Administrateur, Membre et Administrateur principal ne peuvent être ni modifiés ni supprimés.
+- Jusqu’à 25 rôles par espace de travail.
+- Créer des rôles demande **Créer et modifier des rôles**; les attribuer demande **Attribuer des rôles**. Les administrateurs ont les deux.
+
+Les noms des autorisations s’affichent en anglais dans l’application pour l’instant.
+
+## Autorisations pour une personne
+
+Cliquez sur **Autorisations** à côté d’un nom pour activer ou désactiver une seule autorisation pour cette personne, en plus de son rôle. Une personne qui a une telle exception porte la mention **personnalisé**.
+
+Quand l’administrateur principal modifie un administrateur, une case **Verrouiller** apparaît à côté de chaque autorisation. Seul l’administrateur principal peut rétablir une autorisation verrouillée.
+
+Quelques-unes à connaître :
+
+| Autorisation | Ce qu’elle couvre |
+|---|---|
+| Voir les salles de décision des coéquipiers | Ouvrir la salle d’un coéquipier sans la modifier |
+| Modifier les salles de décision des coéquipiers | La modifier |
+| Supprimer et transférer les salles de décision des coéquipiers | La supprimer, la transférer, gérer ses collaborateurs |
+| Modifier et supprimer les enregistrements des coéquipiers | Renommer, reconstruire, supprimer. Jamais les enregistrements privés |
+| Créer des clés d’API et des webhooks | Distincte de la gestion de la connexion au CRM |
+| Connecter un assistant IA externe | Activée pour tout le monde par défaut; désactivez-la pour une personne ou laissez-la hors d’un rôle |
+
+Connecter votre propre calendrier, Slack ou Teams est personnel. Il n’y a pas d’autorisation d’administrateur pour cela.
+
+## Suspendre une personne
+
+<Note>En cours de déploiement. S’il n’y a pas de bouton **Suspendre** à côté d’un coéquipier, la fonction n’est pas encore activée pour votre espace de travail.</Note>
+
+**Suspendre** met en pause l’accès d’une personne sans rien supprimer. Elle est déconnectée en moins d’une minute et ne peut plus se connecter. Ses salles de décision, ses enregistrements, ses liens de partage et ses conversations continuent de fonctionner pour les acheteurs, et elle compte toujours comme une place. **Rétablir**, sur la même ligne, la ramène exactement comme avant.
+
+Utilisez **Supprimer** quand quelqu’un est parti pour de bon : ses salles de décision vous reviennent, et le compte est retiré après 30 jours.
 
 ## Transférer le rôle d’administrateur principal
 
-Si vous voulez céder le rôle :
-
 <Steps>
   <Step title="Sécurité et autorisations → Transférer le rôle d’administrateur principal">
-    Le bouton n’est visible que si vous ÊTES l’administrateur principal.
+    Le bouton ne s’affiche que pour l’administrateur principal.
   </Step>
-  <Step title="Choisissez le nouvel administrateur principal dans la liste déroulante">
-    Il doit s’agir d’un membre existant de l’équipe.
+  <Step title="Choisissez un coéquipier">
+    Il doit déjà faire partie de l’équipe.
   </Step>
   <Step title="Confirmez">
-    Le transfert est immédiat. Vous devenez administrateur; la personne choisie devient administrateur principal.
+    Immédiat. Vous devenez administrateur; cette personne devient administrateur principal.
   </Step>
 </Steps>
 
 <Warning>
-  Le transfert du rôle d’administrateur principal est irréversible sans la collaboration du nouvel administrateur principal. Choisissez une personne de confiance.
+  Seul le nouvel administrateur principal peut vous le rendre. Choisissez quelqu’un en qui vous avez confiance.
 </Warning>
 
-## Quel rôle pour qui
+Pour fermer votre espace de travail, écrivez à [hello@trailercast.io](mailto:hello@trailercast.io).
 
-| Situation | Rôle |
-|---|---|
-| Fondateur, premier utilisateur | Administrateur principal (attribué automatiquement) |
-| Cofondateur ou vice-président des ventes | Administrateur |
-| Directeurs des ventes | Administrateur |
-| Représentants (AE) | Membre |
-| Représentants au développement des affaires (SDR) | Membre |
-| Contractuel ou agence externe | Membre dont les autorisations sont révoquées pour les zones délicates |
-| Vérificateur ayant besoin d’un accès en lecture seule | Membre avec des attributions explicites d’autorisations de consultation seulement |
+## Le Journal d’audit
 
-## Suivre les changements d’autorisations
-
-Chaque modification d’autorisation est consignée dans le journal d’audit. Le journal indique :
-- Qui a fait le changement
-- Quelle autorisation a été modifiée
-- L’ancienne → la nouvelle valeur
-- L’horodatage
-- L’utilisateur touché
-
-Ouvrez **Journal d’audit** dans la barre latérale de gauche (administrateurs). Il liste les connexions, les changements d’équipe et de rôle, les changements de paramètres, l’envoi des preneurs de notes et les événements liés aux liens de partage, avec des filtres. **Exporter en CSV** télécharge les 5 000 événements les plus récents.
+Ouvrez **Journal d’audit** dans la barre latérale gauche. Tous les changements de rôle et d’autorisation s’y trouvent : qui l’a fait, pour qui, quand, et pour un rôle, quelles autorisations ont été ajoutées ou retirées. On y trouve aussi les connexions, les invitations, les suspensions et les retraits, les changements de paramètres et les liens de partage. **Exporter en CSV** télécharge les 5 000 événements les plus récents.

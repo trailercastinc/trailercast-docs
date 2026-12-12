@@ -1,100 +1,126 @@
 ---
 title: "Roles & Permissions"
-description: "Three roles, granular per-permission overrides, and how to transfer Global Admin."
+description: "Built-in roles, your own roles, individual permissions, Suspend, and how to transfer Global Admin."
 icon: "user-shield"
 ---
 
-TrailerCast has three roles. Each starts with a different default permission set; Global Admin can override any individual permission on any user.
+Everyone in a workspace has one role. The role decides what they can see and do. On top of the role, a single permission can be switched on or off for one person.
 
-## The three roles
+Everything here is on **Security & Permissions** in the left sidebar.
+
+## The built-in roles
 
 <CardGroup cols={3}>
   <Card title="Global Admin" icon="crown">
-    **One per company. Immutable** (can only be transferred). Has every permission, regardless of overrides.
+    **One per workspace.** Has every permission, always. Cannot be demoted, removed or suspended by anyone else: the seat moves only by **Transfer Global Admin**.
   </Card>
   <Card title="Admin" icon="user-shield">
-    **All permissions ON** by default. Global Admin can revoke individual permissions and lock the revocation.
+    **Runs the workspace.** Team, settings, billing, integrations, and everyone's Decision Rooms and calls. The Global Admin can switch individual permissions off for an Admin and lock them.
   </Card>
   <Card title="Member" icon="user">
-    **Curated default-ON set**: upload demos, schedule the notetaker, send share links, create Decision Rooms, forms and proposals. Admins can grant more.
+    **Their own work.** Upload and record calls, send the notetaker, share links, and create Decision Rooms, forms and proposals. An admin can switch on more.
   </Card>
 </CardGroup>
 
-## Detailed comparison
-
-| Capability | Global Admin | Admin (default) | Member (default) |
+| | Global Admin | Admin | Member |
 |---|---|---|---|
-| Upload demos | Yes | Yes | Yes |
-| View own demos | Yes | Yes | Yes |
-| View team's demos | Yes | Yes | Configurable (off by default) |
-| Review + edit own demos | Yes | Yes | Yes |
-| Send share links | Yes | Yes | Yes |
-| Leave comments | Yes | Yes | Yes |
-| Create Buyer Spaces | Yes | Yes | Yes |
-| Edit company settings | Yes | Yes | No |
-| Edit brand / voice | Yes | Yes | No |
-| Manage integrations | Yes | Yes | No |
-| View team-level reports | Yes | Yes | Configurable (off by default) |
-| Invite + remove teammates | Yes | Yes | Configurable (off by default) |
-| Edit other users' permissions | Yes | Configurable | No |
+| Upload and record calls, send the notetaker | Yes | Yes | Yes |
+| Create Decision Rooms, forms, proposals | Yes | Yes | Yes |
+| Create share links, send follow-ups | Yes | Yes | Yes |
+| See teammates' calls and trailers | Yes | Yes | Off by default |
+| See, edit, delete teammates' Decision Rooms | Yes | Yes | Off by default |
+| Edit and delete teammates' recordings | Yes | Yes | Off by default |
+| See team reports and coaching | Yes | Yes | Off by default |
+| Manage the Library and the price list | Yes | Yes | Off by default |
+| Brand, AI personalization, recording consent, billing | Yes | Yes | Off by default |
+| CRM connection, API keys and webhooks | Yes | Yes | Off by default |
+| Connect an outside AI assistant to their own data | Yes | Yes | Yes |
+| Invite, remove and suspend people; assign roles | Yes | Yes | Off by default |
+| See the Audit Log; require two-factor sign-in | Yes | Yes | Off by default |
 | **Mark recordings private** | Yes | No | No |
 | **Transfer Global Admin** | Yes | No | No |
 
-To close your workspace, email [hello@trailercast.io](mailto:hello@trailercast.io).
+## Your own roles
 
-## Granular permission grid
+<Note>Rolling out. If Security & Permissions has no **Roles** tab, it is not on for your workspace yet.</Note>
 
-Beyond the role defaults, each teammate has their own list of permissions. On **Security & Permissions** (left sidebar), click **Permissions** beside a teammate's name to open the list, grouped by area, and tick or untick each one. Examples: Upload demos, View Team Library, View Team Reports, Create Buyer Spaces, Manage company brand, Invite team members, Remove team members, View audit log.
+When Member is too little and Admin is too much, build a role that fits: "Sales Rep", "Sales Manager", "Solutions Engineer", "Read-only executive".
 
-### Lock-by-Global-Admin mechanic
+<Steps>
+  <Step title="Security & Permissions → Roles → New role">
+    Or **Duplicate** on Admin or Member to start from that role's permissions.
+  </Step>
+  <Step title="Name it and tick what it can do">
+    Permissions are grouped: Calls and recordings, Decision Rooms, Sharing with buyers, Reports and coaching, Library and content, Workspace settings, Integrations and data access, Team, Security.
+  </Step>
+  <Step title="Give it to people">
+    On the **People** tab, pick the role in the menu beside someone's name. Or pick it on **Invite a teammate** to bring someone straight in on it.
+  </Step>
+</Steps>
 
-For each permission on each user, the Global Admin can:
+**Changing a role** changes everyone who has it, at once. Before you save, the editor says how many people that is and exactly which permissions are being added and removed.
 
-- **Allow**, user has the permission (role default OR explicit grant)
-- **Revoke**, user does NOT have the permission, but they could be re-granted later
-- **Revoke + Lock**, user does NOT have the permission, and only Global Admin can change it
+**Deleting a role** that people still hold asks which role to move them to first. Nobody is left without a role.
 
-The **Lock** tick box appears when the Global Admin edits an Admin, and a locked permission is marked **Locked**. Useful for compliance scenarios where an Admin must not be able to switch a permission back on.
+A person's screens follow their role: someone whose role includes **Manage billing** sees **Settings → Billing**, and someone whose role includes **See the Audit Log** sees **Audit Log** in the sidebar, without being an Admin.
+
+### The rules
+
+- You cannot put a permission in a role, or give someone a role, that includes something you do not hold yourself.
+- You cannot change your own role, your own permissions, or the role you hold.
+- Only an admin can make someone an Admin, or change, remove or suspend an Admin.
+- **Mark recordings private** cannot go in a role. Only the Global Admin can give it to someone.
+- Admin, Member and Global Admin cannot be edited or deleted.
+- Up to 25 roles per workspace.
+- Building roles needs **Create and edit roles**; giving them out needs **Assign roles**. Admins have both.
+
+## Permissions for one person
+
+Click **Permissions** beside a name to switch a single permission on or off for that person, on top of their role. Someone with any such exception shows a **custom** badge.
+
+When the Global Admin edits an Admin, a **Lock** tick box appears beside each permission. A locked permission can only be changed back by the Global Admin.
+
+A few worth knowing:
+
+| Permission | What it covers |
+|---|---|
+| See teammates' Decision Rooms | Open a teammate's room without changing it |
+| Edit teammates' Decision Rooms | Change it |
+| Delete and hand over teammates' Decision Rooms | Delete it, transfer it, manage its collaborators |
+| Edit and delete teammates' recordings | Rename, rebuild, delete. Never private recordings |
+| Create API keys and webhooks | Separate from managing the CRM connection |
+| Connect an outside AI assistant | On for everyone by default; switch it off for a person or leave it out of a role |
+
+Connecting your own calendar, Slack or Teams is personal. There is no admin permission for it.
+
+## Suspend someone
+
+<Note>Rolling out. If there is no **Suspend** button beside a teammate, it is not on for your workspace yet.</Note>
+
+**Suspend** pauses a person's access without deleting anything. They are signed out within a minute and cannot sign in. Their Decision Rooms, recordings, share links and conversations keep working for buyers, and they still count as a seat. **Restore** on the same row brings them back exactly as they were.
+
+Use **Delete** when someone has left for good: their Decision Rooms pass to you, and the account is removed after 30 days.
 
 ## Transferring Global Admin
 
-If you want to hand off the role:
-
 <Steps>
   <Step title="Security & Permissions → Transfer Global Admin">
-    Button only visible if you ARE the Global Admin.
+    The button shows only for the Global Admin.
   </Step>
-  <Step title="Pick the new GA from the dropdown">
-    Must be an existing teammate.
+  <Step title="Pick a teammate">
+    Must already be on the team.
   </Step>
   <Step title="Confirm">
-    Transfer is immediate. You become Admin; they become GA.
+    Immediate. You become an Admin; they become Global Admin.
   </Step>
 </Steps>
 
 <Warning>
-  Transferring Global Admin is irreversible without the new GA's cooperation. Pick someone you trust.
+  Only the new Global Admin can hand it back. Pick someone you trust.
 </Warning>
 
-## When to use which role
+To close your workspace, email [hello@trailercast.io](mailto:hello@trailercast.io).
 
-| Scenario | Role |
-|---|---|
-| Founder, first user | Global Admin (auto-assigned) |
-| Co-founder / VP Sales | Admin |
-| Sales managers | Admin |
-| Account Executives (AEs) | Member |
-| SDRs | Member |
-| External contractor / agency | Member with revoked permissions for sensitive surfaces |
-| Auditor needing read-only access | Member with explicit grants for view-only permissions |
+## The Audit Log
 
-## Auditing permission changes
-
-Every permission edit is logged in the audit log. The log captures:
-- Who made the change
-- What permission was changed
-- Old → new value
-- Timestamp
-- Affected user
-
-Open **Audit Log** in the left sidebar (admins). It lists sign-ins, team and role changes, settings changes, bot dispatches and share-link events, with filters. **Export CSV** downloads the newest 5,000 events.
+Open **Audit Log** in the left sidebar. Role and permission changes are all there: who did it, to whom, when, and for a role, exactly which permissions were added or removed. Also sign-ins, invites, suspensions and removals, settings changes and share links. **Export CSV** downloads the newest 5,000 events.
