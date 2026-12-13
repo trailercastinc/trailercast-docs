@@ -14,6 +14,7 @@ If you spot something that's not working as described here, or you want a featur
 
 ### New
 
+- **Mark a conversation as handled.** When a buyer's last message needs no answer, **Mark as handled** clears **Awaiting reply** in the inbox and in the room, and takes it off the replies owed in the Deals and Team reports and the Monday email. It returns on its own when the buyer writes again. Collaborators on a Decision Room now see that room's conversations in their inbox and are told when a buyer writes. See [Conversations](/conversations#mark-as-handled). *Rolling out.*
 - **Dates and a teammate filter on Buyer activity.** The **Buyer activity** card on the Dashboards Overview now has **From** and **To** date boxes, follows the **Showing** teammate menu, and has **Show more**. This is what the old Reports → Activity tab could do. See [Reports & analytics](/reports#buyer-activity). *On for every workspace since December 13.*
 - **A Win/loss tab: why you win and lose.** In **Dashboards**, **Win/loss** shows the win rate and won value for deals closed in the period, the reasons deals were lost, and every closed deal with what happened before it closed. Once you have three won and three lost deals, it sets the typical won deal beside the typical lost one, so you can see what won deals had. With fewer, it tells you how many more are needed instead of guessing. See [Reports & analytics](/reports#winloss). *On for every workspace since December 13.*
 - **A Monday email with the deals that need you.** Each Monday morning, sellers get a short email listing their own deals that need attention this week and why, with a link straight to the right part of each room. No email in a week with nothing to do. Switch it off under **Notifications**, or send it to yourself any time with **Email me my deals** on the Deals tab. See [Reports & analytics](/reports#the-monday-email). *On for every workspace since December 13.*
@@ -37,6 +38,11 @@ If you spot something that's not working as described here, or you want a featur
 
 ### Fixed
 
+- **A shared trailer link no longer opens someone else's conversation.** On a link several people hold (a copied link or a named link), typing a colleague's email address in the message box used to open that colleague's thread, your replies included. Now the message is still sent, but the thread opens only for the person who started it, or from the link in your reply email, which goes to that address. Messages left with no email address are visible to you only.
+- **The Conversations badge is there when you sign in.** It used to stay empty until you opened the inbox and never moved after that. The inbox and a room's Conversations section now refresh on their own, so a buyer's message appears without reloading the page.
+- **Open conversation opens the thread you clicked.** From the inbox it could open a different thread in the same room.
+- **A failed load no longer says "No conversations yet".** The inbox says it could not load and offers **Try again**; a room keeps its threads on screen.
+- **Deleting a conversation works for the room's owner and removes all of it.** The owner of a Decision Room was told a thread was "not yours" when a collaborator had sent the link, messages filed under a second address could bring a deleted thread back, and the delete button did nothing on a thread with no email address.
 - **Report numbers now mean what their labels say.** We checked every dashboard and report against the data and corrected these:
   - **Buyer watch time** on the Impact tab showed 0 for everyone. It now shows the time buyers actually spent watching.
   - **Waiting on you** on the Overview missed messages sent on a Decision Room link. It now counts them.
