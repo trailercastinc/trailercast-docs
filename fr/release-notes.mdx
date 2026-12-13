@@ -14,6 +14,8 @@ Si vous remarquez quelque chose qui ne fonctionne pas comme c’est décrit ici,
 
 ### Nouveautés
 
+- **Un onglet Affaires qui dit quelles affaires ont besoin de vous cette semaine.** Dans **Tableaux de bord**, **Affaires** remplace Cycle des affaires : une ligne par salle de décision ouverte, avec sa santé et son évolution depuis deux semaines, qui est actif du côté de l’acheteur et qui n’a jamais ouvert la salle, le temps regardé, les étapes du plan en retard, l’état de la proposition, et une raison claire avec un bouton qui ouvre la bonne partie de la salle. Les salles sans activité d’acheteur depuis 60 jours sont mises à part sous **Toujours ouverte ?** pour que vous puissiez les marquer gagnées ou perdues, ou les archiver. Voir [Rapports et analytique](/fr/reports#affaires). *Déploiement en cours.*
+- **Valeur de l’affaire et date de conclusion prévue dans une salle.** Une case **Détails de l’affaire** dans la colonne de gauche de la salle. Seule votre équipe la voit. Voir [Salles de décision](/fr/buyer-spaces#détails-de-laffaire). *Déploiement en cours.*
 - **Vos propres rôles.** Sécurité et autorisations a un nouvel onglet **Rôles**. Créez un rôle comme « Directeur des ventes » ou « Dirigeant en lecture seule », cochez ce qu’il peut faire, puis attribuez-le dans le menu à côté d’un nom ou au moment d’inviter quelqu’un. Modifiez un rôle et toutes les personnes qui l’ont changent immédiatement; le Journal d’audit consigne ce qui a été ajouté et retiré. Administrateur, Membre et Administrateur principal restent des rôles intégrés. Voir [Rôles et autorisations](/fr/roles-and-permissions). *En cours de déploiement.*
 - **Suspendre un coéquipier.** **Suspendre**, à côté d’un nom, met en pause l’accès d’une personne sans rien supprimer : elle est déconnectée et ne peut plus se connecter, tandis que ses salles de décision, ses enregistrements et ses liens de partage continuent de fonctionner. **Rétablir** la ramène. *En cours de déploiement.*
 - **Des autorisations qui font ce qu’elles disent.** La liste sous **Autorisations**, à côté d’un coéquipier, est regroupée en mots simples, et plusieurs cases qui n’avaient aucun effet fonctionnent maintenant : voir, modifier et supprimer les salles de décision des coéquipiers sont trois autorisations distinctes, tout comme modifier les enregistrements des coéquipiers et envoyer le preneur de notes. De nouvelles autorisations couvrent la gestion de la Bibliothèque, la création de clés d’API, la connexion d’un assistant IA externe et l’exigence de la connexion à deux facteurs. L’accès de personne n’a changé.
@@ -23,6 +25,21 @@ Si vous remarquez quelque chose qui ne fonctionne pas comme c’est décrit ici,
 - **TrailerCast en français.** Choisissez **English** ou **Français** pour vous-même dans **Profil et préférences → Apparence**; un administrateur règle la langue par défaut de l’équipe dans **Paramètres → Image de marque → Langues**. Les écrans, les courriels et les notifications que vous recevez, ainsi que ce que Winter et l’IA rédigent pour vous, suivent votre langue, avec les dates et les montants écrits à la canadienne (`1 234,56 $`). Consultez [Langues](/fr/setup/languages). *Activé pour tous les espaces de travail depuis le 12 décembre.*
 - **Une langue pour vos acheteurs, quelle que soit la langue dans laquelle vous travaillez.** Réglez une langue par défaut pour les acheteurs dans **Paramètres → Image de marque → Langues**, changez-la pour une salle de décision à partir de la colonne de gauche de la salle, ou pour une personne au moment de partager. Les pages de l’acheteur, les courriels qu’il reçoit, Interroger la salle, le résumé pour un collègue, la proposition et son PDF suivent cette langue, et les ébauches de l’IA destinées aux acheteurs (mot de bienvenue, Pourquoi nous sommes ici, suivis, étapes du plan, énoncés des travaux) y sont rédigées. *Activé pour tous les espaces de travail depuis le 12 décembre.*
 - **Appels en français et bandes-annonces en français.** Les enregistrements sont transcrits dans la langue parlée, anglais ou français. Les bandes-annonces peuvent être narrées en français par une voix francophone native, avec des diapositives en français. Consultez [Langues](/fr/setup/languages).
+
+### Corrections
+
+- **Les chiffres des rapports veulent maintenant dire ce que leur étiquette indique.** Nous avons vérifié chaque tableau de bord et chaque rapport par rapport aux données et corrigé ceci :
+  - Le **temps de visionnement des acheteurs** de l’onglet Impact affichait 0 pour tout le monde. Il affiche maintenant le temps réellement passé à regarder.
+  - **En attente de vous**, dans l’Aperçu, ignorait les messages reçus sur un lien de salle de décision. Ils sont maintenant comptés.
+  - Le nombre sous **En refroidissement** ne pouvait jamais dépasser 5.
+  - Le **taux de réussite** de la performance de l’équipe était le nombre de salles gagnées divisé par le nombre de démos enregistrées. C’est maintenant les affaires gagnées sur les affaires gagnées et perdues, avec un tiret tant qu’aucune affaire n’est conclue.
+  - Les **meilleures bandes-annonces** de la performance de l’équipe comptaient certains visionnements plus d’une fois et omettaient les bandes-annonces plus anciennes regardées récemment.
+  - Les rapports et l’onglet **Impact** comptaient vos propres aperçus et vos collègues comme des acheteurs. Ce n’est plus le cas : les visionnements et les envois peuvent être plus bas que la semaine dernière.
+  - Le **% moyen** indique maintenant jusqu’où chaque acheteur s’est rendu, et les **spectateurs uniques** comptent des personnes.
+  - La période de l’onglet **Impact** désigne maintenant ce qui s’est passé pendant cette période.
+  - Un coéquipier inscrit avec une adresse personnelle (outlook.com, par exemple) ne masque plus tous les acheteurs de ce fournisseur de courriel dans les tableaux de bord.
+
+  La façon dont chaque chiffre est compté est maintenant décrite dans [Rapports et analytique](/fr/reports#comment-les-chiffres-sont-comptés).
 
 </Update>
 

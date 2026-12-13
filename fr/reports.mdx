@@ -53,6 +53,55 @@ Les filtres se trouvent sous les onglets : membre de l’équipe (dans la vue *
 
 Un enregistrement que l’administrateur principal a marqué comme **privé** n’apparaît jamais dans la vue **Équipe** (ni dans Meilleures démos, ni dans le fil d’activité, ni dans le tableau Par utilisateur, ni dans le rapport Impact et son PDF), sauf si vous êtes le propriétaire de cet enregistrement ou l’administrateur principal. Son titre, le client potentiel et les chiffres d’engagement restent réservés aux personnes qui peuvent voir l’enregistrement lui-même.
 
+## Comment les chiffres sont comptés
+
+Tous les tableaux de bord et rapports comptent de la même façon.
+
+| Chiffre | Ce qu’il veut dire |
+|---|---|
+| **Acheteurs seulement** | Un lien d’aperçu, ou un lien envoyé à quelqu’un de votre propre entreprise, n’est pas un acheteur. Vos propres visionnements ne comptent jamais. |
+| **Spectateurs uniques** | Des personnes. Un lien envoyé à une personne nommée compte pour un spectateur, peu importe l’appareil. Un lien anonyme compte chaque réseau qui l’a ouvert. |
+| **% moyen** | Jusqu’où chaque acheteur s’est rendu dans la vidéo, en moyenne par acheteur. |
+| **Visionnements complets** | Les acheteurs qui ont regardé jusqu’à la fin. |
+| **Envois** | Les liens de partage créés pour des acheteurs. |
+| **Temps de visionnement** | Le temps pendant lequel la vidéo jouait réellement. Les pauses ne comptent pas. |
+| **Silencieuse / au point mort** | Une salle de décision ouverte sans activité d’acheteur depuis 10 jours. |
+| **Taux de réussite** | Les affaires gagnées sur les affaires gagnées et perdues. Un tiret s’affiche tant qu’aucune affaire n’a été conclue pendant la période. |
+
+<Note>
+Ces règles sont les mêmes partout depuis le 12 décembre 2026. Certains chiffres ont changé ce jour-là. Les visionnements et les envois ont baissé là où ils comptaient vos propres aperçus et vos collègues. Le **temps de visionnement des acheteurs** de l’onglet Impact affichait 0 et affiche maintenant le temps réel. **En attente de vous**, dans l’Aperçu, inclut maintenant les messages reçus sur un lien de salle de décision. Le **taux de réussite** de la performance de l’équipe était le nombre de salles gagnées divisé par le nombre de démos enregistrées.
+</Note>
+
+L’onglet **Impact** compte ce qui s’est passé pendant la période choisie (visionnements, temps de visionnement, résumés rédigés), peu importe quand la bande-annonce a été créée.
+
+## Affaires
+
+<Note>Déploiement en cours. Si Tableaux de bord affiche encore un onglet **Cycle des affaires**, **Affaires** n’est pas encore activé pour votre espace de travail.</Note>
+
+**Tableaux de bord → Affaires** répond à une question : quelles affaires ont besoin de vous cette semaine, et pourquoi. Une ligne par salle de décision ouverte.
+
+| Colonne | Ce qu’elle montre |
+|---|---|
+| **Santé** | Une note de 0 à 100 selon la fraîcheur et l’étendue de l’engagement des acheteurs. Une flèche montre l’écart avec il y a deux semaines quand il est de 8 points ou plus. |
+| **Dernière activité d’acheteur** | Il y a combien de temps, et de qui. |
+| **Acheteurs actifs** | Les acheteurs actifs dans les 30 derniers jours, parmi ceux inscrits sous **Personnes** dans la salle (avec une adresse courriel). Survolez pour voir qui n’a jamais ouvert la salle. |
+| **Regardé** | Le temps de lecture des vidéos de la salle dans les 30 derniers jours. |
+| **Plan** | Les étapes terminées sur le total, et le nombre en retard. |
+| **Proposition** | Brouillon, Envoyée, Ouverte ou Acceptée. |
+| **Pourquoi** | La raison, avec un bouton qui ouvre la bonne partie de la salle : la conversation à laquelle répondre, le plan, Personnes ou la proposition. |
+
+Les affaires sont regroupées :
+
+- **À traiter cette semaine** : un acheteur attend votre réponse, aucune activité d’acheteur depuis 10 jours, une étape du plan est en retard, la santé baisse, ou un seul acheteur est actif parmi plusieurs.
+- **Sur la bonne voie**
+- **Trop récente pour en juger** : pas encore assez d’activité d’acheteurs pour donner une note.
+
+Les tuiles du haut comptent les affaires à traiter, les réponses à donner, les affaires devenues silencieuses et les étapes du plan en retard. **Affaires en cours** apparaît dès qu’au moins une salle a une [valeur de l’affaire](/fr/buyer-spaces#détails-de-laffaire).
+
+**Toujours ouverte ?**, au bas de la page, liste les salles sans activité d’acheteur depuis 60 jours ou plus. **Marquer gagnée ou perdue** ouvre la salle pour en fixer le résultat; **Archiver** la retire de vos affaires ouvertes. Rien n’est fermé à votre place.
+
+Les administrateurs peuvent limiter l’onglet à une personne avec le menu **Affichage**.
+
 ## Widget des appels à venir
 
 Au bas de la barre latérale de gauche, **Appels à venir** affiche les réunions de votre calendrier pour aujourd’hui et les deux jours suivants, chacune avec un bouton **Rejoindre**. Un point rouge devant le titre indique les réunions que le preneur de notes enregistrera. Si votre widget ne liste que les appels enregistrés et n’a aucun bouton **Rejoindre**, la version complète n’est pas encore activée pour votre espace de travail.

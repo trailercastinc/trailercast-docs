@@ -29,7 +29,7 @@ Reports lives inside **Dashboards** as the **Reports** tab (since the August 202
   </Tab>
 
   <Tab title="Activity">
-    Chronological feed of every play, share, comment, follow-up across the team. Useful for:
+    Chronological feed of what buyers did with your shared trailers: opened, finished, clicked the call to action. (Room visits, documents and messages are in **Buyer activity** on the Overview tab.) Useful for:
     - Daily standup: "what happened with prospects yesterday?"
     - Audit trail of recent activity
     - Spotting when a stalled deal re-engages
@@ -52,6 +52,55 @@ The switch at the top of **Top demos** and **Activity** changes between:
 Filters sit under the tabs: team member (in **Team** view and on **By user**), **From** and **To** dates, and **Clear filters**.
 
 A recording the Global Admin has marked **private** never appears in the **Team** view (not in Top demos, the Activity feed, the By user table, or the Impact report and its PDF) unless you're that recording's owner or the Global Admin. Its title, prospect, and engagement numbers stay with the people who can see the recording itself.
+
+## How the numbers are counted
+
+Every dashboard and report counts the same way.
+
+| Number | What it means |
+|---|---|
+| **Buyers only** | A preview link, or a link you sent to someone at your own company, is not a buyer. Your own views never count. |
+| **Unique viewers** | People. A link sent to a named person is one viewer on any device. An anonymous link counts each network that opened it. |
+| **Avg %** | How far each buyer got through the video, averaged over buyers. |
+| **Completions** | Buyers who watched to the end. |
+| **Sends** | Share links made for buyers. |
+| **Time watched** | Time the video was actually playing. Paused time does not count. |
+| **Quiet / Going cold / Stuck** | An open Decision Room with no buyer activity for 10 days. |
+| **Win rate** | Deals won out of deals won plus lost. Shown as a dash until a deal has closed in the period. |
+
+<Note>
+These rules were made the same everywhere on December 12, 2026. Some numbers changed that day. Views and sends went down where they had been counting your own previews and colleagues. **Buyer watch time** on the Impact tab had been showing 0 and now shows real time. **Waiting on you** on the Overview now includes messages on Decision Room links. **Win rate** on Team performance had been won rooms divided by demos recorded.
+</Note>
+
+The **Impact** tab counts what happened in the period you pick (views, time watched, briefs written), whenever the trailer was made. **Share → first view** is the time from sending a link to the video first playing.
+
+## Deals
+
+<Note>Rolling out. If Dashboards still shows a **Deal cycle** tab, **Deals** isn't enabled for your workspace yet.</Note>
+
+**Dashboards → Deals** answers one question: which deals need you this week, and why. It has one row per open Decision Room.
+
+| Column | What it shows |
+|---|---|
+| **Health** | A score from 0 to 100 based on how recently and how widely buyers are engaging. An arrow shows the change from two weeks ago when it moved by 8 points or more. |
+| **Last buyer activity** | How long ago, and who it was. |
+| **Buyers active** | Buyers active in the last 30 days, out of the buyers you listed under the room's **People** (with an email address). Hover to see who has never opened the room. |
+| **Watched** | Time the room's videos were playing in the last 30 days. |
+| **Plan** | Steps done out of the total, and how many are overdue. |
+| **Proposal** | Draft, Sent, Opened or Accepted. |
+| **Why** | The one reason this deal is where it is, with a button that opens the right part of the room: the conversation to reply to, the plan, People, or the proposal. |
+
+Deals are grouped:
+
+- **Needs attention this week**: a buyer is waiting on your reply, no buyer activity for 10 days, a plan step is overdue, health is falling, or only one buyer is active out of several.
+- **On track**
+- **Too new to judge**: not enough buyer activity yet to score.
+
+The tiles at the top count deals needing attention, replies you owe, deals gone quiet and overdue plan steps. **Open pipeline** appears once at least one room has a [deal value](/buyer-spaces#deal-details).
+
+**Still open?** at the bottom lists rooms with no buyer activity for 60 days or more. **Mark won or lost** opens the room so you can set its outcome; **Archive** takes it off your open deals. Nothing is closed for you.
+
+Admins can narrow the tab to one person with the **Showing** menu.
 
 ## Upcoming calls widget
 
