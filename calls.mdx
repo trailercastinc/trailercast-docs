@@ -40,6 +40,41 @@ The notetaker leaves when the last person leaves the meeting. If someone stays c
 
 **Don't record** is different: it means no recording at all, and it is available until the notetaker starts joining. Once the notetaker is in the call, use **End recording**, or remove the notetaker from the meeting yourself. To discard a recording afterwards, delete the call.
 
+## Pre-call brief
+
+<Note>
+  Rolling out. If you do not see a **Brief** link on your upcoming calls, it is not enabled for your workspace yet.
+</Note>
+
+Every upcoming call has a one-page brief, built only from what TrailerCast already holds: your recorded calls, your Decision Rooms and, when one is linked, the CRM deal. Nothing is looked up on the web.
+
+**Where to open it.** Click **Brief** on a meeting in the sidebar's **Upcoming calls** widget, or on a chip in the **Up next** strip. It opens in a panel on the right. It is also emailed to you before the meeting.
+
+**What it contains, in this order**
+
+1. **Who is attending.** Names and companies from the calendar invite. Anyone who has not been on a recorded call before is marked **New**.
+2. **Where we left off.** The last call with these people: up to three summary lines, the open questions, and what your side said it would do. Each line ends with a time. Click it to open the call at that moment. A line that cannot be tied to a moment is not shown; if none can, the section says **No source found.**
+3. **What happened since.** Decision Room activity since that call: who opened the room, what they watched, new viewers, and whether it was forwarded.
+4. **The plan.** Open and overdue Mutual Action Plan steps, with their owner. Internal steps are included and marked, because only your team reads the brief.
+5. **The deal.** CRM stage and amount when a deal is linked. Left out when none is.
+6. **Suggested agenda.** Up to five points, each naming the plan step, room activity or call moment it comes from.
+
+**How a call is matched.** By the attendees' email addresses first, against the People list of your Decision Rooms and the people on your recorded calls. If no address matches, by email domain, and the brief says **Matched by email domain only** so you can check it is the right company. Shared domains such as gmail.com are never matched by domain.
+
+**A first call.** A meeting with a new company has no history. The brief shows the invite and says so. It is never padded.
+
+**Who sees what.** A brief is written for the person reading it, from the rooms they can open and the calls they can play. A private recording is used only for its owner and the Global Admin. Buyers never see a brief.
+
+### The email
+
+- Sent 60 minutes before the call starts, to the workspace members on the calendar invite. Never to a buyer, and never to someone without a TrailerCast account.
+- It holds the whole brief, marked as a draft at the top, with a link to open it in TrailerCast.
+- One email per call per person. When a demo plan exists for the same call, the brief email links to it.
+- No email is sent when the brief has nothing beyond the invite, for example a first call. The brief is still in the app.
+- Your calendar must be connected under **Integrations**.
+
+An admin changes this under **Settings → Email Delivery → Pre-call briefs**: send by email, send in Slack or Teams (each person's own connection, with email for anyone who has none), or do not send; and how long before the call, from 15 minutes to the day before.
+
 ## Call detail page
 
 Click any completed call to open it. A completed demo opens its trailer page; qualifying calls and meetings open the call page described here, which mirrors the trailer review page but is adapted for calls.
