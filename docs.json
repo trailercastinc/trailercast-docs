@@ -76,7 +76,8 @@
               {
                 "group": "Calls",
                 "pages": [
-                  "calls"
+                  "calls",
+                  "demo-prep"
                 ]
               },
               {
@@ -241,7 +242,8 @@
               {
                 "group": "Appels",
                 "pages": [
-                  "fr/calls"
+                  "fr/calls",
+                  "fr/demo-prep"
                 ]
               },
               {
