@@ -1,0 +1,84 @@
+---
+title: "Weekly deal review"
+description: "A status for every open deal, built from what happened this week, for your pipeline meeting."
+icon: "list-check"
+---
+
+<Note>**Rolling out.** Deal review is switched on one workspace at a time. If you do not see a **Deal review** tab in Dashboards, it is not enabled for your workspace yet.</Note>
+
+**Dashboards → Deal review** gives every open deal a status for the current week without anyone writing one. It is built from what TrailerCast recorded: calls, activity in the Decision Room, progress on the Mutual Action Plan, and signatures. The seller adds one line. A manager sees the team's deals on one screen, with the deals raising the most signals at the top.
+
+A deal is a Decision Room whose Outcome is **Open**. Rooms marked Won or Lost, and archived rooms, are not listed.
+
+Deal review shows facts and flags only. There is no win probability, no health score and no percentage on this tab.
+
+## What a status contains
+
+Click a row to open the status for that deal.
+
+### This week
+
+What happened between Monday and Sunday of the current week:
+
+- Calls held and recorded for the room
+- Buyers who opened the room
+- Videos that were watched, and for how long they were playing
+- New viewers: buyers seen in the room for the first time
+- Forwards
+- Documents added to the room, sent for signature, or signed
+- Plan steps completed
+
+When nothing happened, the status says **No activity this week**.
+
+Only buyers count. A teammate looking around the room is left out, the same way as on the other reports.
+
+### Signals
+
+Plain flags. Each one shows the fact behind it, and **See it in the room** opens the part of the room where you can check it.
+
+| Signal | The fact shown with it |
+|---|---|
+| **No buyer activity for N days** | The date of the last buyer activity and who it was |
+| **No buyer has opened the room** | The date the room was created |
+| **A plan step is overdue** | Each overdue step, its due date and its owner |
+| **Only one buyer has opened the room** | Who that buyer is, when they first opened it, and which listed buyers have not |
+| **Next call not booked** | No upcoming call with a notetaker scheduled matches the room's buyers or company name |
+| **Proposal sent, not opened** | The date the proposal was sent |
+
+About **Next call not booked**: TrailerCast knows about an upcoming call when a notetaker is scheduled for it. It matches a call to a room by the email domain of the people invited, by a buyer's name on the invite, or by the company name in the call's title. When the seller has no notetaker scheduled at all and automatic recording is off, there is nothing to check, so the status says **Calendar not checked** and no signal is raised.
+
+### Next step
+
+The next open step on the Mutual Action Plan and its owner, or **None set**.
+
+### Seller's note
+
+One line, written by the seller who owns the room. It is the only part of the status a person writes. The note belongs to the week it was written in, and a new week starts with an empty line.
+
+## Who sees what
+
+- **Sellers** see their own deals.
+- **People who can see team reports** (the **See team reports and coaching** permission, which Admins have by default) see every seller's deals. Admins can narrow the list to one person with the **Showing** menu.
+
+A manager reads a seller's note but cannot change it.
+
+## The team view
+
+One row per deal: the seller, the company, the deal value from the room's **Deal details**, the CRM stage when a deal is linked, the last buyer activity, the signals, the next step and the seller's note. Rows are sorted by number of signals. **Sort by** changes the order to the longest silence, the seller or the deal name.
+
+## Settings
+
+People who can see team reports get a **Signal settings** button:
+
+| Setting | Default | What it does |
+|---|---|---|
+| **Quiet after (days)** | 10 | Days with no buyer activity before a deal is flagged |
+| **Proposal not opened after (days)** | 3 | Days after a proposal is sent before it is flagged |
+| **Buyers listed before "only one opened" applies** | 2 | A room with fewer buyers listed under People is not flagged for having one |
+| **Workspace time zone** | UTC | Weeks run Monday to Sunday in this time zone |
+
+These settings change the Deal review tab only. The **Deals** tab and the Monday email keep their own fixed rule of 10 quiet days.
+
+## How it differs from the Deals tab
+
+**Deals** answers "which deals need me, and why" with one reason per deal and a health score. **Deal review** is the weekly status for a meeting: everything that happened this week, every signal with its fact, and the seller's line, with no score.
