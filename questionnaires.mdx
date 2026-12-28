@@ -1,0 +1,93 @@
+---
+title: "Questionnaires"
+description: "Answer a buyer's RFP or security questionnaire from answers you have already approved and from your Library, with the source of every answer shown."
+icon: "list-checks"
+---
+
+<Note>
+  Questionnaires are rolling out. If you do not see a **Questionnaires** chip in the Library, it is not enabled for your workspace yet.
+</Note>
+
+A buyer sends an RFP or a security questionnaire with dozens or hundreds of questions. Most of the answers already exist, in old responses and in your documents. **Questionnaires** drafts each answer from those, shows where it came from, and leaves the approving to you.
+
+Open **Library**, then the **Questionnaires** chip in the row of sections.
+
+## 1. Add the questionnaire
+
+Choose **+ New questionnaire**, then one of:
+
+- **Upload an Excel file.** An `.xlsx` file, up to 5 MB.
+- **Paste questions.** One question per line, or a numbered list.
+
+Up to 500 questions are read from one questionnaire. Word and PDF questionnaires cannot be read yet: paste their questions instead.
+
+## 2. Check the columns
+
+For an Excel file, TrailerCast shows the top of the sheet with its reading of it: which column holds the questions and which column the answers go in. Change the **Sheet**, the **Header row** or either column, then choose **Update**. The number of questions found is shown before anything is drafted.
+
+## 3. Draft answers
+
+Choose **Draft answers**. Drafting runs in the background, about a minute for every fifty questions, and you can leave the page.
+
+Each answer is looked for in two places, in this order:
+
+1. **The answer bank**: answers your company has already approved (see below).
+2. **Library documents**: PDFs that every member of your workspace can see.
+
+What is never used: call recordings and transcripts, admin-only documents, archived documents, and the **Proposals & SOWs** section. Word, Excel and PowerPoint files in the Library are not read yet.
+
+## 4. Review
+
+Each question is one row, in one of three states:
+
+| State | What it means |
+|---|---|
+| **Drafted** | An answer was written from a source. It needs your approval. |
+| **Needs a person** | No source was found. The answer is left blank on purpose. Write it yourself or assign it. |
+| **Approved** | A person has approved the answer. Only these are exported. |
+
+On a row you can:
+
+- **Edit** the answer in place.
+- Open the **Source** under it. A document source opens the document at the page the answer came from. An answer bank source opens that entry.
+- **Approve** it. Then **Save to answer bank** if you want it reused next time.
+- **Assign** it to a teammate. They get a notification in the app.
+- **Send back** an approved answer for another look. Editing an approved answer also sends it back.
+
+**Approve all drafted** approves every drafted answer in one step, except those with an age warning.
+
+<Warning>
+  TrailerCast does not guess. An answer is only drafted when a source says it. A draft that cites nothing real, or that contains a number, date or version that is not in its source, is thrown away and the row becomes **Needs a person**.
+</Warning>
+
+### Age warnings
+
+A drafted answer is flagged when its source is **over twelve months old**, or when it came from an answer bank entry that is **past its expiry date**. Check that it is still true, then approve it on its own row.
+
+## 5. Export
+
+Choose **Export**. You get your original `.xlsx` back with the approved answers written into the answer column. Nothing else in the file is changed: other sheets, formatting and formulas are as the buyer sent them.
+
+- Only approved answers are written. A row that is Drafted or Needs a person stays blank, and you are told how many before the file is made.
+- A cell in the answer column that holds a formula is not overwritten.
+- Pasted questions export as a `.csv` file with two columns, question and answer.
+
+## The answer bank
+
+The answer bank holds your company's approved question and answer pairs. Each has an **owner**, the date it was **last reviewed**, and an optional **expiry date**. Open it with **Answer bank** on the Questionnaires screen.
+
+- After you approve a row, **Save to answer bank** keeps the answer for next time.
+- When a later questionnaire asks the same question, the bank's answer is used word for word. It still needs your approval on that questionnaire.
+- An entry is flagged once it is past its expiry date or has not been reviewed for twelve months. **Mark as reviewed** resets the date.
+- Everyone can read the bank. Adding, editing and removing entries directly needs the **Manage the Library** permission.
+
+## Give the finished questionnaire to a buyer
+
+Nothing is sent or shown to a buyer automatically. Either:
+
+- **Save to Library** (needs **Manage the Library**): the answered file is stored in the **Security** section. Attach it from the **Documents** section of the buyer's [Decision Room](/buyer-spaces).
+- **Export** the file and upload it to the room, or send it the way the buyer asked.
+
+## Not yet
+
+Word and PDF questionnaires, filling in vendor portals, and reading Word or Excel Library documents as sources.

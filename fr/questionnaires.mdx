@@ -1,0 +1,93 @@
+---
+title: "Questionnaires"
+description: "Répondez à l’appel d’offres ou au questionnaire de sécurité d’un acheteur à partir de réponses déjà approuvées et de votre Bibliothèque, avec la source de chaque réponse."
+icon: "list-checks"
+---
+
+<Note>
+  Les questionnaires sont en cours de déploiement. Si vous ne voyez pas la pastille **Questionnaires** dans la Bibliothèque, la fonction n’est pas encore activée pour votre espace de travail.
+</Note>
+
+Un acheteur envoie un appel d’offres ou un questionnaire de sécurité de dizaines ou de centaines de questions. La plupart des réponses existent déjà, dans d’anciennes réponses et dans vos documents. **Questionnaires** rédige chaque réponse à partir de celles-ci, montre d’où elle vient et vous laisse l’approbation.
+
+Ouvrez la **Bibliothèque**, puis la pastille **Questionnaires** dans la rangée des sections.
+
+## 1. Ajouter le questionnaire
+
+Choisissez **+ Nouveau questionnaire**, puis :
+
+- **Téléverser un fichier Excel.** Un fichier `.xlsx` de 5 Mo au plus.
+- **Coller des questions.** Une question par ligne, ou une liste numérotée.
+
+Jusqu’à 500 questions sont lues par questionnaire. Les questionnaires Word et PDF ne peuvent pas encore être lus : collez plutôt leurs questions.
+
+## 2. Vérifier les colonnes
+
+Pour un fichier Excel, TrailerCast montre le haut de la feuille et sa lecture : la colonne des questions et la colonne où vont les réponses. Changez la **Feuille**, la **Ligne d’en-tête** ou l’une des colonnes, puis choisissez **Mettre à jour**. Le nombre de questions trouvées s’affiche avant toute rédaction.
+
+## 3. Rédiger les réponses
+
+Choisissez **Rédiger les réponses**. La rédaction se fait en arrière-plan, environ une minute par cinquante questions, et vous pouvez quitter la page.
+
+Chaque réponse est cherchée à deux endroits, dans cet ordre :
+
+1. **La banque de réponses** : les réponses que votre entreprise a déjà approuvées (voir plus bas).
+2. **Les documents de la Bibliothèque** : les PDF que tous les membres de votre espace de travail peuvent voir.
+
+Ce qui n’est jamais utilisé : les enregistrements et les transcriptions d’appels, les documents réservés aux administrateurs, les documents archivés et la section **Propositions et ÉDT**. Les fichiers Word, Excel et PowerPoint de la Bibliothèque ne sont pas encore lus.
+
+## 4. Réviser
+
+Chaque question est une ligne, dans l’un de trois états :
+
+| État | Ce que cela veut dire |
+|---|---|
+| **Rédigée** | Une réponse a été écrite à partir d’une source. Elle attend votre approbation. |
+| **À traiter par une personne** | Aucune source trouvée. La réponse est laissée vide exprès. Rédigez-la ou attribuez-la. |
+| **Approuvée** | Une personne a approuvé la réponse. Seules celles-ci sont exportées. |
+
+Sur une ligne, vous pouvez :
+
+- **Modifier** la réponse sur place.
+- Ouvrir la **Source** affichée dessous. Une source de document ouvre le document à la page d’où vient la réponse. Une source de la banque ouvre cette réponse.
+- L’**Approuver**. Puis **Enregistrer dans la banque de réponses** pour la réutiliser la prochaine fois.
+- L’**attribuer** à un collègue. Il reçoit une notification dans l’application.
+- **Renvoyer** une réponse approuvée pour un autre examen. Modifier une réponse approuvée la renvoie aussi.
+
+**Approuver toutes les réponses rédigées** approuve d’un coup chaque réponse rédigée, sauf celles qui portent un avertissement d’ancienneté.
+
+<Warning>
+  TrailerCast ne devine pas. Une réponse n’est rédigée que si une source la donne. Une ébauche qui ne cite rien de réel, ou qui contient un nombre, une date ou une version absents de sa source, est écartée et la ligne devient **À traiter par une personne**.
+</Warning>
+
+### Avertissements d’ancienneté
+
+Une réponse rédigée est signalée lorsque sa source date de **plus de douze mois**, ou lorsqu’elle vient d’une réponse de la banque dont la **date d’expiration est passée**. Vérifiez qu’elle est toujours vraie, puis approuvez-la sur sa propre ligne.
+
+## 5. Exporter
+
+Choisissez **Exporter**. Vous récupérez votre fichier `.xlsx` d’origine, avec les réponses approuvées inscrites dans la colonne des réponses. Rien d’autre n’est modifié dans le fichier : les autres feuilles, la mise en forme et les formules restent telles que l’acheteur les a envoyées.
+
+- Seules les réponses approuvées sont inscrites. Une ligne Rédigée ou À traiter par une personne reste vide, et leur nombre vous est indiqué avant la production du fichier.
+- Une cellule de la colonne des réponses qui contient une formule n’est pas remplacée.
+- Les questions collées sont exportées dans un fichier `.csv` à deux colonnes, question et réponse.
+
+## La banque de réponses
+
+La banque de réponses contient les paires question et réponse approuvées de votre entreprise. Chacune a un **responsable**, la date de sa **dernière révision** et une **date d’expiration** facultative. Ouvrez-la avec **Banque de réponses** dans l’écran Questionnaires.
+
+- Après avoir approuvé une ligne, **Enregistrer dans la banque de réponses** conserve la réponse pour la prochaine fois.
+- Lorsqu’un questionnaire ultérieur pose la même question, la réponse de la banque est reprise mot pour mot. Elle doit quand même être approuvée dans ce questionnaire.
+- Une réponse est signalée lorsque sa date d’expiration est passée ou qu’elle n’a pas été révisée depuis douze mois. **Marquer comme révisée** remet la date à aujourd’hui.
+- Tout le monde peut lire la banque. Ajouter, modifier et retirer des réponses directement exige l’autorisation **Gérer la Bibliothèque**.
+
+## Remettre le questionnaire rempli à un acheteur
+
+Rien n’est envoyé ni montré à un acheteur automatiquement. Au choix :
+
+- **Enregistrer dans la Bibliothèque** (exige **Gérer la Bibliothèque**) : le fichier rempli est rangé dans la section **Sécurité**. Joignez-le à partir de la section **Documents** de la [salle de décision](/fr/buyer-spaces) de l’acheteur.
+- **Exporter** le fichier et le téléverser dans la salle, ou l’envoyer comme l’acheteur l’a demandé.
+
+## Pas encore
+
+Les questionnaires Word et PDF, le remplissage des portails de fournisseurs, et la lecture des documents Word ou Excel de la Bibliothèque comme sources.
