@@ -63,7 +63,8 @@
                   "conversations",
                   "buyer-spaces",
                   "forms",
-                  "library"
+                  "library",
+                  "questionnaires"
                 ]
               },
               {
@@ -230,7 +231,8 @@
                   "fr/conversations",
                   "fr/buyer-spaces",
                   "fr/forms",
-                  "fr/library"
+                  "fr/library",
+                  "fr/questionnaires"
                 ]
               },
               {
