@@ -1,0 +1,84 @@
+---
+title: "Revue hebdomadaire des affaires"
+description: "Un état pour chaque affaire ouverte, établi à partir de ce qui s’est passé cette semaine, pour votre réunion de suivi des ventes."
+icon: "list-check"
+---
+
+<Note>**En cours de déploiement.** La revue des affaires est activée un espace de travail à la fois. Si vous ne voyez pas l’onglet **Revue des affaires** dans Tableaux de bord, elle n’est pas encore activée pour votre espace de travail.</Note>
+
+**Tableaux de bord → Revue des affaires** donne à chaque affaire ouverte un état pour la semaine en cours sans que personne ait à le rédiger. Il est établi à partir de ce que TrailerCast a enregistré : les appels, l’activité dans la salle de décision, l’avancement du plan d’action conjoint et les signatures. L’équipe de vente ajoute une ligne. Un gestionnaire voit les affaires de l’équipe sur un seul écran, celles qui soulèvent le plus de signaux en premier.
+
+Une affaire est une salle de décision dont le résultat est **Ouverte**. Les salles marquées Gagnée ou Perdue et les salles archivées ne sont pas listées.
+
+La revue des affaires ne montre que des faits et des signaux. Il n’y a ni probabilité de gain, ni pointage de santé, ni pourcentage dans cet onglet.
+
+## Ce que contient un état
+
+Cliquez sur une ligne pour ouvrir l’état de cette affaire.
+
+### Cette semaine
+
+Ce qui s’est passé du lundi au dimanche de la semaine en cours :
+
+- Les appels tenus et enregistrés pour la salle
+- Les acheteurs qui ont ouvert la salle
+- Les vidéos visionnées et leur durée de lecture
+- Les nouvelles personnes : les acheteurs vus dans la salle pour la première fois
+- Les transferts
+- Les documents ajoutés à la salle, envoyés pour signature ou signés
+- Les étapes du plan terminées
+
+Quand il ne s’est rien passé, l’état indique **Aucune activité cette semaine**.
+
+Seuls les acheteurs comptent. Un collègue qui parcourt la salle est exclu, comme dans les autres rapports.
+
+### Signaux
+
+Des signaux simples. Chacun montre le fait qui le justifie, et **Voir dans la salle** ouvre la partie de la salle où vous pouvez le vérifier.
+
+| Signal | Le fait affiché |
+|---|---|
+| **Aucune activité d’acheteur depuis N jours** | La date de la dernière activité d’acheteur et la personne |
+| **Aucun acheteur n’a ouvert la salle** | La date de création de la salle |
+| **Une étape du plan est en retard** | Chaque étape en retard, son échéance et son responsable |
+| **Un seul acheteur a ouvert la salle** | Qui est cet acheteur, quand il l’a ouverte pour la première fois, et quels acheteurs inscrits ne l’ont pas ouverte |
+| **Prochain appel non planifié** | Aucun appel à venir avec un preneur de notes planifié ne correspond aux acheteurs ou au nom d’entreprise de la salle |
+| **Proposition envoyée, non ouverte** | La date d’envoi de la proposition |
+
+À propos de **Prochain appel non planifié** : TrailerCast connaît un appel à venir quand un preneur de notes est planifié pour cet appel. Il associe un appel à une salle par le domaine de courriel des personnes invitées, par le nom d’un acheteur sur l’invitation ou par le nom de l’entreprise dans le titre de l’appel. Quand aucun preneur de notes n’est planifié et que l’enregistrement automatique est désactivé, il n’y a rien à vérifier : l’état indique **Calendrier non vérifié** et aucun signal n’est soulevé.
+
+### Prochaine étape
+
+La prochaine étape ouverte du plan d’action conjoint et son responsable, ou **Aucune définie**.
+
+### Note de l’équipe de vente
+
+Une ligne, écrite par la personne propriétaire de la salle. C’est la seule partie de l’état qu’une personne rédige. La note appartient à la semaine où elle a été écrite, et une nouvelle semaine commence avec une ligne vide.
+
+## Qui voit quoi
+
+- **Les vendeurs** voient leurs propres affaires.
+- **Les personnes qui peuvent voir les rapports d’équipe** (l’autorisation **Voir les rapports d’équipe et le coaching**, que les administrateurs ont par défaut) voient les affaires de toute l’équipe. Les administrateurs peuvent limiter la liste à une personne avec le menu **Affichage**.
+
+Un gestionnaire lit la note d’un vendeur, mais ne peut pas la modifier.
+
+## La vue d’équipe
+
+Une ligne par affaire : le vendeur, l’entreprise, la valeur de l’affaire tirée des **Détails de l’affaire** de la salle, l’étape du CRM quand une affaire est liée, la dernière activité d’acheteur, les signaux, la prochaine étape et la note. Les lignes sont triées par nombre de signaux. **Trier par** change l’ordre : le plus long silence, le vendeur ou le nom de l’affaire.
+
+## Paramètres
+
+Les personnes qui peuvent voir les rapports d’équipe ont un bouton **Paramètres des signaux** :
+
+| Paramètre | Par défaut | Ce qu’il fait |
+|---|---|---|
+| **Silencieuse après (jours)** | 10 | Nombre de jours sans activité d’acheteur avant qu’une affaire soit signalée |
+| **Proposition non ouverte après (jours)** | 3 | Nombre de jours après l’envoi d’une proposition avant qu’elle soit signalée |
+| **Acheteurs inscrits avant que « un seul a ouvert » s’applique** | 2 | Une salle qui compte moins d’acheteurs sous Personnes n’est pas signalée |
+| **Fuseau horaire de l’espace de travail** | UTC | Les semaines vont du lundi au dimanche dans ce fuseau horaire |
+
+Ces paramètres ne changent que l’onglet Revue des affaires. L’onglet **Affaires** et le courriel du lundi gardent leur règle fixe de 10 jours de silence.
+
+## En quoi elle diffère de l’onglet Affaires
+
+**Affaires** répond à « quelles affaires ont besoin de moi, et pourquoi » avec une raison par affaire et un pointage de santé. La **Revue des affaires** est l’état hebdomadaire pour une réunion : tout ce qui s’est passé cette semaine, chaque signal avec son fait, et la ligne du vendeur, sans pointage.

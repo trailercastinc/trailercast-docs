@@ -85,7 +85,8 @@
                 "pages": [
                   "ask-winter",
                   "how-the-ai-learns",
-                  "reports"
+                  "reports",
+                  "deal-review"
                 ]
               },
               {
@@ -251,7 +252,8 @@
                 "pages": [
                   "fr/ask-winter",
                   "fr/how-the-ai-learns",
-                  "fr/reports"
+                  "fr/reports",
+                  "fr/deal-review"
                 ]
               },
               {
