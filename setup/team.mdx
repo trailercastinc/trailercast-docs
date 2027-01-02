@@ -11,26 +11,28 @@ icon: "users"
 ## Inviting a teammate
 
 <Steps>
-  <Step title="Find Invite a teammate">
-    On the Security & Permissions page, below the list of members.
+  <Step title="Click Invite people">
+    On the Security & Permissions page, at the right of the **People** heading.
   </Step>
 
-  <Step title="Enter their email and send">
-    Type the teammate's work email and click **Send invite**. Every invite joins as a **Member** unless you choose otherwise (see the note below).
+  <Step title="Enter their email and choose a role">
+    Type the teammate's work email. To invite several people at once, separate the addresses with commas or put each on its own line. Then pick the **Role**: **Member** (the default), **Admin**, or a role your workspace has built. The line under the menu says what that role can do. Click **Send invite**.
   </Step>
 
   <Step title="They get an email">
-    One-click signup link that ties them into your company workspace, good for 7 days. They land on the same setup flow but skip the company-creation step. The invite sits under **Pending invites** until they accept, and you can revoke it from there.
+    One-click signup link that ties them into your company workspace, good for 7 days. They land on the same setup flow but skip the company-creation step. The invite sits under **Pending invites**, right below the people, until they accept; its **⋮** menu has **Revoke**.
   </Step>
 
-  <Step title="Make them an Admin, if you want to">
-    Once they have accepted, click **Promote** beside their name in the member list. **Demote** reverses it. Global Admin is always limited to one person and moves only by transfer.
+  <Step title="Change their role later, if you want to">
+    Once they have accepted, use the **Role** menu on their row. Global Admin is always limited to one person and moves only by transfer.
   </Step>
 </Steps>
 
 <Note>
-  A **Role** dropdown beside the email field lets an admin invite someone straight in as **Admin**, skipping the promote step.
+  The role is what you can set at invite. To bring someone in with a particular set of permissions, build a role on the **Roles** tab first (**Create a role** in the invite window takes you there), then invite them on it. One-off permissions for a single person can be set once they have joined: the **⋮** menu on their row → **Permissions**.
 </Note>
+
+Each person's row has their name, a **Role** menu and a **⋮** menu with **Permissions**, **Send reset link**, **Suspend** and **Delete**. A tag such as **+2 permissions** means that person has permissions set on top of their role; click it to see them.
 
 Only an admin can invite another admin. A Member who has been given the invite permission can invite Members.
 
@@ -39,7 +41,7 @@ Only an admin can invite another admin. A Member who has been given the invite p
 Company mail filters, Microsoft 365 in particular, sometimes put the invitation in Junk or hold it in quarantine. Ask your teammate to check both first. The invitation comes from `hello@trailercast.io`, shows your name as the sender, and replies go to you.
 
 <Note>
-  Each row under **Pending invites** has **Resend** and **Copy link**, and shows what happened to the email (sent, accepted by their mail server, delayed, or bounced). **Copy link** gives you an invitation link to send yourself, in Teams, Slack or your own email. Treat it like the invitation itself: whoever opens it can join as that person. The link in the original email keeps working.
+  Each invite under **Pending invites** has **Resend** and **Copy link** in its **⋮** menu, and shows what happened to the email (sent, accepted by their mail server, delayed, or bounced). **Copy link** gives you an invitation link to send yourself, in Teams, Slack or your own email. Treat it like the invitation itself: whoever opens it can join as that person. The link in the original email keeps working.
 </Note>
 
 "Accepted by their mail server" means their company's server took the message. It can still be filtered into Junk or quarantine after that, which is when **Copy link** helps. Their IT team can allow our mail permanently with the steps in [Email allowlisting](/email-allowlisting).
@@ -70,7 +72,7 @@ There's no upper limit on team size, but you can only invite up to the number of
 
 ## Permissions matrix
 
-Click **Permissions** beside a teammate's name on the Security & Permissions page to open their list of permissions, grouped by area, and tick or untick each one.
+Open the **⋮** menu on a teammate's row on the Security & Permissions page and click **Permissions** to open their list of permissions, grouped by area, and tick or untick each one.
 
 Examples:
 - Upload demos
@@ -89,8 +91,8 @@ When the Global Admin edits an Admin, a **Lock** tick box stops that Admin from 
 If you want to hand off the company to a teammate (sale, role change, vacation):
 
 <Steps>
-  <Step title="Security & Permissions → Transfer Global Admin">
-    Button only visible if you ARE the Global Admin.
+  <Step title="Security & Permissions → the ⋮ menu on your own row → Transfer Global Admin">
+    Only there if you ARE the Global Admin.
   </Step>
   <Step title="Pick the new GA from the dropdown">
     Must be an existing teammate.

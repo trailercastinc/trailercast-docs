@@ -11,26 +11,28 @@ icon: "users"
 ## Inviter un collègue
 
 <Steps>
-  <Step title="Trouvez Inviter un collègue">
-    Sur la page Sécurité et autorisations, sous la liste des membres.
+  <Step title="Cliquez sur Inviter des personnes">
+    Sur la page Sécurité et autorisations, à droite du titre **Personnes**.
   </Step>
 
-  <Step title="Entrez son courriel et envoyez">
-    Tapez le courriel professionnel de votre collègue et cliquez sur **Envoyer l’invitation**. Chaque invitation donne le rôle de **membre**, sauf si vous en choisissez un autre (voir la note ci-dessous).
+  <Step title="Entrez son courriel et choisissez un rôle">
+    Tapez le courriel professionnel de votre collègue. Pour inviter plusieurs personnes à la fois, séparez les adresses par des virgules ou mettez-en une par ligne. Choisissez ensuite le **Rôle** : **Membre** (par défaut), **Administrateur**, ou un rôle créé par votre espace de travail. La ligne sous le menu indique ce que ce rôle permet. Cliquez sur **Envoyer l’invitation**.
   </Step>
 
   <Step title="Votre collègue reçoit un courriel">
-    Un lien d’inscription en un clic qui le rattache à l’espace de travail de votre entreprise, valide pendant 7 jours. Il suit la même configuration, sans l’étape de création de l’entreprise. L’invitation reste sous **Invitations en attente** jusqu’à son acceptation, et vous pouvez la révoquer à partir de là.
+    Un lien d’inscription en un clic qui le rattache à l’espace de travail de votre entreprise, valide pendant 7 jours. Il suit la même configuration, sans l’étape de création de l’entreprise. L’invitation reste sous **Invitations en attente**, juste sous les personnes, jusqu’à son acceptation; son menu **⋮** offre **Révoquer**.
   </Step>
 
-  <Step title="Nommez-le administrateur, si vous le souhaitez">
-    Une fois l’invitation acceptée, cliquez sur **Promouvoir** à côté de son nom dans la liste des membres. **Rétrograder** annule l’opération. Le rôle d’administrateur principal est toujours réservé à une seule personne et ne change de main que par transfert.
+  <Step title="Changez son rôle plus tard, si vous le souhaitez">
+    Une fois l’invitation acceptée, utilisez le menu **Rôle** sur sa ligne. Le rôle d’administrateur principal est toujours réservé à une seule personne et ne change de main que par transfert.
   </Step>
 </Steps>
 
 <Note>
-  Une liste déroulante **Rôle** à côté du champ de courriel permet à un administrateur d’inviter directement quelqu’un comme **administrateur**, sans passer par la promotion.
+  Le rôle est ce que vous pouvez définir à l’invitation. Pour accueillir quelqu’un avec un ensemble précis d’autorisations, créez d’abord un rôle dans l’onglet **Rôles** (**Créer un rôle**, dans la fenêtre d’invitation, vous y mène), puis invitez la personne avec ce rôle. Les autorisations propres à une seule personne se règlent une fois qu’elle s’est jointe à l’équipe : menu **⋮** de sa ligne → **Autorisations**.
 </Note>
+
+La ligne de chaque personne présente son nom, un menu **Rôle** et un menu **⋮** avec **Autorisations**, **Envoyer le lien**, **Suspendre** et **Supprimer**. Une étiquette comme **+2 autorisations** signifie que cette personne a des autorisations en plus de son rôle; cliquez dessus pour les voir.
 
 Seul un administrateur peut inviter un autre administrateur. Un membre qui a reçu l’autorisation d’inviter peut inviter des membres.
 
@@ -39,7 +41,7 @@ Seul un administrateur peut inviter un autre administrateur. Un membre qui a re�
 Les filtres de courriel des entreprises, Microsoft 365 en particulier, placent parfois l’invitation dans les courriels indésirables ou la mettent en quarantaine. Demandez d’abord à votre collègue de vérifier ces deux endroits. L’invitation provient de `hello@trailercast.io`, affiche votre nom comme expéditeur, et les réponses vous parviennent.
 
 <Note>
-  Chaque ligne sous **Invitations en attente** offre **Renvoyer** et **Copier le lien**, et indique ce qu’il est advenu du courriel (envoyé, accepté par leur serveur de courriel, retardé ou rejeté). **Copier le lien** vous donne un lien d’invitation à envoyer vous-même, dans Teams, Slack ou votre propre courriel. Traitez-le comme l’invitation elle-même : quiconque l’ouvre peut se joindre à l’espace sous l’identité de cette personne. Le lien du courriel d’origine continue de fonctionner.
+  Chaque invitation sous **Invitations en attente** offre **Renvoyer** et **Copier le lien** dans son menu **⋮**, et indique ce qu’il est advenu du courriel (envoyé, accepté par leur serveur de courriel, retardé ou rejeté). **Copier le lien** vous donne un lien d’invitation à envoyer vous-même, dans Teams, Slack ou votre propre courriel. Traitez-le comme l’invitation elle-même : quiconque l’ouvre peut se joindre à l’espace sous l’identité de cette personne. Le lien du courriel d’origine continue de fonctionner.
 </Note>
 
 « Accepté par leur serveur de courriel » signifie que le serveur de leur entreprise a reçu le message. Il peut encore être filtré vers les courriels indésirables ou la quarantaine par la suite; c’est là que **Copier le lien** est utile. Leur équipe informatique peut autoriser nos courriels de façon permanente en suivant les étapes de [Liste d’autorisation des courriels](/fr/email-allowlisting).
@@ -70,7 +72,7 @@ La taille de l’équipe n’a pas de limite, mais vous ne pouvez inviter que ju
 
 ## Grille des autorisations
 
-Cliquez sur **Autorisations** à côté du nom d’un collègue sur la page Sécurité et autorisations pour ouvrir la liste de ses autorisations, groupées par domaine, et cochez ou décochez chacune.
+Ouvrez le menu **⋮** de la ligne d’un collègue sur la page Sécurité et autorisations et cliquez sur **Autorisations** pour ouvrir la liste de ses autorisations, groupées par domaine, et cochez ou décochez chacune.
 
 Exemples :
 - Téléverser des démos
@@ -89,8 +91,8 @@ Quand l’administrateur principal modifie un administrateur, une case **Verroui
 Si vous voulez confier l’entreprise à un collègue (vente, changement de rôle, vacances) :
 
 <Steps>
-  <Step title="Sécurité et autorisations → Transférer le rôle d’administrateur principal">
-    Le bouton n’est visible que si vous ÊTES l’administrateur principal.
+  <Step title="Sécurité et autorisations → menu ⋮ de votre propre ligne → Transférer le rôle d’administrateur principal">
+    L’option n’est là que si vous ÊTES l’administrateur principal.
   </Step>
   <Step title="Choisissez le nouvel administrateur principal dans la liste">
     Il doit déjà faire partie de l’équipe.
