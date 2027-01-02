@@ -10,6 +10,15 @@ icon: "puzzle-piece"
 
 You only need to connect what you'll actively use, and you can disconnect any time from the same screen.
 
+## Finding your way around
+
+The page has tabs across the top. **Overview** opens first and lists every connection in one row each, with its status (**Connected**, **Not connected** or **Needs reconnecting**); click a row to open its tab.
+
+- **Your connections** are personal: **Calendar & notetaker**, **Email**, **AI assistants**, and a row that opens your Notifications for Slack and Microsoft Teams. Each person connects their own.
+- **Workspace connections** are set up once by an admin: **eSignature** and **API & webhooks**.
+
+Each tab has its own address, so you can bookmark it or send it to a teammate. A tab appears only when your workspace has that integration.
+
 ## Calendar
 
 <CardGroup cols={2}>
@@ -29,7 +38,7 @@ You only need to connect what you'll actively use, and you can disconnect any ti
   </Step>
 
   <Step title="Toggle auto-scheduling on">
-    Switch on **Auto-schedule bots on matching meetings**. An admin has to choose a recording-consent jurisdiction first (**Settings → Recording Consent**), and you'll be asked to acknowledge the recording rules.
+    On the **Calendar & notetaker** tab, switch on **Send the notetaker to my meetings automatically**. An admin has to choose a recording-consent jurisdiction first (**Settings → Recording Consent**), and you'll be asked to acknowledge the recording rules.
   </Step>
 
   <Step title="Bots schedule themselves">
@@ -51,15 +60,15 @@ Slack and Microsoft Teams are set up per person, not on the Integrations page. C
 
 ## Your own mailbox
 
-At the top of the Integrations page, **Your mailbox** lets each person connect their own Outlook or Gmail so share emails go out from their own address. Admins choose what the workspace uses under **Settings → Email Delivery**. If there is no mailbox card at the top of Integrations, it isn't enabled for your workspace yet.
+On the **Email** tab, **Your mailbox** lets each person connect their own Outlook or Gmail so share emails go out from their own address. Admins choose what the workspace uses under **Settings → Email Delivery**. If there is no Email tab, it isn't enabled for your workspace yet.
 
 ## Developer API
 
-For a CRM, data warehouse, or workflow tool that isn't on this page: a read-only REST API for call summaries, prospect engagement, and Decision Room metrics, plus signed webhooks. Admins create API keys and register webhook endpoints under **Integrations → API access**; keys and secrets are shown once. The full guide and endpoint reference live in the [API reference](/api-reference/introduction) tab.
+For a CRM, data warehouse, or workflow tool that isn't on this page: a read-only REST API for call summaries, prospect engagement, and Decision Room metrics, plus signed webhooks. Admins create API keys and register webhook endpoints under **Integrations → API & webhooks**; keys and secrets are shown once. The full guide and endpoint reference live in the [API reference](/api-reference/introduction) tab.
 
 ## Salesforce / HubSpot
 
-**HubSpot** and **Salesforce** cannot be connected yet: their tiles on **Integrations → CRM** say **Coming soon**. To be told when HubSpot opens, email [hello@trailercast.io](mailto:hello@trailercast.io).
+**HubSpot** and **Salesforce** cannot be connected yet, so there is no CRM tab on the Integrations page and no **CRM deal** section in a Decision Room. Both appear on their own once a CRM can be connected. To be told when HubSpot opens, email [hello@trailercast.io](mailto:hello@trailercast.io).
 
 ### What happens once HubSpot is connected
 
@@ -81,7 +90,7 @@ TrailerCast doesn't sign anything. It WATCHES contracts signed externally via Do
   </Step>
 
   <Step title="Paste the TrailerCast webhook URL">
-    Go to TrailerCast → **Integrations** (left sidebar) → eSignature tracking → DocuSign. Copy the webhook URL shown there (looks like `https://.../api/webhooks/esign/docusign?company=<id>`) and paste it into DocuSign's URL field.
+    Go to TrailerCast → **Integrations** (left sidebar) → **eSignature** tab. Copy the webhook URL shown there (looks like `https://.../api/webhooks/esign/docusign?company=<id>`) and paste it into DocuSign's URL field.
   </Step>
 
   <Step title="Configure events + authentication">
